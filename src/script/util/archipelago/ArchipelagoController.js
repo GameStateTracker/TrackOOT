@@ -19,6 +19,11 @@ import {
 import {translateAPSettings} from "./APSettingsTranslator.js";
 import APHintLocations from "../../resource/APHintLocations.js";
 
+const AP_VERSION = {
+    major: 0,
+    minor: 6,
+    build: 8
+};
 const GAME_NAME = "Ocarina of Time";
 const BOUNCE_PERIOD_TIME = 120; // seconds
 const BOUNCE_TIMEOUT_TIME = 1; // seconds
@@ -130,7 +135,8 @@ class ArchipelagoController extends EventTarget {
                 password,
                 items_handling: ITEMS_HANDLING_FLAGS.REMOTE_ALL,
                 slot_data: true,
-                tags: [COMMON_TAGS.TRACKER]
+                tags: [COMMON_TAGS.TRACKER],
+                version: AP_VERSION
             };
 
             this.#syncSettings = syncSettings;

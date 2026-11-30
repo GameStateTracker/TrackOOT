@@ -1,5 +1,6 @@
 ### CHANGES
 
+- set ap version to 0.6.8
 - change ootr logic to v9.1
 - reorganize map control elements to be inside the map settings panel
 - add poi markers to minimap
