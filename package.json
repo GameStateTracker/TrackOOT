@@ -17,7 +17,7 @@
     "@emcjs/logic": "https://github.com/ZidArgs/emcJS-Logic.git/#0.3.0",
     "@emcjs/fe": "https://github.com/ZidArgs/emcJS-FE.git/#0.3.1",
     "archipelagojs": "https://github.com/ZidArgs/ArchipelagoJS.git/#1.2.0",
-    "gametrackerjs": "https://github.com/GameStateTracker/GameTrackerJS.git/#0.14.0",
+    "gametrackerjs": "https://github.com/GameStateTracker/GameTrackerJS.git/#0.14.1",
     "jseditors": "https://github.com/ZidArgs/JSEditors.git/#0.5.0",
     "jswebservice": "https://github.com/ZidArgs/JSWebservice.git/#3.2.5",
     "rtcclient": "https://github.com/ZidArgs/RTCClient.git/#1.3.0"
@@ -50,7 +50,7 @@
     "watch": "gulp watch -nocompress",
     "serve": "node --trace-deprecation ./server.js",
     "correctWorld": "node ./correctWorldData.js",
-    "buildEditor": "gulp --gulpfile ./editor/gulpfile.js build -rebuild -nocompress -nodelete",
+    "buildEditor": "gulp --gulpfile ./editor/gulpfile.js build -rebuild -nocompress",
     "edit": "gulp --gulpfile ./editor/gulpfile.js build -rebuild -nocompress && electron ./editor --no-sandbox > ./editor/info.log 2>&1 -debug",
     "editWeb": "node ./editor/server.js"
   }

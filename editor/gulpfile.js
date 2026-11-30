@@ -13,7 +13,9 @@ import {readJSONFile} from "@zidargs/buildtools/util/ReadJSONFile.js";
 import {mergeStream} from "@zidargs/buildtools/util/MergeStream.js";
 import {packScript} from "@zidargs/buildtools/PackScript.js";
 import SourceImport from "@zidargs/buildtools/SourceImport.js";
+import InjectImportMap from "@zidargs/buildtools/InjectImportMap.js";
 import "@emcjs/fe/_build_tools/RegisterImportHandlers.js";
+import DEPENDENCIES from "./build_dependencies.json" with {type: "json"}
 
 const __dirname = path.resolve("..");
 
@@ -22,8 +24,6 @@ const NODE_FOLDER = path.resolve(__dirname, "node_modules");
 const SRC_PATH = path.resolve(__dirname, "editor/src");
 const BUILD_PATH = path.resolve(__dirname, "editor/build");
 const TRACKER_SRC_PATH = path.resolve(__dirname, "src");
-
-const DEPENDENCIES = readJSONFile(path.resolve(__dirname, "editor/build_dependencies.json"));
 
 /* configuration */
 const DELETE_UNUSED_FILES = process.argv.indexOf("-nodelete") < 0;
@@ -70,6 +70,9 @@ function prepareDependencyPathRewrites(done = () => {}) {
             const SRC = path.resolve(NODE_FOLDER, dependency.js.src);
             const DST = `${BUILD_PATH}/${dependency.js.dest}`;
             ImportAnalyzer.setPathRewriteRule(SRC, DST);
+            if ("name" in dependency)  {
+                InjectImportMap.setImport(`${dependency.name}/`, `/${dependency.js.dest}/`);
+            }
         }
     }
     done();
@@ -168,6 +171,7 @@ function copyHTML() {
     ];
     let res = gulp.src(FILES);
     res = res.pipe(FileIndex.register(SRC_PATH, BUILD_PATH));
+    res = res.pipe(InjectImportMap.inject());
     if (!REBUILD) {
         res = res.pipe(newer(BUILD_PATH));
     }

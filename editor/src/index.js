@@ -1,6 +1,6 @@
 // import createLogicEditor from "/script/content/editors/LogicEditor.js";
 // import createLogicGlitchedEditor from "/script/content/editors/LogicGlitchedEditor.js";
-import createWorldEditor from "/modules/world/WorldEditor.js";
+import createWorldEditor from "./modules/world/WorldEditor.js";
 import "jseditors/EditorWindow.js";
 
 const windowElement = document.getElementById("window");
