@@ -1,5 +1,6 @@
 import CustomElement from "@emcjs/fe/ui/element/CustomElement.js";
 import Toast from "@emcjs/fe/ui/overlay/message/Toast.js";
+import "@emcjs/fe/ui/SignalIndicator.js";
 import "@emcjs/fe/ui/i18n/I18nLabel.js";
 import "@emcjs/fe/ui/icon/FontIcon.js";
 import MultiplayerClient from "gametrackerjs/util/rtc/multiplayer/peer/MultiplayerClient.js";
@@ -11,9 +12,6 @@ import STYLE from "./MultiplayerRoomClient.js.css" assert {type: "css"};
 
 const PING_DEBOUNCE_TIME = 10000;
 const PING_TIMEOUT_TIME = 1000;
-
-const PING_LOWER_THRESHOLD = 50;
-const PING_HIGHER_THRESHOLD = 1000;
 
 export default class MultiplayerRoomClient extends CustomElement {
 
@@ -27,7 +25,7 @@ export default class MultiplayerRoomClient extends CustomElement {
 
     #disconnectEl;
 
-    #signalIconEl;
+    #signalIndicatorEl;
 
     constructor() {
         super();
@@ -36,7 +34,7 @@ export default class MultiplayerRoomClient extends CustomElement {
         /* --- */
         this.#roomNameEl = this.shadowRoot.getElementById("room-name");
         this.#disconnectEl = this.shadowRoot.getElementById("disconnect");
-        this.#signalIconEl = this.shadowRoot.getElementById("signal-icon");
+        this.#signalIndicatorEl = this.shadowRoot.getElementById("signal-indicator");
 
         this.#disconnectEl.addEventListener("click", async () => {
             const rtcPeer = MultiplayerControllerInst.getPeer();
@@ -59,14 +57,7 @@ export default class MultiplayerRoomClient extends CustomElement {
                 this.#pingTimestamp = null;
                 this.#shedulePing();
                 // update icon
-                this.#signalIconEl.title = `Ping: ${time}ms`;
-                if (time < PING_LOWER_THRESHOLD) {
-                    this.#signalIconEl.icon = "signal-full";
-                } else if (time > PING_HIGHER_THRESHOLD) {
-                    this.#signalIconEl.icon = "signal-low";
-                } else {
-                    this.#signalIconEl.icon = "signal-medium";
-                }
+                this.#signalIndicatorEl.ping = time;
             }
         });
     }
@@ -86,8 +77,7 @@ export default class MultiplayerRoomClient extends CustomElement {
             this.#pingTimeout = setTimeout(() => {
                 this.#pingTimeout = null;
                 this.#pingTimestamp = null;
-                this.#signalIconEl.icon = "signal-low";
-                this.#signalIconEl.title = "Ping: failed";
+                this.#signalIndicatorEl.ping = null;
                 this.#shedulePing();
             }, PING_TIMEOUT_TIME);
         }
