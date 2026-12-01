@@ -1,7 +1,15 @@
 import CustomElement from "@emcjs/fe/ui/element/CustomElement.js";
+import "@emcjs/fe/ui/i18n/I18nTooltip.js";
+import "@emcjs/fe/ui/icon/FontIcon.js";
 import {ClientTypes} from "gametrackerjs/util/rtc/multiplayer/config/MultiplayerConfig.js";
 import TPL from "./MultiplayerUser.js.html" assert {type: "html"};
 import STYLE from "./MultiplayerUser.js.css" assert {type: "css"};
+
+const ICON_MAP = {
+    "host": "crown",
+    "player": "profile",
+    "spectator": "eye"
+};
 
 export default class MultiplayerUser extends CustomElement {
 
@@ -48,6 +56,7 @@ export default class MultiplayerUser extends CustomElement {
                     const tooltipContent = ClientTypes.get(newValue)?.label ?? "";
                     this.#iconTooltipEl.i18nTooltip = tooltipContent;
                     this.#iconEl.setAttribute("title", newValue);
+                    this.#iconEl.icon = ICON_MAP[newValue] ?? "question-circle";
                 }
             } break;
             case "name": {

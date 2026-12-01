@@ -16,18 +16,19 @@
     background-size: 80%;
     background-position: center;
     background-repeat: no-repeat;
+    color: #ff6600;
 }
 
 #icon[title="host"] {
-    background-image: url("/images/icons/multi_host.svg")
+    color: #f6d341;
 }
 
 #icon[title="player"] {
-    background-image: url("/images/icons/multi_player.svg")
+    color: #80e4e0;
 }
 
 #icon[title="spectator"] {
-    background-image: url("/images/icons/multi_spectator.svg")
+    color: #c5d6d8;
 }
 
 #name {
