@@ -9,9 +9,9 @@ import StateDataEventManagerMixin from "gametrackerjs/ui/mixin/StateDataEventMan
 import AreaStateManager from "gametrackerjs/statemanager/world/area/AreaStateManager.js";
 
 const TPL = new HTMLTemplate(`
-<emc-icon-option value="" icon="/images/icons/area_nohint.svg"></emc-icon-option>
-<emc-icon-option value="woth" icon="/images/icons/area_woth.svg"></emc-icon-option>
-<emc-icon-option value="barren" icon="/images/icons/area_barren.svg"></emc-icon-option>
+<emc-icon-option value="" icon="/images/icons/area_nohint.png"></emc-icon-option>
+<emc-icon-option value="woth" icon="/images/icons/area_woth.png"></emc-icon-option>
+<emc-icon-option value="barren" icon="/images/icons/area_barren.png"></emc-icon-option>
 `);
 
 const STYLE = new CSSTemplate(`

@@ -49,8 +49,8 @@
     - if anything seems weird, ask someone to review
         - reject if you can not resolve it
     - if a mergeconflict occures...
-        - ask the repo master to merge, or
-        - merge using the guide bitbucket provides
+        - ask the repo owner to merge, or
+        - merge using the guide github provides
 2. merge the changes
 3. pull the master branch to your local repository
 4. create a tag using `git tag -a $version -m "hotfix $version"`
@@ -111,11 +111,3 @@
 6. commit changes
 7. `git push`
 8. `git remote remove $name` (optional)
-
----
-
-## mirror all to github
-
-1. always pull first!
-2. clean branch-chache with `git remote update --prune`
-3. mirror the repository to github `git push --mirror git@github.com:ZidArgs/Track-OOT.git`

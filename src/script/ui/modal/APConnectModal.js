@@ -39,7 +39,7 @@ export default class APConnectModal extends Modal {
         super("Archipelago");
         this.setIcon({
             type: "url",
-            content: "/images/icons/ap.svg",
+            content: "/images/third_party/icon/ap.svg",
             style: {shadow: true}
         });
         const els = TPL.generate();

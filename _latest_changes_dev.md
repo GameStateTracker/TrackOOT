@@ -50,6 +50,8 @@
   - excluded locations are striked through
 - add filter to show/hide excluded locations
 - add synchronization for currerntly active area to detached windows
+- make badge accessibility icons change color according to settings
+- switch to png exported icons to reduce application size
 
 ### BUG FIXES
 

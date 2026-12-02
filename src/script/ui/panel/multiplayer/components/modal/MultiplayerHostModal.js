@@ -31,7 +31,7 @@ export default class MultiplayerHostModal extends Modal {
         super("Create Multiplayer Room");
         this.setIcon({
             type: "url",
-            content: "/images/icons/multi.svg",
+            content: "/images/icons/multi.png",
             style: {shadow: true}
         });
         const els = TPL.generate();

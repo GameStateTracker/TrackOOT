@@ -80,7 +80,7 @@ try {
         const logPanel = document.createElement("gt-viewchoice-panel");
         logPanel.slot = "log";
         logPanel.label = "Logger";
-        logPanel.icon = "/images/icons/log.svg";
+        logPanel.icon = "/images/icons/log.png";
         logPanel.style.overflow = "hidden";
         const logScreen = document.createElement("emc-logscreen");
         logScreen.title = "Logger";
@@ -107,16 +107,16 @@ try {
     });
     // main-content viewchoice
     const viewchoiceEl = document.getElementById("main-content");
-    viewchoiceEl.setTab("tracker", "Item & Map Tracker", "/images/icons/tracker.svg");
-    viewchoiceEl.setTab("locationlist", "Locationlist", "/images/icons/locationlist.svg");
-    viewchoiceEl.setTab("maps", "Maps", "/images/icons/area.svg");
-    viewchoiceEl.setTab("shops", "Shops", "/images/icons/shops.svg");
-    viewchoiceEl.setTab("dungeonstate", "Dungeonstate", "/images/icons/dungeonstate.svg");
-    viewchoiceEl.setTab("exits", "Exits", "/images/icons/entrance.svg");
-    viewchoiceEl.setTab("songs", "Songs", "/images/icons/songs.svg");
-    viewchoiceEl.setTab("multi", "Multiplayer", "/images/icons/multi.svg");
-    viewchoiceEl.setTab("notes", "Notes", "/images/icons/notes.svg");
-    viewchoiceEl.setTab("ap", "Archipelago", "/images/icons/ap.svg");
+    viewchoiceEl.setTab("tracker", "Item & Map Tracker", "/images/icons/tracker.png");
+    viewchoiceEl.setTab("locationlist", "Locationlist", "/images/icons/locationlist.png");
+    viewchoiceEl.setTab("maps", "Maps", "/images/icons/area.png");
+    viewchoiceEl.setTab("shops", "Shops", "/images/icons/shops.png");
+    viewchoiceEl.setTab("dungeonstate", "Dungeonstate", "/images/icons/dungeonstate.png");
+    viewchoiceEl.setTab("exits", "Exits", "/images/icons/entrance.png");
+    viewchoiceEl.setTab("songs", "Songs", "/images/icons/songs.png");
+    viewchoiceEl.setTab("multi", "Multiplayer", "/images/icons/multi.png");
+    viewchoiceEl.setTab("notes", "Notes", "/images/icons/notes.png");
+    viewchoiceEl.setTab("ap", "Archipelago", "/images/third_party/icon/ap.svg");
 
     // AP state tab handling
     const archipelagoActiveObserver = new MetaObserver("archipelago");

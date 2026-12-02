@@ -33,6 +33,14 @@
         "js": {
             "src": "gametrackerjs/src",
             "dest": "_libs/gametrackerjs"
+        },
+        "css": {
+            "src": "gametrackerjs/src/_style",
+            "dest": "_libs/gametrackerjs/_style"
+        },
+        "font": {
+            "src": "gametrackerjs/src/_style/icons/font",
+            "dest": "_libs/gametrackerjs/_style/icons/font"
         }
     },
     {

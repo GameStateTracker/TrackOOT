@@ -107,13 +107,13 @@ export default class WorldMapGossipstone extends WorldMapMarkedEntry {
     }
 
     applyDefaultValues() {
-        super.applyDefaultValues("/images/icons/gossipstone.svg");
+        super.applyDefaultValues("/images/icons/gossipstone.png");
         this.applyItem();
         this.applyLocation();
     }
 
     applyStateValues(state) {
-        super.applyStateValues(state, "/images/icons/gossipstone.svg");
+        super.applyStateValues(state, "/images/icons/gossipstone.png");
         this.applyItem(state.item);
         this.applyLocation(state.location);
     }

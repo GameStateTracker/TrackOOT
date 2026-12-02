@@ -136,12 +136,12 @@ export default class WorldListShopSlot extends BaseClass {
     }
 
     applyDefaultValues() {
-        super.applyDefaultValues("/images/icons/shops.svg");
+        super.applyDefaultValues("/images/icons/shops.png");
         this.#applyItem();
     }
 
     applyStateValues(state) {
-        super.applyStateValues(state, "/images/icons/shops.svg");
+        super.applyStateValues(state, "/images/icons/shops.png");
         this.#applyItem(state.itemData);
     }
 

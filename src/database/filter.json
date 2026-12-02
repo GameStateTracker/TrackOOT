@@ -6,15 +6,15 @@
         "default": "both",
         "values": {
             "both": {
-                "image": "/images/icons/era_both.svg",
+                "image": "/images/icons/era_both.png",
                 "description": "Both child and adult"
             },
             "child": {
-                "image": "/images/icons/era_child.svg",
+                "image": "/images/icons/era_child.png",
                 "description": "Child only"
             },
             "adult": {
-                "image": "/images/icons/era_adult.svg",
+                "image": "/images/icons/era_adult.png",
                 "description": "Adult only"
             }
         },
@@ -25,7 +25,7 @@
                     "child": true,
                     "adult": true
                 },
-                "image": "/images/icons/era_both.svg"
+                "image": "/images/icons/era_both.png"
             },
             {
                 "name": "Child only",
@@ -33,7 +33,7 @@
                     "child": true,
                     "adult": false
                 },
-                "image": "/images/icons/era_child.svg"
+                "image": "/images/icons/era_child.png"
             },
             {
                 "name": "Adult only",
@@ -41,7 +41,7 @@
                     "child": false,
                     "adult": true
                 },
-                "image": "/images/icons/era_adult.svg"
+                "image": "/images/icons/era_adult.png"
             },
             {
                 "name": "No era",
@@ -49,7 +49,7 @@
                     "child": false,
                     "adult": false
                 },
-                "image": "/images/icons/era_none.svg"
+                "image": "/images/icons/era_none.png"
             }
         ]
     },
@@ -60,11 +60,11 @@
         "default": "loose",
         "values": {
             "loose": {
-                "image": "/images/icons/era_apply_loose.svg",
+                "image": "/images/icons/era_apply_loose.png",
                 "description": "Allow time travel"
             },
             "force": {
-                "image": "/images/icons/era_apply_force.svg",
+                "image": "/images/icons/era_apply_force.png",
                 "description": "No time travel"
             }
         },
@@ -77,15 +77,15 @@
         "default": "both",
         "values": {
             "both": {
-                "image": "/images/icons/time_always.svg",
+                "image": "/images/icons/time_always.png",
                 "description": "Both night and day"
             },
             "day": {
-                "image": "/images/icons/time_day.svg",
+                "image": "/images/icons/time_day.png",
                 "description": "Day only"
             },
             "night": {
-                "image": "/images/icons/time_night.svg",
+                "image": "/images/icons/time_night.png",
                 "description": "Night only"
             }
         },
@@ -96,7 +96,7 @@
                     "day": true,
                     "night": true
                 },
-                "image": "/images/icons/time_always.svg"
+                "image": "/images/icons/time_always.png"
             },
             {
                 "name": "Day only",
@@ -104,7 +104,7 @@
                     "day": true,
                     "night": false
                 },
-                "image": "/images/icons/time_day.svg"
+                "image": "/images/icons/time_day.png"
             },
             {
                 "name": "Night only",
@@ -112,7 +112,7 @@
                     "day": false,
                     "night": true
                 },
-                "image": "/images/icons/time_night.svg"
+                "image": "/images/icons/time_night.png"
             },
             {
                 "name": "No time",
@@ -120,7 +120,7 @@
                     "day": false,
                     "night": false
                 },
-                "image": "/images/icons/time_never.svg"
+                "image": "/images/icons/time_never.png"
             }
         ]
     },
@@ -131,11 +131,11 @@
         "default": "true",
         "values": {
             "true": {
-                "image": "/images/icons/chest.svg",
+                "image": "/images/icons/chest.png",
                 "description": "Show chests"
             },
             "false": {
-                "image": "/images/icons/chest_no.svg",
+                "image": "/images/icons/chest_no.png",
                 "description": "Hide chests"
             }
         },
@@ -148,19 +148,19 @@
         "default": "true",
         "values": {
             "true": {
-                "image": "/images/icons/skulltula.svg",
+                "image": "/images/icons/skulltula.png",
                 "description": "Show all skulltulas"
             },
             "dungeons": {
-                "image": "/images/icons/skulltula_dungeons.svg",
+                "image": "/images/icons/skulltula_dungeons.png",
                 "description": "Show only dungeon skulltulas"
             },
             "overworld": {
-                "image": "/images/icons/skulltula_overworld.svg",
+                "image": "/images/icons/skulltula_overworld.png",
                 "description": "Show only overworld skulltulas"
             },
             "false": {
-                "image": "/images/icons/skulltula_no.svg",
+                "image": "/images/icons/skulltula_no.png",
                 "description": "Hide all skulltulas"
             }
         },
@@ -173,11 +173,11 @@
         "default": "false",
         "values": {
             "true": {
-                "image": "/images/icons/gossipstone.svg",
+                "image": "/images/icons/gossipstone.png",
                 "description": "Show gossipstones"
             },
             "false": {
-                "image": "/images/icons/gossipstone_no.svg",
+                "image": "/images/icons/gossipstone_no.png",
                 "description": "Hide gossipstones"
             }
         },
@@ -190,11 +190,11 @@
         "default": "true",
         "values": {
             "true": {
-                "image": "/images/icons/access_opened_visible.svg",
+                "image": "/images/icons/access_opened_visible.png",
                 "description": "Show done locations"
             },
             "false": {
-                "image": "/images/icons/access_opened_invisible.svg",
+                "image": "/images/icons/access_opened_invisible.png",
                 "description": "Hide done locations"
             }
         },
@@ -207,11 +207,11 @@
         "default": "true",
         "values": {
             "true": {
-                "image": "/images/icons/access_unavailable_visible.svg",
+                "image": "/images/icons/access_unavailable_visible.png",
                 "description": "Show unavailable locations"
             },
             "false": {
-                "image": "/images/icons/access_unavailable_invisible.svg",
+                "image": "/images/icons/access_unavailable_invisible.png",
                 "description": "Hide unavailable locations"
             }
         },
@@ -224,11 +224,11 @@
         "default": "true",
         "values": {
             "true": {
-                "image": "/images/icons/excluded_location_visible.svg",
+                "image": "/images/icons/excluded_location_visible.png",
                 "description": "Show excluded locations"
             },
             "false": {
-                "image": "/images/icons/excluded_location_invisible.svg",
+                "image": "/images/icons/excluded_location_invisible.png",
                 "description": "Hide excluded locations"
             }
         },

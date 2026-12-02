@@ -416,7 +416,7 @@ function createLogicGraphCategory(data, locations) {
                             "ref": `${ref} -> ${sref}`,
                             "category": "location",
                             "content": sref,
-                            "icon": `/images/icons/${loc.type}.svg`
+                            "icon": `/images/icons/${loc.type}.png`
                         });
                     } else {
                         lbuf.children.push({
@@ -465,7 +465,7 @@ function createLogicGraphCategory(data, locations) {
                             "ref": `${ref} -> ${sref}`,
                             "category": "location",
                             "content": sref,
-                            "icon": `/images/icons/${loc.type}.svg`
+                            "icon": `/images/icons/${loc.type}.png`
                         });
                     } else {
                         lbuf.children.push({

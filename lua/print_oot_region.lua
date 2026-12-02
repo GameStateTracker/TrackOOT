@@ -2,8 +2,8 @@
 -- Area Detection Script for Ocarina of Time (Randomizer) --
 -- Version: v04                                           --
 -- Author: ZidArgs                                        --
--- Source: https://github.com/GameStateTracker/Track-OOT  --
--- License: MIT                                           --
+-- Source: https://github.com/GameStateTracker/TrackOOT   --
+-- License: GPL-3.0                                       --
 ------------------------------------------------------------
 local region_table = {
     --- Dungeon

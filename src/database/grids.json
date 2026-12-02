@@ -593,7 +593,7 @@
             },
             {
                 "type": "collection",
-                "icon": "/images/icons/rupees.svg",
+                "icon": "/images/icons/rupees.png",
                 "tooltip": "rupees_group",
                 "counting": true,
                 "hideMax": true,
