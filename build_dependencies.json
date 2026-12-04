@@ -23,7 +23,7 @@
             "src": "@emcjs/fe/src/_style",
             "dest": "_libs/emcjs/fe/_style"
         },
-        "font": {
+        "fonts": {
             "src": "@emcjs/fe/src/_style/icons/font",
             "dest": "_libs/emcjs/fe/_style/icons/font"
         }
@@ -38,9 +38,13 @@
             "src": "gametrackerjs/src/_style",
             "dest": "_libs/gametrackerjs/_style"
         },
-        "font": {
+        "fonts": {
             "src": "gametrackerjs/src/_style/icons/font",
             "dest": "_libs/gametrackerjs/_style/icons/font"
+        },
+        "images": {
+            "src": "gametrackerjs/src/_images",
+            "dest": "_libs/gametrackerjs/_images"
         }
     },
     {

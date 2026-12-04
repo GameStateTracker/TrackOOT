@@ -29,7 +29,7 @@
     width: 100px;
     height: 100px;
     margin: 10px;
-    background-image: url('images/logo.svg');
+    background-image: url('/images/logo.svg');
     background-size: contain;
     background-position: left;
     background-repeat: no-repeat;
