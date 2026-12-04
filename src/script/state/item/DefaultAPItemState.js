@@ -1,4 +1,4 @@
-import ObservableStorageObserver from "@emcjs/core/util/observer/data/storage/ObservableStorageObserver.js";
+import BufferedStorageObserver from "@emcjs/core/util/observer/data/storage/BufferedStorageObserver.js";
 import EntityState from "@emcjs/core/data/state/entity/EntityState.js";
 import {mix} from "@emcjs/core/mixin/Mixin.js";
 import Savestate from "gametrackerjs/savestate/Savestate.js";
@@ -87,19 +87,19 @@ export default class DefaultAPItemState extends BaseClass {
         }
 
         /* VALUES */
-        const startItemsObserver = new ObservableStorageObserver(STORAGES.startItems, ref);
+        const startItemsObserver = new BufferedStorageObserver(STORAGES.startItems, ref);
         this.#start = parseSafeRange(startItemsObserver.value, 0);
         startItemsObserver.onChange((event) => {
             this.#setStart(event.value ?? 0);
         });
 
-        const apItemsObserver = new ObservableStorageObserver(AP_STORAGES.items, ref);
+        const apItemsObserver = new BufferedStorageObserver(AP_STORAGES.items, ref);
         this.#apValue = this.#restrictAPValue(apItemsObserver.value);
         apItemsObserver.onChange((event) => {
             this.setAPValue(event.value ?? 0);
         });
 
-        const itemsObserver = new ObservableStorageObserver(STORAGES.items, ref);
+        const itemsObserver = new BufferedStorageObserver(STORAGES.items, ref);
         this.#value = this.#restrictValue(itemsObserver.value);
         itemsObserver.onChange((event) => {
             this.setValue(event.value ?? 0);

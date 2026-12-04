@@ -1,7 +1,6 @@
-// frameworks
-import ObservableIDBProxyStorage from "@emcjs/core/data/storage/observable/ObservableIDBProxyStorage.js";
+import BufferedIDBProxyStorage from "@emcjs/fe/data/storage/buffered/BufferedIDBProxyStorage.js";
 
-class LogicStorage extends ObservableIDBProxyStorage {
+class LogicStorage extends BufferedIDBProxyStorage {
 
     constructor() {
         super("logics");

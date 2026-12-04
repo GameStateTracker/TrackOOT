@@ -1,23 +1,23 @@
-import ObservableMultiDefaultValueStorage from "@emcjs/core/data/storage/observable/ObservableMultiDefaultValueStorage.js";
-import ObservableDefaultValueStorage from "@emcjs/core/data/storage/observable/ObservableDefaultValueStorage.js";
+import BufferedMultiDefaultValueStorage from "@emcjs/core/data/storage/buffered/BufferedMultiDefaultValueStorage.js";
+import BufferedDefaultValueStorage from "@emcjs/core/data/storage/buffered/BufferedDefaultValueStorage.js";
 import Savestate from "gametrackerjs/savestate/Savestate.js";
 import LogicCaller from "gametrackerjs/util/logic/LogicCaller.js";
 import SongsResource from "../resource/SongsResource.js";
 import ShopItemsStorage from "../storage/ShopItemsStorage.js";
 
 // dungeons
-Savestate.registerStorage("dungeonRewards", new ObservableDefaultValueStorage(""));
+Savestate.registerStorage("dungeonRewards", new BufferedDefaultValueStorage(""));
 
 // shops
-Savestate.registerStorage("shopItemsPrice", new ObservableDefaultValueStorage(0));
-Savestate.registerStorage("shopItemsName", new ObservableDefaultValueStorage(""));
+Savestate.registerStorage("shopItemsPrice", new BufferedDefaultValueStorage(0));
+Savestate.registerStorage("shopItemsName", new BufferedDefaultValueStorage(""));
 
 // gossipstones
-Savestate.registerStorage("gossipstoneItems", new ObservableDefaultValueStorage(""));
-Savestate.registerStorage("gossipstoneLocations", new ObservableDefaultValueStorage(""));
+Savestate.registerStorage("gossipstoneItems", new BufferedDefaultValueStorage(""));
+Savestate.registerStorage("gossipstoneLocations", new BufferedDefaultValueStorage(""));
 
 // songs
-const songNotesStorage = new ObservableMultiDefaultValueStorage();
+const songNotesStorage = new BufferedMultiDefaultValueStorage();
 const songData = SongsResource.get();
 for (const ref in songData) {
     songNotesStorage.setDefault(ref, songData[ref].notes);

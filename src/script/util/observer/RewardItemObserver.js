@@ -1,6 +1,6 @@
 // frameworks
 import {filterObject} from "@emcjs/core/util/helper/collection/ObjectContent.js";
-import ObservableStorageObserver from "@emcjs/core/util/observer/data/storage/ObservableStorageObserver.js";
+import BufferedStorageObserver from "@emcjs/core/util/observer/data/storage/BufferedStorageObserver.js";
 // GameTrackerJS
 import Savestate from "gametrackerjs/savestate/Savestate.js";
 // Track-OOT
@@ -29,7 +29,7 @@ const REWARD_DUNGEONS = getRewardDungeons();
 const DUNGEON = new Map();
 
 for (const dungeon of REWARD_DUNGEONS) {
-    const dungeonRewardsObserver = new ObservableStorageObserver(STORAGES.dungeonRewards, dungeon);
+    const dungeonRewardsObserver = new BufferedStorageObserver(STORAGES.dungeonRewards, dungeon);
     const value = dungeonRewardsObserver.value;
     DUNGEON.set(value, dungeon);
     dungeonRewardsObserver.onChange((event) => {
@@ -53,7 +53,7 @@ for (const dungeon of REWARD_DUNGEONS) {
 
 const KEY = new WeakMap();
 
-// TODO check if this is actually needed this way or if this can be somehow substituted by an extended ObservableStorageObserver
+// TODO check if this is actually needed this way or if this can be somehow substituted by an extended BufferedStorageObserver
 export default class RewardItemObserver extends EventTarget {
 
     constructor(key) {

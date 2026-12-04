@@ -1,4 +1,4 @@
-import ObservableStorageObserver from "@emcjs/core/util/observer/data/storage/ObservableStorageObserver.js";
+import BufferedStorageObserver from "@emcjs/core/util/observer/data/storage/BufferedStorageObserver.js";
 import Savestate from "gametrackerjs/savestate/Savestate.js";
 import DefaultLocationState from "gametrackerjs/state/world/location/DefaultLocationState.js";
 import LocationStateManager from "gametrackerjs/statemanager/world/location/LocationStateManager.js";
@@ -23,7 +23,7 @@ export default class DefaultAPLocationState extends DefaultLocationState {
         /* VALUES */
         this.#value = super.value;
 
-        this.#apLocationsObserver = new ObservableStorageObserver(AP_STORAGES.locations, ref);
+        this.#apLocationsObserver = new BufferedStorageObserver(AP_STORAGES.locations, ref);
         this.#apLocationsObserver.onChange((event) => {
             this.setAPValue(event.value);
         });

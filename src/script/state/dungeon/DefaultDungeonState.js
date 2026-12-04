@@ -1,4 +1,4 @@
-import ObservableStorageObserver from "@emcjs/core/util/observer/data/storage/ObservableStorageObserver.js";
+import BufferedStorageObserver from "@emcjs/core/util/observer/data/storage/BufferedStorageObserver.js";
 import EntityState from "@emcjs/core/data/state/entity/EntityState.js";
 import Savestate from "gametrackerjs/savestate/Savestate.js";
 import AreaStateManager from "gametrackerjs/statemanager/world/area/AreaStateManager.js";
@@ -26,7 +26,7 @@ export default class DefaultDungeonState extends EntityState {
             });
         }
 
-        const dungeonRewardsObserver = new ObservableStorageObserver(STORAGES.dungeonRewards, ref);
+        const dungeonRewardsObserver = new BufferedStorageObserver(STORAGES.dungeonRewards, ref);
         REWARD.set(this, dungeonRewardsObserver.value);
         dungeonRewardsObserver.onChange((event) => {
             this.reward = event.value;

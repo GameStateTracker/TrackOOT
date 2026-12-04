@@ -4,6 +4,7 @@ import Language from "gametrackerjs/util/Language.js";
 import SettingsStorage from "gametrackerjs/storage/SettingsStorage.js";
 import "gametrackerjs/util/sync/DataSyncSlave.js";
 import LayoutsResource from "/script/resource/LayoutsResource.js";
+import "/script/util/A11y.js";
 import "/script/ui/panel/itemgrid/ItemGrid.js";
 import "/script/ui/panel/worldlist/WorldList.js";
 import "/script/ui/panel/worldmap/WorldMap.js";

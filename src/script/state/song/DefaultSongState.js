@@ -1,4 +1,4 @@
-import ObservableStorageObserver from "@emcjs/core/util/observer/data/storage/ObservableStorageObserver.js";
+import BufferedStorageObserver from "@emcjs/core/util/observer/data/storage/BufferedStorageObserver.js";
 import EntityState from "@emcjs/core/data/state/entity/EntityState.js";
 import Savestate from "gametrackerjs/savestate/Savestate.js";
 import "../../util/registerStorages.js";
@@ -14,7 +14,7 @@ export default class DefaultSongState extends EntityState {
 
         /* VALUES */
         if (props.editable) {
-            const songNotesObserver = new ObservableStorageObserver(STORAGES.songNotes, ref);
+            const songNotesObserver = new BufferedStorageObserver(STORAGES.songNotes, ref);
             NOTES.set(this, songNotesObserver.value);
             songNotesObserver.onChange((event) => {
                 this.notes = event.value;

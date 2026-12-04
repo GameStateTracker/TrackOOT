@@ -1,4 +1,4 @@
-import ObservableStorageObserver from "@emcjs/core/util/observer/data/storage/ObservableStorageObserver.js";
+import BufferedStorageObserver from "@emcjs/core/util/observer/data/storage/BufferedStorageObserver.js";
 import Savestate from "gametrackerjs/savestate/Savestate.js";
 import LocationStateManager from "gametrackerjs/statemanager/world/location/LocationStateManager.js";
 import DefaultAPLocationState from "./DefaultAPLocationState.js";
@@ -18,13 +18,13 @@ export default class GossipstoneState extends DefaultAPLocationState {
         super(ref, props);
 
         /* VALUES */
-        const gossipstoneItemsObserver = new ObservableStorageObserver(STORAGES.gossipstoneItems, ref);
+        const gossipstoneItemsObserver = new BufferedStorageObserver(STORAGES.gossipstoneItems, ref);
         ITEM.set(this, gossipstoneItemsObserver.value);
         gossipstoneItemsObserver.onChange((event) => {
             this.item = event.value;
         });
 
-        const gossipstoneLocationsObserver = new ObservableStorageObserver(STORAGES.gossipstoneLocations, ref);
+        const gossipstoneLocationsObserver = new BufferedStorageObserver(STORAGES.gossipstoneLocations, ref);
         LOCATION.set(this, gossipstoneLocationsObserver.value);
         gossipstoneLocationsObserver.onChange((event) => {
             this.location = event.value;

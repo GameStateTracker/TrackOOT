@@ -1,5 +1,5 @@
 
-import ObservableStorageObserver from "@emcjs/core/util/observer/data/storage/ObservableStorageObserver.js";
+import BufferedStorageObserver from "@emcjs/core/util/observer/data/storage/BufferedStorageObserver.js";
 import LocationStateManager from "gametrackerjs/statemanager/world/location/LocationStateManager.js";
 import ItemStateManager from "gametrackerjs/statemanager/item/ItemStateManager.js";
 import Savestate from "gametrackerjs/savestate/Savestate.js";
@@ -19,7 +19,7 @@ export default class ScrubLocationState extends DefaultAPLocationState {
     constructor(ref, props) {
         super(ref, props);
         /* STORAGE */
-        this.#scrubPricesObserver = new ObservableStorageObserver(STORAGES.scrubPrices, ref);
+        this.#scrubPricesObserver = new BufferedStorageObserver(STORAGES.scrubPrices, ref);
         this.#price = this.#scrubPricesObserver.value;
         this.#scrubPricesObserver.onChange((event) => {
             this.price = event.value;

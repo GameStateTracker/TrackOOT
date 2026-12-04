@@ -1,5 +1,5 @@
-import ObservableDefaultValueStorage from "@emcjs/core/data/storage/observable/ObservableDefaultValueStorage.js";
-import ObservableStorage from "@emcjs/core/data/storage/observable/ObservableStorage.js";
+import BufferedStorage from "@emcjs/core/data/storage/buffered/BufferedStorage.js";
+import BufferedDefaultValueStorage from "@emcjs/core/data/storage/buffered/BufferedDefaultValueStorage.js";
 import Savestate from "gametrackerjs/savestate/Savestate.js";
 import TrackerLogicDataCollector from "gametrackerjs/util/logic/TrackerLogicDataCollector.js";
 
@@ -10,9 +10,9 @@ const STORAGES = {
 };
 
 export const AP_STORAGES = {
-    items: new ObservableDefaultValueStorage(0),
-    locations: new ObservableDefaultValueStorage(false),
-    hints: new ObservableStorage()
+    items: new BufferedDefaultValueStorage(0),
+    locations: new BufferedDefaultValueStorage(false),
+    hints: new BufferedStorage()
 };
 
 function joinValuesItem(newData) {

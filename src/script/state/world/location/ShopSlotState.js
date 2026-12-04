@@ -1,5 +1,5 @@
 
-import ObservableStorageObserver from "@emcjs/core/util/observer/data/storage/ObservableStorageObserver.js";
+import BufferedStorageObserver from "@emcjs/core/util/observer/data/storage/BufferedStorageObserver.js";
 import LocationStateManager from "gametrackerjs/statemanager/world/location/LocationStateManager.js";
 import ItemStateManager from "gametrackerjs/statemanager/item/ItemStateManager.js";
 import OptionsObserver from "gametrackerjs/util/observer/OptionsObserver.js";
@@ -56,20 +56,20 @@ export default class ShopSlotState extends DefaultAPLocationState {
         /* --- */
         this.#shopProps = SHOP_PROPS.get(ref);
 
-        const locationItemsObserver = new ObservableStorageObserver(STORAGES.locationItems, ref);
+        const locationItemsObserver = new BufferedStorageObserver(STORAGES.locationItems, ref);
         this.#item = locationItemsObserver.value;
         ShopItemsStorage.set(ref, this.#item);
         locationItemsObserver.onChange((event) => {
             this.item = event.value;
         });
 
-        const shopItemsPriceObserver = new ObservableStorageObserver(STORAGES.shopItemsPrice, ref);
+        const shopItemsPriceObserver = new BufferedStorageObserver(STORAGES.shopItemsPrice, ref);
         this.#price = shopItemsPriceObserver.value;
         shopItemsPriceObserver.onChange((event) => {
             this.price = event.value;
         });
 
-        const shopItemsNameObserver = new ObservableStorageObserver(STORAGES.shopItemsName, ref);
+        const shopItemsNameObserver = new BufferedStorageObserver(STORAGES.shopItemsName, ref);
         this.#name = shopItemsNameObserver.value;
         shopItemsNameObserver.onChange((event) => {
             this.name = event.value;

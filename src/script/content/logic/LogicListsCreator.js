@@ -1,13 +1,9 @@
-// frameworks
-import IDBStorage from "@emcjs/core/data/storage/IDBStorage.js";
-
-// GameTrackerJS
+import IDBStorage from "@emcjs/fe/data/storage/IDBStorage.js";
 import WorldResource from "gametrackerjs/data/resource/WorldResource.js";
 import FilterResource from "gametrackerjs/data/resource/FilterResource.js";
 import ItemsResource from "gametrackerjs/data/resource/ItemsResource.js";
 import OptionsResource from "gametrackerjs/data/resource/OptionsResource.js";
 import SettingsResource from "gametrackerjs/data/resource/SettingsResource.js";
-// Track-OOT
 import LogicResource from "../../resource/LogicResource.js";
 import LogicGlitchedResource from "../../resource/LogicGlitchedResource.js";
 

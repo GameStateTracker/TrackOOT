@@ -1,4 +1,4 @@
-import IDBStorage from "@emcjs/core/data/storage/IDBStorage.js";
+import IDBStorage from "@emcjs/fe/data/storage/IDBStorage.js";
 import WorldResource from "gametrackerjs/data/resource/WorldResource.js";
 import SettingsObserver from "gametrackerjs/util/observer/SettingsObserver.js";
 import OptionsObserver from "gametrackerjs/util/observer/OptionsObserver.js";

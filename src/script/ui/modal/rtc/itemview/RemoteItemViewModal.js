@@ -1,5 +1,5 @@
-import SessionStorage from "@emcjs/core/data/storage/global/SessionStorage.js";
 import {uniqueKey} from "@emcjs/core/util/helper/UniqueGenerator.js";
+import SessionStorage from "@emcjs/fe/data/storage/global/SessionStorage.js";
 import Modal from "@emcjs/fe/ui/modal/Modal.js";
 import ModalDialog from "@emcjs/fe/ui/modal/ModalDialog.js";
 import "@emcjs/fe/ui/i18n/I18nLabel.js";
