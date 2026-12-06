@@ -164489,7 +164489,7 @@
                     "false": true
                 }
             },
-            "icon": "/images/icons/location.png",
+            "icon": "/images/icons/spawns.png",
             "bindsTo": [
                 "blue_warp",
                 "flight",
@@ -164526,7 +164526,7 @@
             },
             "visible": false,
             "filter": {},
-            "icon": "/images/icons/location.png",
+            "icon": "/images/icons/spawns.png",
             "bindsTo": [],
             "unbindable": false,
             "ignoreBound": true,
@@ -164596,7 +164596,7 @@
                     "false": true
                 }
             },
-            "icon": "/images/icons/location.png",
+            "icon": "/images/icons/spawns.png",
             "bindsTo": [
                 "blue_warp",
                 "flight",
@@ -164634,7 +164634,7 @@
             },
             "visible": false,
             "filter": {},
-            "icon": "/images/icons/location.png",
+            "icon": "/images/icons/spawns.png",
             "bindsTo": [],
             "unbindable": false,
             "ignoreBound": true,
@@ -164685,7 +164685,7 @@
                     "false": true
                 }
             },
-            "icon": "/images/icons/location.png",
+            "icon": "/images/icons/spawns.png",
             "bindsTo": [
                 "blue_warp",
                 "flight",
@@ -164740,7 +164740,7 @@
                     "false": true
                 }
             },
-            "icon": "/images/icons/location.png",
+            "icon": "/images/icons/spawns.png",
             "bindsTo": [
                 "blue_warp",
                 "flight",
@@ -164801,7 +164801,7 @@
                     "false": true
                 }
             },
-            "icon": "/images/icons/location.png",
+            "icon": "/images/icons/spawns.png",
             "bindsTo": [
                 "blue_warp",
                 "flight",
@@ -164838,7 +164838,7 @@
             },
             "visible": false,
             "filter": {},
-            "icon": "/images/icons/location.png",
+            "icon": "/images/icons/spawns.png",
             "bindsTo": [],
             "unbindable": false,
             "ignoreBound": true,
@@ -164888,7 +164888,7 @@
                     "false": true
                 }
             },
-            "icon": "/images/icons/location.png",
+            "icon": "/images/icons/spawns.png",
             "bindsTo": [
                 "blue_warp",
                 "flight",
@@ -164925,7 +164925,7 @@
             },
             "visible": false,
             "filter": {},
-            "icon": "/images/icons/location.png",
+            "icon": "/images/icons/spawns.png",
             "bindsTo": [],
             "unbindable": false,
             "ignoreBound": true,
@@ -164975,7 +164975,7 @@
                     "false": true
                 }
             },
-            "icon": "/images/icons/location.png",
+            "icon": "/images/icons/spawns.png",
             "bindsTo": [
                 "blue_warp",
                 "flight",
@@ -165012,7 +165012,7 @@
             },
             "visible": false,
             "filter": {},
-            "icon": "/images/icons/location.png",
+            "icon": "/images/icons/spawns.png",
             "bindsTo": [],
             "unbindable": false,
             "ignoreBound": true,
@@ -165062,7 +165062,7 @@
                     "false": true
                 }
             },
-            "icon": "/images/icons/location.png",
+            "icon": "/images/icons/spawns.png",
             "bindsTo": [
                 "blue_warp",
                 "flight",
@@ -165099,7 +165099,7 @@
             },
             "visible": false,
             "filter": {},
-            "icon": "/images/icons/location.png",
+            "icon": "/images/icons/spawns.png",
             "bindsTo": [],
             "unbindable": false,
             "ignoreBound": true,
@@ -165149,7 +165149,7 @@
                     "false": true
                 }
             },
-            "icon": "/images/icons/location.png",
+            "icon": "/images/icons/spawns.png",
             "bindsTo": [
                 "blue_warp",
                 "flight",
@@ -165186,7 +165186,7 @@
             },
             "visible": false,
             "filter": {},
-            "icon": "/images/icons/location.png",
+            "icon": "/images/icons/spawns.png",
             "bindsTo": [],
             "unbindable": false,
             "ignoreBound": true,
