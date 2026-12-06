@@ -161,4 +161,8 @@
     --gt-icon--area-hint-unknown: url("/images/icons/area_nohint.png");
     --gt-icon--area-hint-woth: url("/images/icons/area_woth.png");
     --gt-icon--area-hint-barren: url("/images/icons/area_barren.png");
+    --gt-icon--entry-type-area: url("/images/icons/area.png");
+    --gt-icon--entry-type-entrance: url("/images/icons/entrance.png");
+    /* --gt-icon--entry-type-location: url("/images/icons/location.png"); */
+    --gt-icon--world-map-settings: url("/images/icons/map_settings.png");
 }
