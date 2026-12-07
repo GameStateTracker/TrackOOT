@@ -1,5 +1,6 @@
 {
     "era": {
+        "_editor": true,
         "choice": true,
         "persist": false,
         "description": "Filter the locations to only show the choosen era.",
@@ -54,6 +55,7 @@
         ]
     },
     "era_apply": {
+        "_editor": false,
         "choice": true,
         "persist": true,
         "description": "Controls how the era filter is applied to locations and logic.",
@@ -71,6 +73,7 @@
         "badge": false
     },
     "time": {
+        "_editor": true,
         "choice": true,
         "persist": false,
         "description": "Filter the locations to only show the choosen time.",
@@ -125,6 +128,7 @@
         ]
     },
     "chests": {
+        "_editor": true,
         "choice": true,
         "persist": true,
         "description": "Filter chests.",
@@ -142,6 +146,7 @@
         "badge": false
     },
     "skulltulas": {
+        "_editor": true,
         "choice": true,
         "persist": true,
         "description": "Filter skulltulas.",
@@ -167,6 +172,7 @@
         "badge": false
     },
     "gossipstones": {
+        "_editor": true,
         "choice": true,
         "persist": true,
         "description": "Filter gossipstones.",
@@ -184,6 +190,7 @@
         "badge": false
     },
     "show_done": {
+        "_editor": false,
         "choice": true,
         "persist": true,
         "description": "Filter done locations.",
@@ -201,6 +208,7 @@
         "badge": false
     },
     "show_unavailable": {
+        "_editor": false,
         "choice": true,
         "persist": true,
         "description": "Filter unavailable locations.",
@@ -218,6 +226,7 @@
         "badge": false
     },
     "show_excluded_locations": {
+        "_editor": false,
         "choice": true,
         "persist": true,
         "description": "Filter excluded locations.",

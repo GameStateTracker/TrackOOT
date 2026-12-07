@@ -66,6 +66,12 @@ export default class APConnectModal extends Modal {
         this.#apPasswordEl = this.shadowRoot.getElementById("apPassword");
         this.#apSettingsSyncEl = this.shadowRoot.getElementById("apSettingsSync");
 
+        formEl.addEventListener("submit", () => {
+            if (!ArchipelagoController.isConnected()) {
+                this.connect();
+            }
+        });
+
         this.#purgeEl.addEventListener("click", () => this.#purgeAPState());
         this.#cancelEl.addEventListener("click", () => this.cancel());
         this.#connectEl.addEventListener("click", () => this.connect());
