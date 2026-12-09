@@ -52,6 +52,10 @@
 - add synchronization for currerntly active area to detached windows
 - make badge accessibility icons change color according to settings
 - switch to png exported icons to reduce application size
+- add song icon for song locations
+- flip treasure game map to be more accurate to the game
+- add adult part to market guardtower
+- remove boss areas from the dungeon maps, use boss areea links instead
 
 ### BUG FIXES
 

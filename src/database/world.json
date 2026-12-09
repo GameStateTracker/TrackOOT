@@ -442,7 +442,7 @@
             "tags": []
         },
         "desert.c_warp_spirit": {
-            "type": "chest",
+            "type": "warp_song",
             "logicAccess": "reach_location[desert.c_warp_spirit]",
             "visible": true,
             "filter": {
@@ -458,7 +458,7 @@
                     "false": false
                 }
             },
-            "icon": "/images/icons/chest.png",
+            "icon": "/images/icons/song.png",
             "tags": []
         },
         "desert.c_colossus_fairy": {
@@ -1100,7 +1100,7 @@
             "tags": []
         },
         "hyrule_field.c_song_of_time": {
-            "type": "chest",
+            "type": "song",
             "logicAccess": "reach_location[hyrule_field.c_song_of_time]",
             "visible": true,
             "filter": {
@@ -1116,7 +1116,7 @@
                     "false": false
                 }
             },
-            "icon": "/images/icons/chest.png",
+            "icon": "/images/icons/song.png",
             "tags": []
         },
         "hyrule_field.c_hyrule_north_grotto": {
@@ -1984,7 +1984,7 @@
             "tags": []
         },
         "lonlon.c_maron_song": {
-            "type": "chest",
+            "type": "song",
             "logicAccess": "reach_location[lonlon.c_maron_song]",
             "visible": true,
             "filter": {
@@ -2000,7 +2000,7 @@
                     "false": false
                 }
             },
-            "icon": "/images/icons/chest.png",
+            "icon": "/images/icons/song.png",
             "tags": []
         },
         "lonlon.c_hp": {
@@ -2785,7 +2785,7 @@
             "tags": []
         },
         "woods.c_saria": {
-            "type": "chest",
+            "type": "song",
             "logicAccess": "reach_location[woods.c_saria]",
             "visible": true,
             "filter": {
@@ -2801,11 +2801,11 @@
                     "false": false
                 }
             },
-            "icon": "/images/icons/chest.png",
+            "icon": "/images/icons/song.png",
             "tags": []
         },
         "woods.c_warp": {
-            "type": "chest",
+            "type": "warp_song",
             "logicAccess": "reach_location[woods.c_warp]",
             "visible": true,
             "filter": {
@@ -2821,7 +2821,7 @@
                     "false": false
                 }
             },
-            "icon": "/images/icons/chest.png",
+            "icon": "/images/icons/song.png",
             "tags": []
         },
         "woods.c_deku_theater_1": {
@@ -3333,7 +3333,7 @@
             "tags": []
         },
         "castle_town.c_warp": {
-            "type": "chest",
+            "type": "warp_song",
             "logicAccess": "reach_location[castle_town.c_warp]",
             "visible": true,
             "filter": {
@@ -3349,7 +3349,7 @@
                     "false": false
                 }
             },
-            "icon": "/images/icons/chest.png",
+            "icon": "/images/icons/song.png",
             "tags": []
         },
         "castle_town.c_light_arrows": {
@@ -3737,7 +3737,7 @@
             "tags": []
         },
         "kakariko.c_song_storm": {
-            "type": "chest",
+            "type": "song",
             "logicAccess": "reach_location[kakariko.c_song_storm]",
             "visible": true,
             "filter": {
@@ -3753,7 +3753,7 @@
                     "false": false
                 }
             },
-            "icon": "/images/icons/chest.png",
+            "icon": "/images/icons/song.png",
             "tags": []
         },
         "kakariko.c_windmill_hp": {
@@ -3877,7 +3877,7 @@
             "tags": []
         },
         "kakariko.c_sun_song": {
-            "type": "chest",
+            "type": "song",
             "logicAccess": "reach_location[kakariko.c_sun_song]",
             "visible": true,
             "filter": {
@@ -3893,7 +3893,7 @@
                     "false": false
                 }
             },
-            "icon": "/images/icons/chest.png",
+            "icon": "/images/icons/song.png",
             "tags": []
         },
         "kakariko.c_sun_song_chest": {
@@ -3937,7 +3937,7 @@
             "tags": []
         },
         "kakariko.c_warp": {
-            "type": "chest",
+            "type": "warp_song",
             "logicAccess": "reach_location[kakariko.c_warp]",
             "visible": true,
             "filter": {
@@ -3953,7 +3953,7 @@
                     "false": false
                 }
             },
-            "icon": "/images/icons/chest.png",
+            "icon": "/images/icons/song.png",
             "tags": []
         },
         "kakariko.c_impas_cow": {
@@ -4371,7 +4371,7 @@
             "tags": []
         },
         "mountain.c_warp": {
-            "type": "chest",
+            "type": "warp_song",
             "logicAccess": "reach_location[mountain.c_warp]",
             "visible": true,
             "filter": {
@@ -4387,7 +4387,7 @@
                     "false": false
                 }
             },
-            "icon": "/images/icons/chest.png",
+            "icon": "/images/icons/song.png",
             "tags": []
         },
         "mountain.c_crater_wall": {
@@ -6049,7 +6049,7 @@
             "tags": []
         },
         "ice_cavern.c_sheik": {
-            "type": "chest",
+            "type": "warp_song",
             "logicAccess": "reach_location[ice_cavern.c_sheik]",
             "visible": true,
             "filter": {
@@ -6065,7 +6065,7 @@
                     "false": false
                 }
             },
-            "icon": "/images/icons/chest.png",
+            "icon": "/images/icons/song.png",
             "tags": []
         },
         "ice_cavern_mq.c_map": {
@@ -42874,15 +42874,28 @@
             },
             "filter": {
                 "era": {
+                    "both": true,
                     "child": true,
-                    "adult": true
+                    "adult": false
                 },
                 "time": {
+                    "both": true,
                     "day": true,
                     "night": true
                 },
                 "chests": {
+                    "true": true,
                     "false": false
+                },
+                "skulltulas": {
+                    "true": true,
+                    "dungeons": true,
+                    "overworld": true,
+                    "false": true
+                },
+                "gossipstones": {
+                    "true": true,
+                    "false": true
                 }
             },
             "icon": "/images/icons/rupee.png",
@@ -42908,15 +42921,28 @@
             },
             "filter": {
                 "era": {
+                    "both": true,
                     "child": true,
-                    "adult": true
+                    "adult": false
                 },
                 "time": {
+                    "both": true,
                     "day": true,
                     "night": true
                 },
                 "chests": {
+                    "true": true,
                     "false": false
+                },
+                "skulltulas": {
+                    "true": true,
+                    "dungeons": true,
+                    "overworld": true,
+                    "false": true
+                },
+                "gossipstones": {
+                    "true": true,
+                    "false": true
                 }
             },
             "icon": "/images/icons/rupee.png",
@@ -44220,15 +44246,28 @@
             },
             "filter": {
                 "era": {
-                    "child": true,
+                    "both": true,
+                    "child": false,
                     "adult": true
                 },
                 "time": {
+                    "both": true,
                     "day": true,
                     "night": true
                 },
                 "chests": {
+                    "true": true,
                     "false": false
+                },
+                "skulltulas": {
+                    "true": true,
+                    "dungeons": true,
+                    "overworld": true,
+                    "false": true
+                },
+                "gossipstones": {
+                    "true": true,
+                    "false": true
                 }
             },
             "icon": "/images/icons/rupee.png",
@@ -44254,15 +44293,28 @@
             },
             "filter": {
                 "era": {
-                    "child": true,
+                    "both": true,
+                    "child": false,
                     "adult": true
                 },
                 "time": {
+                    "both": true,
                     "day": true,
                     "night": true
                 },
                 "chests": {
+                    "true": true,
                     "false": false
+                },
+                "skulltulas": {
+                    "true": true,
+                    "dungeons": true,
+                    "overworld": true,
+                    "false": true
+                },
+                "gossipstones": {
+                    "true": true,
+                    "false": true
                 }
             },
             "icon": "/images/icons/rupee.png",
@@ -44288,15 +44340,28 @@
             },
             "filter": {
                 "era": {
-                    "child": true,
+                    "both": true,
+                    "child": false,
                     "adult": true
                 },
                 "time": {
+                    "both": true,
                     "day": true,
                     "night": true
                 },
                 "chests": {
+                    "true": true,
                     "false": false
+                },
+                "skulltulas": {
+                    "true": true,
+                    "dungeons": true,
+                    "overworld": true,
+                    "false": true
+                },
+                "gossipstones": {
+                    "true": true,
+                    "false": true
                 }
             },
             "icon": "/images/icons/rupee.png",
@@ -44322,15 +44387,28 @@
             },
             "filter": {
                 "era": {
-                    "child": true,
+                    "both": true,
+                    "child": false,
                     "adult": true
                 },
                 "time": {
+                    "both": true,
                     "day": true,
                     "night": true
                 },
                 "chests": {
+                    "true": true,
                     "false": false
+                },
+                "skulltulas": {
+                    "true": true,
+                    "dungeons": true,
+                    "overworld": true,
+                    "false": true
+                },
+                "gossipstones": {
+                    "true": true,
+                    "false": true
                 }
             },
             "icon": "/images/icons/rupee.png",
@@ -44356,15 +44434,28 @@
             },
             "filter": {
                 "era": {
-                    "child": true,
+                    "both": true,
+                    "child": false,
                     "adult": true
                 },
                 "time": {
+                    "both": true,
                     "day": true,
                     "night": true
                 },
                 "chests": {
+                    "true": true,
                     "false": false
+                },
+                "skulltulas": {
+                    "true": true,
+                    "dungeons": true,
+                    "overworld": true,
+                    "false": true
+                },
+                "gossipstones": {
+                    "true": true,
+                    "false": true
                 }
             },
             "icon": "/images/icons/rupee.png",
@@ -44390,15 +44481,28 @@
             },
             "filter": {
                 "era": {
-                    "child": true,
+                    "both": true,
+                    "child": false,
                     "adult": true
                 },
                 "time": {
+                    "both": true,
                     "day": true,
                     "night": true
                 },
                 "chests": {
+                    "true": true,
                     "false": false
+                },
+                "skulltulas": {
+                    "true": true,
+                    "dungeons": true,
+                    "overworld": true,
+                    "false": true
+                },
+                "gossipstones": {
+                    "true": true,
+                    "false": true
                 }
             },
             "icon": "/images/icons/rupee.png",
@@ -44424,15 +44528,28 @@
             },
             "filter": {
                 "era": {
-                    "child": true,
+                    "both": true,
+                    "child": false,
                     "adult": true
                 },
                 "time": {
+                    "both": true,
                     "day": true,
                     "night": true
                 },
                 "chests": {
+                    "true": true,
                     "false": false
+                },
+                "skulltulas": {
+                    "true": true,
+                    "dungeons": true,
+                    "overworld": true,
+                    "false": true
+                },
+                "gossipstones": {
+                    "true": true,
+                    "false": true
                 }
             },
             "icon": "/images/icons/rupee.png",
@@ -44458,15 +44575,28 @@
             },
             "filter": {
                 "era": {
+                    "both": true,
                     "child": true,
-                    "adult": true
+                    "adult": false
                 },
                 "time": {
+                    "both": true,
                     "day": true,
                     "night": true
                 },
                 "chests": {
+                    "true": true,
                     "false": false
+                },
+                "skulltulas": {
+                    "true": true,
+                    "dungeons": true,
+                    "overworld": true,
+                    "false": true
+                },
+                "gossipstones": {
+                    "true": true,
+                    "false": true
                 }
             },
             "icon": "/images/icons/rupee.png",
@@ -44492,15 +44622,28 @@
             },
             "filter": {
                 "era": {
+                    "both": true,
                     "child": true,
-                    "adult": true
+                    "adult": false
                 },
                 "time": {
+                    "both": true,
                     "day": true,
                     "night": true
                 },
                 "chests": {
+                    "true": true,
                     "false": false
+                },
+                "skulltulas": {
+                    "true": true,
+                    "dungeons": true,
+                    "overworld": true,
+                    "false": true
+                },
+                "gossipstones": {
+                    "true": true,
+                    "false": true
                 }
             },
             "icon": "/images/icons/rupee.png",
@@ -44526,15 +44669,28 @@
             },
             "filter": {
                 "era": {
+                    "both": true,
                     "child": true,
-                    "adult": true
+                    "adult": false
                 },
                 "time": {
+                    "both": true,
                     "day": true,
                     "night": true
                 },
                 "chests": {
+                    "true": true,
                     "false": false
+                },
+                "skulltulas": {
+                    "true": true,
+                    "dungeons": true,
+                    "overworld": true,
+                    "false": true
+                },
+                "gossipstones": {
+                    "true": true,
+                    "false": true
                 }
             },
             "icon": "/images/icons/rupee.png",
@@ -44560,15 +44716,28 @@
             },
             "filter": {
                 "era": {
+                    "both": true,
                     "child": true,
-                    "adult": true
+                    "adult": false
                 },
                 "time": {
+                    "both": true,
                     "day": true,
                     "night": true
                 },
                 "chests": {
+                    "true": true,
                     "false": false
+                },
+                "skulltulas": {
+                    "true": true,
+                    "dungeons": true,
+                    "overworld": true,
+                    "false": true
+                },
+                "gossipstones": {
+                    "true": true,
+                    "false": true
                 }
             },
             "icon": "/images/icons/rupee.png",
@@ -44594,15 +44763,28 @@
             },
             "filter": {
                 "era": {
+                    "both": true,
                     "child": true,
-                    "adult": true
+                    "adult": false
                 },
                 "time": {
+                    "both": true,
                     "day": true,
                     "night": true
                 },
                 "chests": {
+                    "true": true,
                     "false": false
+                },
+                "skulltulas": {
+                    "true": true,
+                    "dungeons": true,
+                    "overworld": true,
+                    "false": true
+                },
+                "gossipstones": {
+                    "true": true,
+                    "false": true
                 }
             },
             "icon": "/images/icons/rupee.png",
@@ -44628,15 +44810,28 @@
             },
             "filter": {
                 "era": {
+                    "both": true,
                     "child": true,
-                    "adult": true
+                    "adult": false
                 },
                 "time": {
+                    "both": true,
                     "day": true,
                     "night": true
                 },
                 "chests": {
+                    "true": true,
                     "false": false
+                },
+                "skulltulas": {
+                    "true": true,
+                    "dungeons": true,
+                    "overworld": true,
+                    "false": true
+                },
+                "gossipstones": {
+                    "true": true,
+                    "false": true
                 }
             },
             "icon": "/images/icons/rupee.png",
@@ -44662,15 +44857,28 @@
             },
             "filter": {
                 "era": {
+                    "both": true,
                     "child": true,
-                    "adult": true
+                    "adult": false
                 },
                 "time": {
+                    "both": true,
                     "day": true,
                     "night": true
                 },
                 "chests": {
+                    "true": true,
                     "false": false
+                },
+                "skulltulas": {
+                    "true": true,
+                    "dungeons": true,
+                    "overworld": true,
+                    "false": true
+                },
+                "gossipstones": {
+                    "true": true,
+                    "false": true
                 }
             },
             "icon": "/images/icons/rupee.png",
@@ -44696,15 +44904,28 @@
             },
             "filter": {
                 "era": {
+                    "both": true,
                     "child": true,
-                    "adult": true
+                    "adult": false
                 },
                 "time": {
+                    "both": true,
                     "day": true,
                     "night": true
                 },
                 "chests": {
+                    "true": true,
                     "false": false
+                },
+                "skulltulas": {
+                    "true": true,
+                    "dungeons": true,
+                    "overworld": true,
+                    "false": true
+                },
+                "gossipstones": {
+                    "true": true,
+                    "false": true
                 }
             },
             "icon": "/images/icons/rupee.png",
@@ -55544,7 +55765,7 @@
             "tags": []
         },
         "castle_town.c_lullaby": {
-            "type": "chest",
+            "type": "song",
             "logicAccess": "reach_location[castle_town.c_lullaby]",
             "visible": {
                 "type": "not",
@@ -55579,7 +55800,7 @@
                     "false": true
                 }
             },
-            "icon": "/images/icons/chest.png",
+            "icon": "/images/icons/song.png",
             "tags": [
                 "child",
                 "overworld",
@@ -67285,8 +67506,8 @@
                             "name": "desert.crate_after_quicksand_1"
                         },
                         "pos": {
-                            "x": 1212,
-                            "y": 1051,
+                            "x": 1200,
+                            "y": 1071,
                             "scale": 60
                         },
                         "visible": true,
@@ -67300,8 +67521,8 @@
                             "name": "desert.crate_after_quicksand_2"
                         },
                         "pos": {
-                            "x": 1200,
-                            "y": 1070,
+                            "x": 1188,
+                            "y": 1091,
                             "scale": 60
                         },
                         "visible": true,
@@ -67315,8 +67536,8 @@
                             "name": "desert.crate_after_quicksand_3"
                         },
                         "pos": {
-                            "x": 1188,
-                            "y": 1091,
+                            "x": 1212,
+                            "y": 1051,
                             "scale": 60
                         },
                         "visible": true,
@@ -68186,7 +68407,7 @@
                         },
                         "pos": {
                             "x": 1780,
-                            "y": 71,
+                            "y": 69,
                             "scale": 45
                         },
                         "visible": true,
@@ -70077,8 +70298,8 @@
                             "name": "lonlon.open_grotto"
                         },
                         "pos": {
-                            "x": 1607,
-                            "y": 2335,
+                            "x": 1698,
+                            "y": 2258,
                             "scale": 100
                         },
                         "visible": true,
@@ -70092,8 +70313,8 @@
                             "name": "ranch_grotto_gateway -> grotto_ranch_gateway"
                         },
                         "pos": {
-                            "x": 1607,
-                            "y": 2335,
+                            "x": 1698,
+                            "y": 2258,
                             "scale": 100
                         },
                         "visible": true,
@@ -73572,8 +73793,8 @@
                             "name": "kakariko.adult_arrows_crate"
                         },
                         "pos": {
-                            "x": 1250,
-                            "y": 838,
+                            "x": 1089,
+                            "y": 527,
                             "scale": 60
                         },
                         "visible": true,
@@ -73894,7 +74115,7 @@
                         },
                         "pos": {
                             "x": 1100,
-                            "y": 1028,
+                            "y": 1056,
                             "scale": 35
                         },
                         "visible": true,
@@ -73924,7 +74145,7 @@
                         },
                         "pos": {
                             "x": 1100,
-                            "y": 1056,
+                            "y": 1028,
                             "scale": 35
                         },
                         "visible": true,
@@ -75244,8 +75465,8 @@
                             "name": "crater.child_blue_rupee_2"
                         },
                         "pos": {
-                            "x": 1289,
-                            "y": 657,
+                            "x": 1277,
+                            "y": 678,
                             "scale": 35
                         },
                         "visible": true,
@@ -75274,8 +75495,8 @@
                             "name": "crater.child_blue_rupee_4"
                         },
                         "pos": {
-                            "x": 1277,
-                            "y": 678,
+                            "x": 1289,
+                            "y": 657,
                             "scale": 35
                         },
                         "visible": true,
@@ -75290,7 +75511,7 @@
                         },
                         "pos": {
                             "x": 1265,
-                            "y": 669,
+                            "y": 653,
                             "scale": 35
                         },
                         "visible": true,
@@ -75305,7 +75526,7 @@
                         },
                         "pos": {
                             "x": 1265,
-                            "y": 653,
+                            "y": 669,
                             "scale": 35
                         },
                         "visible": true,
@@ -75334,8 +75555,8 @@
                             "name": "crater.adult_green_rupee_1"
                         },
                         "pos": {
-                            "x": 1279,
-                            "y": 872,
+                            "x": 1278,
+                            "y": 900,
                             "scale": 35
                         },
                         "visible": true,
@@ -75349,8 +75570,8 @@
                             "name": "crater.adult_green_rupee_2"
                         },
                         "pos": {
-                            "x": 1289,
-                            "y": 880,
+                            "x": 1290,
+                            "y": 893,
                             "scale": 35
                         },
                         "visible": true,
@@ -75364,8 +75585,8 @@
                             "name": "crater.adult_green_rupee_3"
                         },
                         "pos": {
-                            "x": 1289,
-                            "y": 894,
+                            "x": 1290,
+                            "y": 880,
                             "scale": 35
                         },
                         "visible": true,
@@ -75379,8 +75600,8 @@
                             "name": "crater.adult_green_rupee_4"
                         },
                         "pos": {
-                            "x": 1280,
-                            "y": 900,
+                            "x": 1279,
+                            "y": 872,
                             "scale": 35
                         },
                         "visible": true,
@@ -75395,7 +75616,7 @@
                         },
                         "pos": {
                             "x": 1267,
-                            "y": 894,
+                            "y": 879,
                             "scale": 35
                         },
                         "visible": true,
@@ -75410,7 +75631,7 @@
                         },
                         "pos": {
                             "x": 1267,
-                            "y": 879,
+                            "y": 894,
                             "scale": 35
                         },
                         "visible": true,
@@ -75615,8 +75836,8 @@
                             "name": "goron.s_maze_center_child"
                         },
                         "pos": {
-                            "x": 154,
-                            "y": 177,
+                            "x": 205,
+                            "y": 220,
                             "scale": 100
                         },
                         "visible": true,
@@ -76345,8 +76566,8 @@
                             "name": "zoras.pot_1"
                         },
                         "pos": {
-                            "x": 947,
-                            "y": 1297,
+                            "x": 921,
+                            "y": 1313,
                             "scale": 60
                         },
                         "visible": true,
@@ -76360,7 +76581,7 @@
                             "name": "zoras.pot_2"
                         },
                         "pos": {
-                            "x": 921,
+                            "x": 791,
                             "y": 1313,
                             "scale": 60
                         },
@@ -76375,8 +76596,8 @@
                             "name": "zoras.pot_3"
                         },
                         "pos": {
-                            "x": 790,
-                            "y": 1259,
+                            "x": 947,
+                            "y": 1297,
                             "scale": 60
                         },
                         "visible": true,
@@ -76390,8 +76611,8 @@
                             "name": "zoras.pot_4"
                         },
                         "pos": {
-                            "x": 791,
-                            "y": 1313,
+                            "x": 790,
+                            "y": 1259,
                             "scale": 60
                         },
                         "visible": true,
@@ -76688,7 +76909,7 @@
                             "name": "zoras.near_jabu_pot_1"
                         },
                         "pos": {
-                            "x": 597,
+                            "x": 561,
                             "y": 936,
                             "scale": 60
                         },
@@ -76703,7 +76924,7 @@
                             "name": "zoras.near_jabu_pot_2"
                         },
                         "pos": {
-                            "x": 561,
+                            "x": 597,
                             "y": 936,
                             "scale": 60
                         },
@@ -77613,7 +77834,7 @@
                         },
                         "pos": {
                             "x": 499,
-                            "y": 514,
+                            "y": 539,
                             "scale": 35
                         },
                         "visible": true,
@@ -77643,7 +77864,7 @@
                         },
                         "pos": {
                             "x": 499,
-                            "y": 539,
+                            "y": 514,
                             "scale": 35
                         },
                         "visible": true,
@@ -77762,8 +77983,8 @@
                             "name": "well.west_inner_room_flying_pot_1"
                         },
                         "pos": {
-                            "x": 657,
-                            "y": 168,
+                            "x": 682,
+                            "y": 182,
                             "scale": 35
                         },
                         "visible": true,
@@ -77792,8 +78013,8 @@
                             "name": "well.west_inner_room_flying_pot_3"
                         },
                         "pos": {
-                            "x": 682,
-                            "y": 182,
+                            "x": 657,
+                            "y": 168,
                             "scale": 35
                         },
                         "visible": true,
@@ -77912,36 +78133,6 @@
                             "name": "well.center_room_pit_fall_blue_rupee_1"
                         },
                         "pos": {
-                            "x": 1539,
-                            "y": 306,
-                            "scale": 35
-                        },
-                        "visible": true,
-                        "ignoreEntryVisibility": false,
-                        "mapOnly": false,
-                        "rootOnly": false
-                    },
-                    {
-                        "ref": {
-                            "type": "Location",
-                            "name": "well.center_room_pit_fall_blue_rupee_2"
-                        },
-                        "pos": {
-                            "x": 1553,
-                            "y": 284,
-                            "scale": 35
-                        },
-                        "visible": true,
-                        "ignoreEntryVisibility": false,
-                        "mapOnly": false,
-                        "rootOnly": false
-                    },
-                    {
-                        "ref": {
-                            "type": "Location",
-                            "name": "well.center_room_pit_fall_blue_rupee_3"
-                        },
-                        "pos": {
                             "x": 1572,
                             "y": 290,
                             "scale": 35
@@ -77954,7 +78145,7 @@
                     {
                         "ref": {
                             "type": "Location",
-                            "name": "well.center_room_pit_fall_blue_rupee_4"
+                            "name": "well.center_room_pit_fall_blue_rupee_2"
                         },
                         "pos": {
                             "x": 1586,
@@ -77969,11 +78160,41 @@
                     {
                         "ref": {
                             "type": "Location",
-                            "name": "well.center_room_pit_fall_blue_rupee_5"
+                            "name": "well.center_room_pit_fall_blue_rupee_3"
                         },
                         "pos": {
                             "x": 1582,
                             "y": 318,
+                            "scale": 35
+                        },
+                        "visible": true,
+                        "ignoreEntryVisibility": false,
+                        "mapOnly": false,
+                        "rootOnly": false
+                    },
+                    {
+                        "ref": {
+                            "type": "Location",
+                            "name": "well.center_room_pit_fall_blue_rupee_4"
+                        },
+                        "pos": {
+                            "x": 1539,
+                            "y": 306,
+                            "scale": 35
+                        },
+                        "visible": true,
+                        "ignoreEntryVisibility": false,
+                        "mapOnly": false,
+                        "rootOnly": false
+                    },
+                    {
+                        "ref": {
+                            "type": "Location",
+                            "name": "well.center_room_pit_fall_blue_rupee_5"
+                        },
+                        "pos": {
+                            "x": 1553,
+                            "y": 284,
                             "scale": 35
                         },
                         "visible": true,
@@ -78017,21 +78238,6 @@
                             "name": "well.basement_pot_3"
                         },
                         "pos": {
-                            "x": 1644,
-                            "y": 176,
-                            "scale": 35
-                        },
-                        "visible": true,
-                        "ignoreEntryVisibility": false,
-                        "mapOnly": false,
-                        "rootOnly": false
-                    },
-                    {
-                        "ref": {
-                            "type": "Location",
-                            "name": "well.basement_pot_4"
-                        },
-                        "pos": {
                             "x": 1637,
                             "y": 192,
                             "scale": 35
@@ -78044,82 +78250,7 @@
                     {
                         "ref": {
                             "type": "Location",
-                            "name": "well.basement_pot_5"
-                        },
-                        "pos": {
-                            "x": 1633,
-                            "y": 206,
-                            "scale": 35
-                        },
-                        "visible": true,
-                        "ignoreEntryVisibility": false,
-                        "mapOnly": false,
-                        "rootOnly": false
-                    },
-                    {
-                        "ref": {
-                            "type": "Location",
-                            "name": "well.basement_pot_6"
-                        },
-                        "pos": {
-                            "x": 1649,
-                            "y": 209,
-                            "scale": 35
-                        },
-                        "visible": true,
-                        "ignoreEntryVisibility": false,
-                        "mapOnly": false,
-                        "rootOnly": false
-                    },
-                    {
-                        "ref": {
-                            "type": "Location",
-                            "name": "well.basement_pot_7"
-                        },
-                        "pos": {
-                            "x": 1667,
-                            "y": 208,
-                            "scale": 35
-                        },
-                        "visible": true,
-                        "ignoreEntryVisibility": false,
-                        "mapOnly": false,
-                        "rootOnly": false
-                    },
-                    {
-                        "ref": {
-                            "type": "Location",
-                            "name": "well.basement_pot_8"
-                        },
-                        "pos": {
-                            "x": 1721,
-                            "y": 134,
-                            "scale": 35
-                        },
-                        "visible": true,
-                        "ignoreEntryVisibility": false,
-                        "mapOnly": false,
-                        "rootOnly": false
-                    },
-                    {
-                        "ref": {
-                            "type": "Location",
-                            "name": "well.basement_pot_9"
-                        },
-                        "pos": {
-                            "x": 1720,
-                            "y": 148,
-                            "scale": 35
-                        },
-                        "visible": true,
-                        "ignoreEntryVisibility": false,
-                        "mapOnly": false,
-                        "rootOnly": false
-                    },
-                    {
-                        "ref": {
-                            "type": "Location",
-                            "name": "well.basement_pot_10"
+                            "name": "well.basement_pot_4"
                         },
                         "pos": {
                             "x": 1721,
@@ -78134,7 +78265,82 @@
                     {
                         "ref": {
                             "type": "Location",
-                            "name": "well.basement_pot_11"
+                            "name": "well.basement_pot_5"
+                        },
+                        "pos": {
+                            "x": 1667,
+                            "y": 208,
+                            "scale": 35
+                        },
+                        "visible": true,
+                        "ignoreEntryVisibility": false,
+                        "mapOnly": false,
+                        "rootOnly": false
+                    },
+                    {
+                        "ref": {
+                            "type": "Location",
+                            "name": "well.basement_pot_6"
+                        },
+                        "pos": {
+                            "x": 1751,
+                            "y": 161,
+                            "scale": 35
+                        },
+                        "visible": true,
+                        "ignoreEntryVisibility": false,
+                        "mapOnly": false,
+                        "rootOnly": false
+                    },
+                    {
+                        "ref": {
+                            "type": "Location",
+                            "name": "well.basement_pot_7"
+                        },
+                        "pos": {
+                            "x": 1721,
+                            "y": 134,
+                            "scale": 35
+                        },
+                        "visible": true,
+                        "ignoreEntryVisibility": false,
+                        "mapOnly": false,
+                        "rootOnly": false
+                    },
+                    {
+                        "ref": {
+                            "type": "Location",
+                            "name": "well.basement_pot_8"
+                        },
+                        "pos": {
+                            "x": 1720,
+                            "y": 148,
+                            "scale": 35
+                        },
+                        "visible": true,
+                        "ignoreEntryVisibility": false,
+                        "mapOnly": false,
+                        "rootOnly": false
+                    },
+                    {
+                        "ref": {
+                            "type": "Location",
+                            "name": "well.basement_pot_9"
+                        },
+                        "pos": {
+                            "x": 1649,
+                            "y": 209,
+                            "scale": 35
+                        },
+                        "visible": true,
+                        "ignoreEntryVisibility": false,
+                        "mapOnly": false,
+                        "rootOnly": false
+                    },
+                    {
+                        "ref": {
+                            "type": "Location",
+                            "name": "well.basement_pot_10"
                         },
                         "pos": {
                             "x": 1736,
@@ -78149,11 +78355,26 @@
                     {
                         "ref": {
                             "type": "Location",
+                            "name": "well.basement_pot_11"
+                        },
+                        "pos": {
+                            "x": 1633,
+                            "y": 206,
+                            "scale": 35
+                        },
+                        "visible": true,
+                        "ignoreEntryVisibility": false,
+                        "mapOnly": false,
+                        "rootOnly": false
+                    },
+                    {
+                        "ref": {
+                            "type": "Location",
                             "name": "well.basement_pot_12"
                         },
                         "pos": {
-                            "x": 1751,
-                            "y": 161,
+                            "x": 1644,
+                            "y": 176,
                             "scale": 35
                         },
                         "visible": true,
@@ -78755,8 +78976,8 @@
                             "name": "ice_cavern.spinning_blade_pot_1"
                         },
                         "pos": {
-                            "x": 1030,
-                            "y": 1091,
+                            "x": 995,
+                            "y": 850,
                             "scale": 40
                         },
                         "visible": true,
@@ -78785,8 +79006,8 @@
                             "name": "ice_cavern.spinning_blade_pot_3"
                         },
                         "pos": {
-                            "x": 995,
-                            "y": 850,
+                            "x": 1030,
+                            "y": 1091,
                             "scale": 40
                         },
                         "visible": true,
@@ -78905,8 +79126,8 @@
                             "name": "ice_cavern.map_room_recovery_heart_1"
                         },
                         "pos": {
-                            "x": 1288,
-                            "y": 266,
+                            "x": 1293,
+                            "y": 234,
                             "scale": 51
                         },
                         "visible": true,
@@ -78935,8 +79156,8 @@
                             "name": "ice_cavern.map_room_recovery_heart_3"
                         },
                         "pos": {
-                            "x": 1293,
-                            "y": 234,
+                            "x": 1288,
+                            "y": 266,
                             "scale": 51
                         },
                         "visible": true,
@@ -79085,8 +79306,8 @@
                             "name": "ice_cavern.block_room_red_rupee_1"
                         },
                         "pos": {
-                            "x": 158,
-                            "y": 853,
+                            "x": 137,
+                            "y": 862,
                             "scale": 51
                         },
                         "visible": true,
@@ -79100,8 +79321,8 @@
                             "name": "ice_cavern.block_room_red_rupee_2"
                         },
                         "pos": {
-                            "x": 137,
-                            "y": 862,
+                            "x": 156,
+                            "y": 854,
                             "scale": 51
                         },
                         "visible": true,
@@ -81135,8 +81356,8 @@
                             "name": "deku.basement_recovery_heart_1"
                         },
                         "pos": {
-                            "x": 1851,
-                            "y": 852,
+                            "x": 1716,
+                            "y": 859,
                             "scale": 75
                         },
                         "visible": true,
@@ -81165,8 +81386,8 @@
                             "name": "deku.basement_recovery_heart_3"
                         },
                         "pos": {
-                            "x": 1716,
-                            "y": 859,
+                            "x": 1851,
+                            "y": 852,
                             "scale": 75
                         },
                         "visible": true,
@@ -81926,8 +82147,8 @@
                             "name": "dodongo.right_side_pot_5"
                         },
                         "pos": {
-                            "x": 814,
-                            "y": 528,
+                            "x": 802,
+                            "y": 511,
                             "scale": 25
                         },
                         "visible": true,
@@ -81941,8 +82162,8 @@
                             "name": "dodongo.right_side_pot_6"
                         },
                         "pos": {
-                            "x": 802,
-                            "y": 511,
+                            "x": 814,
+                            "y": 528,
                             "scale": 25
                         },
                         "visible": true,
@@ -81971,8 +82192,8 @@
                             "name": "dodongo.lower_lizalfos_pot_1"
                         },
                         "pos": {
-                            "x": 803,
-                            "y": 303,
+                            "x": 688,
+                            "y": 376,
                             "scale": 25
                         },
                         "visible": true,
@@ -81986,8 +82207,8 @@
                             "name": "dodongo.lower_lizalfos_pot_2"
                         },
                         "pos": {
-                            "x": 812,
-                            "y": 303,
+                            "x": 692,
+                            "y": 366,
                             "scale": 25
                         },
                         "visible": true,
@@ -82001,8 +82222,8 @@
                             "name": "dodongo.lower_lizalfos_pot_3"
                         },
                         "pos": {
-                            "x": 688,
-                            "y": 376,
+                            "x": 803,
+                            "y": 303,
                             "scale": 25
                         },
                         "visible": true,
@@ -82016,8 +82237,8 @@
                             "name": "dodongo.lower_lizalfos_pot_4"
                         },
                         "pos": {
-                            "x": 692,
-                            "y": 366,
+                            "x": 812,
+                            "y": 303,
                             "scale": 25
                         },
                         "visible": true,
@@ -82061,8 +82282,8 @@
                             "name": "dodongo.torch_room_pot_2"
                         },
                         "pos": {
-                            "x": 581,
-                            "y": 390,
+                            "x": 580,
+                            "y": 478,
                             "scale": 25
                         },
                         "visible": true,
@@ -82076,8 +82297,8 @@
                             "name": "dodongo.torch_room_pot_3"
                         },
                         "pos": {
-                            "x": 639,
-                            "y": 405,
+                            "x": 581,
+                            "y": 390,
                             "scale": 25
                         },
                         "visible": true,
@@ -82091,8 +82312,8 @@
                             "name": "dodongo.torch_room_pot_4"
                         },
                         "pos": {
-                            "x": 580,
-                            "y": 478,
+                            "x": 639,
+                            "y": 405,
                             "scale": 25
                         },
                         "visible": true,
@@ -82256,8 +82477,8 @@
                             "name": "dodongo.single_eye_switch_room_pot_2"
                         },
                         "pos": {
-                            "x": 1699,
-                            "y": 620,
+                            "x": 1747,
+                            "y": 384,
                             "scale": 25
                         },
                         "visible": true,
@@ -82301,8 +82522,8 @@
                             "name": "dodongo.double_eye_switch_room_pot_1"
                         },
                         "pos": {
-                            "x": 1719,
-                            "y": 542,
+                            "x": 1640,
+                            "y": 498,
                             "scale": 25
                         },
                         "visible": true,
@@ -82316,8 +82537,8 @@
                             "name": "dodongo.double_eye_switch_room_pot_2"
                         },
                         "pos": {
-                            "x": 1640,
-                            "y": 498,
+                            "x": 1719,
+                            "y": 542,
                             "scale": 25
                         },
                         "visible": true,
@@ -82331,8 +82552,8 @@
                             "name": "dodongo.blade_room_pot_1"
                         },
                         "pos": {
-                            "x": 1523,
-                            "y": 562,
+                            "x": 1500,
+                            "y": 570,
                             "scale": 38
                         },
                         "visible": true,
@@ -82346,8 +82567,8 @@
                             "name": "dodongo.blade_room_pot_2"
                         },
                         "pos": {
-                            "x": 1500,
-                            "y": 570,
+                            "x": 1523,
+                            "y": 562,
                             "scale": 38
                         },
                         "visible": true,
@@ -82376,9 +82597,9 @@
                             "name": "dodongo.c_near_bomb_bag_salesman_1"
                         },
                         "pos": {
-                            "x": 1498,
-                            "y": 382,
-                            "scale": 25
+                            "x": 1502,
+                            "y": 386,
+                            "scale": 50
                         },
                         "visible": true,
                         "ignoreEntryVisibility": false,
@@ -82391,9 +82612,9 @@
                             "name": "dodongo.c_near_bomb_bag_salesman_2"
                         },
                         "pos": {
-                            "x": 1549,
-                            "y": 381,
-                            "scale": 25
+                            "x": 1547,
+                            "y": 386,
+                            "scale": 50
                         },
                         "visible": true,
                         "ignoreEntryVisibility": false,
@@ -82436,8 +82657,8 @@
                             "name": "dodongo.last_block_pot_1"
                         },
                         "pos": {
-                            "x": 468,
-                            "y": 152,
+                            "x": 336,
+                            "y": 139,
                             "scale": 25
                         },
                         "visible": true,
@@ -82466,8 +82687,8 @@
                             "name": "dodongo.last_block_pot_3"
                         },
                         "pos": {
-                            "x": 336,
-                            "y": 139,
+                            "x": 468,
+                            "y": 152,
                             "scale": 25
                         },
                         "visible": true,
@@ -84295,8 +84516,8 @@
                             "name": "jabujabu.barinade_pot_1"
                         },
                         "pos": {
-                            "x": 732,
-                            "y": 847,
+                            "x": 945,
+                            "y": 635,
                             "scale": 45
                         },
                         "visible": {
@@ -84312,25 +84533,6 @@
                         "ref": {
                             "type": "Location",
                             "name": "jabujabu.barinade_pot_2"
-                        },
-                        "pos": {
-                            "x": 733,
-                            "y": 707,
-                            "scale": 45
-                        },
-                        "visible": {
-                            "type": "state",
-                            "ref": "option[shuffle_bosses]",
-                            "value": "shuffle_bosses_off"
-                        },
-                        "ignoreEntryVisibility": false,
-                        "mapOnly": false,
-                        "rootOnly": false
-                    },
-                    {
-                        "ref": {
-                            "type": "Location",
-                            "name": "jabujabu.barinade_pot_3"
                         },
                         "pos": {
                             "x": 805,
@@ -84349,11 +84551,30 @@
                     {
                         "ref": {
                             "type": "Location",
+                            "name": "jabujabu.barinade_pot_3"
+                        },
+                        "pos": {
+                            "x": 733,
+                            "y": 707,
+                            "scale": 45
+                        },
+                        "visible": {
+                            "type": "state",
+                            "ref": "option[shuffle_bosses]",
+                            "value": "shuffle_bosses_off"
+                        },
+                        "ignoreEntryVisibility": false,
+                        "mapOnly": false,
+                        "rootOnly": false
+                    },
+                    {
+                        "ref": {
+                            "type": "Location",
                             "name": "jabujabu.barinade_pot_4"
                         },
                         "pos": {
-                            "x": 945,
-                            "y": 639,
+                            "x": 1018,
+                            "y": 707,
                             "scale": 45
                         },
                         "visible": {
@@ -84372,7 +84593,7 @@
                         },
                         "pos": {
                             "x": 1018,
-                            "y": 708,
+                            "y": 845,
                             "scale": 45
                         },
                         "visible": {
@@ -84390,7 +84611,7 @@
                             "name": "jabujabu.barinade_pot_6"
                         },
                         "pos": {
-                            "x": 1018,
+                            "x": 733,
                             "y": 845,
                             "scale": 45
                         },
@@ -85065,12 +85286,28 @@
             "visibleIfEmpty": true,
             "filter": {
                 "era": {
+                    "both": true,
                     "child": true,
                     "adult": true
                 },
                 "time": {
+                    "both": true,
                     "day": true,
                     "night": true
+                },
+                "chests": {
+                    "true": true,
+                    "false": true
+                },
+                "skulltulas": {
+                    "true": true,
+                    "dungeons": true,
+                    "overworld": true,
+                    "false": true
+                },
+                "gossipstones": {
+                    "true": true,
+                    "false": true
                 }
             },
             "listContents": true,
@@ -85093,8 +85330,8 @@
                             "name": "jabujabu.barinade_pot_1"
                         },
                         "pos": {
-                            "x": 19,
-                            "y": 234,
+                            "x": 235,
+                            "y": 21,
                             "scale": 60
                         },
                         "visible": true,
@@ -85108,8 +85345,8 @@
                             "name": "jabujabu.barinade_pot_2"
                         },
                         "pos": {
-                            "x": 21,
-                            "y": 94,
+                            "x": 93,
+                            "y": 21,
                             "scale": 60
                         },
                         "visible": true,
@@ -85123,8 +85360,8 @@
                             "name": "jabujabu.barinade_pot_3"
                         },
                         "pos": {
-                            "x": 97,
-                            "y": 20,
+                            "x": 21,
+                            "y": 92,
                             "scale": 60
                         },
                         "visible": true,
@@ -85138,8 +85375,8 @@
                             "name": "jabujabu.barinade_pot_4"
                         },
                         "pos": {
-                            "x": 237,
-                            "y": 24,
+                            "x": 306,
+                            "y": 92,
                             "scale": 60
                         },
                         "visible": true,
@@ -85153,8 +85390,8 @@
                             "name": "jabujabu.barinade_pot_5"
                         },
                         "pos": {
-                            "x": 308,
-                            "y": 97,
+                            "x": 306,
+                            "y": 233,
                             "scale": 60
                         },
                         "visible": true,
@@ -85168,7 +85405,7 @@
                             "name": "jabujabu.barinade_pot_6"
                         },
                         "pos": {
-                            "x": 308,
+                            "x": 21,
                             "y": 233,
                             "scale": 60
                         },
@@ -85210,6 +85447,14 @@
                 ]
             },
             "areaContentHints": {
+                "chest": 0,
+                "skulltula": 0,
+                "gossipstone": 0,
+                "scrub": 0,
+                "cow": 0,
+                "fountain": 0,
+                "rupees": 0,
+                "beehive": 0,
                 "pot": 6,
                 "boss": 1
             },
@@ -85468,8 +85713,8 @@
                             "name": "forest_temple.center_room_left_pot_1"
                         },
                         "pos": {
-                            "x": 714,
-                            "y": 1570,
+                            "x": 739,
+                            "y": 1593,
                             "scale": 35
                         },
                         "visible": true,
@@ -85483,8 +85728,8 @@
                             "name": "forest_temple.center_room_left_pot_2"
                         },
                         "pos": {
-                            "x": 728,
-                            "y": 1583,
+                            "x": 727,
+                            "y": 1581,
                             "scale": 35
                         },
                         "visible": true,
@@ -85498,8 +85743,8 @@
                             "name": "forest_temple.center_room_left_pot_3"
                         },
                         "pos": {
-                            "x": 738,
-                            "y": 1595,
+                            "x": 715,
+                            "y": 1569,
                             "scale": 35
                         },
                         "visible": true,
@@ -85513,8 +85758,8 @@
                             "name": "forest_temple.center_room_right_pot_1"
                         },
                         "pos": {
-                            "x": 1024,
-                            "y": 1567,
+                            "x": 1000,
+                            "y": 1591,
                             "scale": 35
                         },
                         "visible": true,
@@ -85528,8 +85773,8 @@
                             "name": "forest_temple.center_room_right_pot_2"
                         },
                         "pos": {
-                            "x": 1013,
-                            "y": 1581,
+                            "x": 1012,
+                            "y": 1579,
                             "scale": 35
                         },
                         "visible": true,
@@ -85543,8 +85788,8 @@
                             "name": "forest_temple.center_room_right_pot_3"
                         },
                         "pos": {
-                            "x": 1001,
-                            "y": 1592,
+                            "x": 1024,
+                            "y": 1567,
                             "scale": 35
                         },
                         "visible": true,
@@ -85723,8 +85968,8 @@
                             "name": "forest_temple.courtyard_recovery_heart_1"
                         },
                         "pos": {
-                            "x": 537,
-                            "y": 1118,
+                            "x": 547,
+                            "y": 1098,
                             "scale": 49
                         },
                         "visible": true,
@@ -85738,8 +85983,8 @@
                             "name": "forest_temple.courtyard_recovery_heart_2"
                         },
                         "pos": {
-                            "x": 547,
-                            "y": 1098,
+                            "x": 537,
+                            "y": 1118,
                             "scale": 49
                         },
                         "visible": true,
@@ -85798,7 +86043,7 @@
                             "name": "temple_forest.c_bow"
                         },
                         "pos": {
-                            "x": 866,
+                            "x": 869,
                             "y": 249,
                             "scale": 100
                         },
@@ -85813,8 +86058,8 @@
                             "name": "forest_temple.upper_stalfos_pot_1"
                         },
                         "pos": {
-                            "x": 847,
-                            "y": 171,
+                            "x": 892,
+                            "y": 170,
                             "scale": 35
                         },
                         "visible": true,
@@ -85826,21 +86071,6 @@
                         "ref": {
                             "type": "Location",
                             "name": "forest_temple.upper_stalfos_pot_2"
-                        },
-                        "pos": {
-                            "x": 892,
-                            "y": 171,
-                            "scale": 35
-                        },
-                        "visible": true,
-                        "ignoreEntryVisibility": false,
-                        "mapOnly": false,
-                        "rootOnly": false
-                    },
-                    {
-                        "ref": {
-                            "type": "Location",
-                            "name": "forest_temple.upper_stalfos_pot_3"
                         },
                         "pos": {
                             "x": 846,
@@ -85855,10 +86085,25 @@
                     {
                         "ref": {
                             "type": "Location",
+                            "name": "forest_temple.upper_stalfos_pot_3"
+                        },
+                        "pos": {
+                            "x": 846,
+                            "y": 170,
+                            "scale": 35
+                        },
+                        "visible": true,
+                        "ignoreEntryVisibility": false,
+                        "mapOnly": false,
+                        "rootOnly": false
+                    },
+                    {
+                        "ref": {
+                            "type": "Location",
                             "name": "forest_temple.upper_stalfos_pot_4"
                         },
                         "pos": {
-                            "x": 889,
+                            "x": 892,
                             "y": 328,
                             "scale": 35
                         },
@@ -85888,8 +86133,8 @@
                             "name": "forest_temple.blue_poe_room_pot_1"
                         },
                         "pos": {
-                            "x": 1052,
-                            "y": 169,
+                            "x": 1051,
+                            "y": 167,
                             "scale": 35
                         },
                         "visible": true,
@@ -85903,8 +86148,8 @@
                             "name": "forest_temple.blue_poe_room_pot_2"
                         },
                         "pos": {
-                            "x": 1066,
-                            "y": 169,
+                            "x": 1081,
+                            "y": 167,
                             "scale": 35
                         },
                         "visible": true,
@@ -85918,8 +86163,8 @@
                             "name": "forest_temple.blue_poe_room_pot_3"
                         },
                         "pos": {
-                            "x": 1079,
-                            "y": 169,
+                            "x": 1066,
+                            "y": 167,
                             "scale": 35
                         },
                         "visible": true,
@@ -85933,7 +86178,7 @@
                             "name": "forest_temple.frozen_eye_switch_room_pot_1"
                         },
                         "pos": {
-                            "x": 1448,
+                            "x": 1433,
                             "y": 880,
                             "scale": 35
                         },
@@ -85948,8 +86193,8 @@
                             "name": "forest_temple.frozen_eye_switch_room_pot_2"
                         },
                         "pos": {
-                            "x": 1433,
-                            "y": 879,
+                            "x": 1448,
+                            "y": 880,
                             "scale": 35
                         },
                         "visible": true,
@@ -85979,7 +86224,7 @@
                         },
                         "pos": {
                             "x": 1263,
-                            "y": 1425,
+                            "y": 1440,
                             "scale": 35
                         },
                         "visible": true,
@@ -85994,7 +86239,7 @@
                         },
                         "pos": {
                             "x": 1263,
-                            "y": 1440,
+                            "y": 1425,
                             "scale": 35
                         },
                         "visible": true,
@@ -87348,8 +87593,8 @@
                             "name": "fire_temple.elevator_room_recovery_heart_1"
                         },
                         "pos": {
-                            "x": 1883,
-                            "y": 2113,
+                            "x": 1870,
+                            "y": 2108,
                             "scale": 35
                         },
                         "visible": true,
@@ -87378,8 +87623,8 @@
                             "name": "fire_temple.elevator_room_recovery_heart_3"
                         },
                         "pos": {
-                            "x": 1883,
-                            "y": 2125,
+                            "x": 1884,
+                            "y": 2113,
                             "scale": 35
                         },
                         "visible": true,
@@ -87438,8 +87683,8 @@
                             "name": "fire_temple.narrow_path_room_recovery_heart_1"
                         },
                         "pos": {
-                            "x": 1320,
-                            "y": 1224,
+                            "x": 1337,
+                            "y": 1251,
                             "scale": 35
                         },
                         "visible": true,
@@ -87468,8 +87713,8 @@
                             "name": "fire_temple.narrow_path_room_recovery_heart_3"
                         },
                         "pos": {
-                            "x": 1337,
-                            "y": 1251,
+                            "x": 1320,
+                            "y": 1224,
                             "scale": 35
                         },
                         "visible": true,
@@ -87618,8 +87863,8 @@
                             "name": "fire_temple.flame_maze_left_side_pot_1"
                         },
                         "pos": {
-                            "x": 258,
-                            "y": 1507,
+                            "x": 239,
+                            "y": 1444,
                             "scale": 35
                         },
                         "visible": true,
@@ -87631,21 +87876,6 @@
                         "ref": {
                             "type": "Location",
                             "name": "fire_temple.flame_maze_left_side_pot_2"
-                        },
-                        "pos": {
-                            "x": 248,
-                            "y": 1496,
-                            "scale": 35
-                        },
-                        "visible": true,
-                        "ignoreEntryVisibility": false,
-                        "mapOnly": false,
-                        "rootOnly": false
-                    },
-                    {
-                        "ref": {
-                            "type": "Location",
-                            "name": "fire_temple.flame_maze_left_side_pot_3"
                         },
                         "pos": {
                             "x": 250,
@@ -87660,11 +87890,26 @@
                     {
                         "ref": {
                             "type": "Location",
+                            "name": "fire_temple.flame_maze_left_side_pot_3"
+                        },
+                        "pos": {
+                            "x": 248,
+                            "y": 1496,
+                            "scale": 35
+                        },
+                        "visible": true,
+                        "ignoreEntryVisibility": false,
+                        "mapOnly": false,
+                        "rootOnly": false
+                    },
+                    {
+                        "ref": {
+                            "type": "Location",
                             "name": "fire_temple.flame_maze_left_side_pot_4"
                         },
                         "pos": {
-                            "x": 239,
-                            "y": 1444,
+                            "x": 258,
+                            "y": 1507,
                             "scale": 35
                         },
                         "visible": true,
@@ -87705,26 +87950,11 @@
                     {
                         "ref": {
                             "type": "Location",
-                            "name": "fire_temple.flame_maze_right_side_pot_2"
-                        },
-                        "pos": {
-                            "x": 305,
-                            "y": 1218,
-                            "scale": 35
-                        },
-                        "visible": true,
-                        "ignoreEntryVisibility": false,
-                        "mapOnly": false,
-                        "rootOnly": false
-                    },
-                    {
-                        "ref": {
-                            "type": "Location",
                             "name": "fire_temple.flame_maze_right_side_pot_1"
                         },
                         "pos": {
-                            "x": 290,
-                            "y": 1218,
+                            "x": 185,
+                            "y": 1096,
                             "scale": 35
                         },
                         "visible": true,
@@ -87735,7 +87965,7 @@
                     {
                         "ref": {
                             "type": "Location",
-                            "name": "fire_temple.flame_maze_right_side_pot_3"
+                            "name": "fire_temple.flame_maze_right_side_pot_2"
                         },
                         "pos": {
                             "x": 185,
@@ -87750,11 +87980,26 @@
                     {
                         "ref": {
                             "type": "Location",
+                            "name": "fire_temple.flame_maze_right_side_pot_3"
+                        },
+                        "pos": {
+                            "x": 290,
+                            "y": 1218,
+                            "scale": 35
+                        },
+                        "visible": true,
+                        "ignoreEntryVisibility": false,
+                        "mapOnly": false,
+                        "rootOnly": false
+                    },
+                    {
+                        "ref": {
+                            "type": "Location",
                             "name": "fire_temple.flame_maze_right_side_pot_4"
                         },
                         "pos": {
-                            "x": 185,
-                            "y": 1096,
+                            "x": 305,
+                            "y": 1218,
                             "scale": 35
                         },
                         "visible": true,
@@ -91929,21 +92174,6 @@
                     {
                         "ref": {
                             "type": "Location",
-                            "name": "shadow_temple.whispering_walls_left_pot_1"
-                        },
-                        "pos": {
-                            "x": 753,
-                            "y": 268,
-                            "scale": 35
-                        },
-                        "visible": true,
-                        "ignoreEntryVisibility": false,
-                        "mapOnly": false,
-                        "rootOnly": false
-                    },
-                    {
-                        "ref": {
-                            "type": "Location",
                             "name": "shadow_temple.whispering_walls_flying_pot"
                         },
                         "pos": {
@@ -91959,10 +92189,25 @@
                     {
                         "ref": {
                             "type": "Location",
+                            "name": "shadow_temple.whispering_walls_left_pot_1"
+                        },
+                        "pos": {
+                            "x": 703,
+                            "y": 268,
+                            "scale": 35
+                        },
+                        "visible": true,
+                        "ignoreEntryVisibility": false,
+                        "mapOnly": false,
+                        "rootOnly": false
+                    },
+                    {
+                        "ref": {
+                            "type": "Location",
                             "name": "shadow_temple.whispering_walls_left_pot_2"
                         },
                         "pos": {
-                            "x": 719,
+                            "x": 753,
                             "y": 268,
                             "scale": 35
                         },
@@ -91977,7 +92222,7 @@
                             "name": "shadow_temple.whispering_walls_left_pot_3"
                         },
                         "pos": {
-                            "x": 703,
+                            "x": 719,
                             "y": 268,
                             "scale": 35
                         },
@@ -92367,8 +92612,8 @@
                             "name": "shadow_temple.falling_spikes_upper_pot_1"
                         },
                         "pos": {
-                            "x": 1149,
-                            "y": 1508,
+                            "x": 1150,
+                            "y": 1522,
                             "scale": 25
                         },
                         "visible": true,
@@ -92382,8 +92627,8 @@
                             "name": "shadow_temple.falling_spikes_upper_pot_2"
                         },
                         "pos": {
-                            "x": 1149,
-                            "y": 1524,
+                            "x": 1150,
+                            "y": 1506,
                             "scale": 25
                         },
                         "visible": true,
@@ -92547,8 +92792,8 @@
                             "name": "shadow_temple.after_wind_pot_1"
                         },
                         "pos": {
-                            "x": 1668,
-                            "y": 813,
+                            "x": 1620,
+                            "y": 810,
                             "scale": 35
                         },
                         "visible": true,
@@ -92562,8 +92807,8 @@
                             "name": "shadow_temple.after_wind_pot_2"
                         },
                         "pos": {
-                            "x": 1618,
-                            "y": 812,
+                            "x": 1668,
+                            "y": 810,
                             "scale": 35
                         },
                         "visible": true,
@@ -92592,9 +92837,9 @@
                             "name": "shadow_temple.after_wind_flying_pot_1"
                         },
                         "pos": {
-                            "x": 1668,
-                            "y": 773,
-                            "scale": 35
+                            "x": 1620,
+                            "y": 770,
+                            "scale": 36
                         },
                         "visible": true,
                         "ignoreEntryVisibility": false,
@@ -92607,9 +92852,9 @@
                             "name": "shadow_temple.after_wind_flying_pot_2"
                         },
                         "pos": {
-                            "x": 1621,
-                            "y": 773,
-                            "scale": 36
+                            "x": 1668,
+                            "y": 770,
+                            "scale": 35
                         },
                         "visible": true,
                         "ignoreEntryVisibility": false,
@@ -92637,7 +92882,7 @@
                             "name": "shadow_temple.before_boat_recovery_heart_2"
                         },
                         "pos": {
-                            "x": 1580,
+                            "x": 1581,
                             "y": 713,
                             "scale": 45
                         },
@@ -92787,8 +93032,8 @@
                             "name": "shadow_temple.3_spinning_pots_rupee_1"
                         },
                         "pos": {
-                            "x": 102,
-                            "y": 670,
+                            "x": 135,
+                            "y": 707,
                             "scale": 35
                         },
                         "visible": true,
@@ -92802,8 +93047,8 @@
                             "name": "shadow_temple.3_spinning_pots_rupee_2"
                         },
                         "pos": {
-                            "x": 120,
-                            "y": 686,
+                            "x": 130,
+                            "y": 721,
                             "scale": 35
                         },
                         "visible": true,
@@ -92817,8 +93062,8 @@
                             "name": "shadow_temple.3_spinning_pots_rupee_3"
                         },
                         "pos": {
-                            "x": 85,
-                            "y": 686,
+                            "x": 118,
+                            "y": 728,
                             "scale": 35
                         },
                         "visible": true,
@@ -92832,8 +93077,8 @@
                             "name": "shadow_temple.3_spinning_pots_rupee_4"
                         },
                         "pos": {
-                            "x": 136,
-                            "y": 692,
+                            "x": 104,
+                            "y": 725,
                             "scale": 35
                         },
                         "visible": true,
@@ -92847,8 +93092,8 @@
                             "name": "shadow_temple.3_spinning_pots_rupee_5"
                         },
                         "pos": {
-                            "x": 150,
-                            "y": 708,
+                            "x": 94,
+                            "y": 714,
                             "scale": 35
                         },
                         "visible": true,
@@ -92862,8 +93107,8 @@
                             "name": "shadow_temple.3_spinning_pots_rupee_6"
                         },
                         "pos": {
-                            "x": 121,
-                            "y": 708,
+                            "x": 94,
+                            "y": 700,
                             "scale": 35
                         },
                         "visible": true,
@@ -92877,8 +93122,8 @@
                             "name": "shadow_temple.3_spinning_pots_rupee_7"
                         },
                         "pos": {
-                            "x": 102,
-                            "y": 709,
+                            "x": 104,
+                            "y": 689,
                             "scale": 35
                         },
                         "visible": true,
@@ -92892,8 +93137,8 @@
                             "name": "shadow_temple.3_spinning_pots_rupee_8"
                         },
                         "pos": {
-                            "x": 119,
-                            "y": 727,
+                            "x": 118,
+                            "y": 686,
                             "scale": 35
                         },
                         "visible": true,
@@ -92907,8 +93152,8 @@
                             "name": "shadow_temple.3_spinning_pots_rupee_9"
                         },
                         "pos": {
-                            "x": 86,
-                            "y": 727,
+                            "x": 130,
+                            "y": 694,
                             "scale": 35
                         },
                         "visible": true,
@@ -92967,7 +93212,7 @@
                             "name": "shadow_temple.near_boss_pot_1"
                         },
                         "pos": {
-                            "x": 565,
+                            "x": 529,
                             "y": 876,
                             "scale": 35
                         },
@@ -92982,7 +93227,7 @@
                             "name": "shadow_temple.near_boss_pot_2"
                         },
                         "pos": {
-                            "x": 529,
+                            "x": 565,
                             "y": 876,
                             "scale": 35
                         },
@@ -95501,7 +95746,7 @@
                             "name": "spirit_temple.hall_after_sun_block_room_pot_1"
                         },
                         "pos": {
-                            "x": 1062,
+                            "x": 1026,
                             "y": 1323,
                             "scale": 45
                         },
@@ -95516,7 +95761,7 @@
                             "name": "spirit_temple.hall_after_sun_block_room_pot_2"
                         },
                         "pos": {
-                            "x": 1026,
+                            "x": 1062,
                             "y": 1323,
                             "scale": 45
                         },
@@ -97165,6 +97410,28 @@
                 "v": [
                     {
                         "ref": {
+                            "type": "Area",
+                            "name": "castle_ganon"
+                        },
+                        "pos": {
+                            "x": 139,
+                            "y": 303,
+                            "scale": 59
+                        },
+                        "visible": {
+                            "type": "not",
+                            "content": {
+                                "type": "value",
+                                "ref": "option[shuffle_ganon_tower]"
+                            }
+                        },
+                        "ignoreEntryVisibility": false,
+                        "accessPenetration": null,
+                        "mapOnly": false,
+                        "rootOnly": false
+                    },
+                    {
+                        "ref": {
                             "type": "Exit",
                             "name": "ganons_tower_ganons_castle_gateway -> ganons_castle_ganons_tower_gateway"
                         },
@@ -97669,7 +97936,7 @@
                 "active": true,
                 "backgroundColor": "#000000",
                 "backgroundImage": "/images/maps/dungeon/ganons_castle.webp",
-                "width": 1920,
+                "width": 1667,
                 "height": 1584,
                 "zoom": 100
             },
@@ -97684,71 +97951,6 @@
                     "posB": {
                         "x": 937,
                         "y": 1205,
-                        "scale": 100
-                    }
-                },
-                {
-                    "label": "B",
-                    "posA": {
-                        "x": 845,
-                        "y": 913,
-                        "scale": 100
-                    },
-                    "posB": {
-                        "x": 1806,
-                        "y": 1391,
-                        "scale": 100
-                    }
-                },
-                {
-                    "label": "C",
-                    "posA": {
-                        "x": 1762,
-                        "y": 1061,
-                        "scale": 100
-                    },
-                    "posB": {
-                        "x": 1764,
-                        "y": 830,
-                        "scale": 100
-                    }
-                },
-                {
-                    "label": "D",
-                    "posA": {
-                        "x": 1864,
-                        "y": 885,
-                        "scale": 100
-                    },
-                    "posB": {
-                        "x": 1837,
-                        "y": 659,
-                        "scale": 100
-                    }
-                },
-                {
-                    "label": "E",
-                    "posA": {
-                        "x": 1765,
-                        "y": 767,
-                        "scale": 100
-                    },
-                    "posB": {
-                        "x": 1763,
-                        "y": 551,
-                        "scale": 100
-                    }
-                },
-                {
-                    "label": "F",
-                    "posA": {
-                        "x": 1866,
-                        "y": 479,
-                        "scale": 100
-                    },
-                    "posB": {
-                        "x": 1882,
-                        "y": 179,
                         "scale": 100
                     }
                 }
@@ -98679,12 +98881,12 @@
                     },
                     {
                         "ref": {
-                            "type": "Location",
-                            "name": "castle_ganon.c_boss_key"
+                            "type": "Area",
+                            "name": "castle_ganon.bossarea"
                         },
                         "pos": {
-                            "x": 1763,
-                            "y": 890,
+                            "x": 845,
+                            "y": 913,
                             "scale": 100
                         },
                         "visible": {
@@ -98695,321 +98897,7 @@
                             }
                         },
                         "ignoreEntryVisibility": false,
-                        "mapOnly": false,
-                        "rootOnly": false
-                    },
-                    {
-                        "ref": {
-                            "type": "Location",
-                            "name": "castle_ganon.tower_pot_1"
-                        },
-                        "pos": {
-                            "x": 1685,
-                            "y": 431,
-                            "scale": 35
-                        },
-                        "visible": {
-                            "type": "not",
-                            "content": {
-                                "type": "value",
-                                "ref": "option[shuffle_ganon_tower]"
-                            }
-                        },
-                        "ignoreEntryVisibility": false,
-                        "mapOnly": false,
-                        "rootOnly": false
-                    },
-                    {
-                        "ref": {
-                            "type": "Location",
-                            "name": "castle_ganon.tower_pot_2"
-                        },
-                        "pos": {
-                            "x": 1692,
-                            "y": 423,
-                            "scale": 35
-                        },
-                        "visible": {
-                            "type": "not",
-                            "content": {
-                                "type": "value",
-                                "ref": "option[shuffle_ganon_tower]"
-                            }
-                        },
-                        "ignoreEntryVisibility": false,
-                        "mapOnly": false,
-                        "rootOnly": false
-                    },
-                    {
-                        "ref": {
-                            "type": "Location",
-                            "name": "castle_ganon.tower_pot_3"
-                        },
-                        "pos": {
-                            "x": 1700,
-                            "y": 416,
-                            "scale": 35
-                        },
-                        "visible": {
-                            "type": "not",
-                            "content": {
-                                "type": "value",
-                                "ref": "option[shuffle_ganon_tower]"
-                            }
-                        },
-                        "ignoreEntryVisibility": false,
-                        "mapOnly": false,
-                        "rootOnly": false
-                    },
-                    {
-                        "ref": {
-                            "type": "Location",
-                            "name": "castle_ganon.tower_pot_4"
-                        },
-                        "pos": {
-                            "x": 1708,
-                            "y": 407,
-                            "scale": 35
-                        },
-                        "visible": {
-                            "type": "not",
-                            "content": {
-                                "type": "value",
-                                "ref": "option[shuffle_ganon_tower]"
-                            }
-                        },
-                        "ignoreEntryVisibility": false,
-                        "mapOnly": false,
-                        "rootOnly": false
-                    },
-                    {
-                        "ref": {
-                            "type": "Location",
-                            "name": "castle_ganon.tower_pot_5"
-                        },
-                        "pos": {
-                            "x": 1714,
-                            "y": 399,
-                            "scale": 35
-                        },
-                        "visible": {
-                            "type": "not",
-                            "content": {
-                                "type": "value",
-                                "ref": "option[shuffle_ganon_tower]"
-                            }
-                        },
-                        "ignoreEntryVisibility": false,
-                        "mapOnly": false,
-                        "rootOnly": false
-                    },
-                    {
-                        "ref": {
-                            "type": "Location",
-                            "name": "castle_ganon.tower_pot_6"
-                        },
-                        "pos": {
-                            "x": 1702,
-                            "y": 428,
-                            "scale": 35
-                        },
-                        "visible": {
-                            "type": "not",
-                            "content": {
-                                "type": "value",
-                                "ref": "option[shuffle_ganon_tower]"
-                            }
-                        },
-                        "ignoreEntryVisibility": false,
-                        "mapOnly": false,
-                        "rootOnly": false
-                    },
-                    {
-                        "ref": {
-                            "type": "Location",
-                            "name": "castle_ganon.tower_pot_7"
-                        },
-                        "pos": {
-                            "x": 1710,
-                            "y": 420,
-                            "scale": 35
-                        },
-                        "visible": {
-                            "type": "not",
-                            "content": {
-                                "type": "value",
-                                "ref": "option[shuffle_ganon_tower]"
-                            }
-                        },
-                        "ignoreEntryVisibility": false,
-                        "mapOnly": false,
-                        "rootOnly": false
-                    },
-                    {
-                        "ref": {
-                            "type": "Location",
-                            "name": "castle_ganon.tower_pot_8"
-                        },
-                        "pos": {
-                            "x": 1812,
-                            "y": 401,
-                            "scale": 35
-                        },
-                        "visible": {
-                            "type": "not",
-                            "content": {
-                                "type": "value",
-                                "ref": "option[shuffle_ganon_tower]"
-                            }
-                        },
-                        "ignoreEntryVisibility": false,
-                        "mapOnly": false,
-                        "rootOnly": false
-                    },
-                    {
-                        "ref": {
-                            "type": "Location",
-                            "name": "castle_ganon.tower_pot_9"
-                        },
-                        "pos": {
-                            "x": 1821,
-                            "y": 411,
-                            "scale": 35
-                        },
-                        "visible": {
-                            "type": "not",
-                            "content": {
-                                "type": "value",
-                                "ref": "option[shuffle_ganon_tower]"
-                            }
-                        },
-                        "ignoreEntryVisibility": false,
-                        "mapOnly": false,
-                        "rootOnly": false
-                    },
-                    {
-                        "ref": {
-                            "type": "Location",
-                            "name": "castle_ganon.tower_pot_10"
-                        },
-                        "pos": {
-                            "x": 1830,
-                            "y": 419,
-                            "scale": 35
-                        },
-                        "visible": {
-                            "type": "not",
-                            "content": {
-                                "type": "value",
-                                "ref": "option[shuffle_ganon_tower]"
-                            }
-                        },
-                        "ignoreEntryVisibility": false,
-                        "mapOnly": false,
-                        "rootOnly": false
-                    },
-                    {
-                        "ref": {
-                            "type": "Location",
-                            "name": "castle_ganon.tower_pot_11"
-                        },
-                        "pos": {
-                            "x": 1839,
-                            "y": 428,
-                            "scale": 35
-                        },
-                        "visible": {
-                            "type": "not",
-                            "content": {
-                                "type": "value",
-                                "ref": "option[shuffle_ganon_tower]"
-                            }
-                        },
-                        "ignoreEntryVisibility": false,
-                        "mapOnly": false,
-                        "rootOnly": false
-                    },
-                    {
-                        "ref": {
-                            "type": "Location",
-                            "name": "castle_ganon.tower_pot_12"
-                        },
-                        "pos": {
-                            "x": 1846,
-                            "y": 434,
-                            "scale": 35
-                        },
-                        "visible": {
-                            "type": "not",
-                            "content": {
-                                "type": "value",
-                                "ref": "option[shuffle_ganon_tower]"
-                            }
-                        },
-                        "ignoreEntryVisibility": false,
-                        "mapOnly": false,
-                        "rootOnly": false
-                    },
-                    {
-                        "ref": {
-                            "type": "Location",
-                            "name": "castle_ganon.tower_pot_13"
-                        },
-                        "pos": {
-                            "x": 1815,
-                            "y": 419,
-                            "scale": 35
-                        },
-                        "visible": {
-                            "type": "not",
-                            "content": {
-                                "type": "value",
-                                "ref": "option[shuffle_ganon_tower]"
-                            }
-                        },
-                        "ignoreEntryVisibility": false,
-                        "mapOnly": false,
-                        "rootOnly": false
-                    },
-                    {
-                        "ref": {
-                            "type": "Location",
-                            "name": "castle_ganon.tower_pot_14"
-                        },
-                        "pos": {
-                            "x": 1823,
-                            "y": 430,
-                            "scale": 35
-                        },
-                        "visible": {
-                            "type": "not",
-                            "content": {
-                                "type": "value",
-                                "ref": "option[shuffle_ganon_tower]"
-                            }
-                        },
-                        "ignoreEntryVisibility": false,
-                        "mapOnly": false,
-                        "rootOnly": false
-                    },
-                    {
-                        "ref": {
-                            "type": "Location",
-                            "name": "castle_ganon.c_boss"
-                        },
-                        "pos": {
-                            "x": 1762,
-                            "y": 181,
-                            "scale": 100
-                        },
-                        "visible": {
-                            "type": "not",
-                            "content": {
-                                "type": "value",
-                                "ref": "option[shuffle_ganon_tower]"
-                            }
-                        },
-                        "ignoreEntryVisibility": false,
+                        "accessPenetration": null,
                         "mapOnly": false,
                         "rootOnly": false
                     },
@@ -99020,7 +98908,7 @@
                         },
                         "pos": {
                             "x": 845,
-                            "y": 841,
+                            "y": 913,
                             "scale": 100
                         },
                         "visible": true,
@@ -99790,12 +99678,12 @@
                     },
                     {
                         "ref": {
-                            "type": "Location",
-                            "name": "castle_ganon.c_boss_key"
+                            "type": "Area",
+                            "name": "castle_ganon.bossarea"
                         },
                         "pos": {
-                            "x": 1763,
-                            "y": 889,
+                            "x": 845,
+                            "y": 913,
                             "scale": 100
                         },
                         "visible": {
@@ -99806,321 +99694,7 @@
                             }
                         },
                         "ignoreEntryVisibility": false,
-                        "mapOnly": false,
-                        "rootOnly": false
-                    },
-                    {
-                        "ref": {
-                            "type": "Location",
-                            "name": "castle_ganon.tower_pot_1"
-                        },
-                        "pos": {
-                            "x": 1682,
-                            "y": 431,
-                            "scale": 35
-                        },
-                        "visible": {
-                            "type": "not",
-                            "content": {
-                                "type": "value",
-                                "ref": "option[shuffle_ganon_tower]"
-                            }
-                        },
-                        "ignoreEntryVisibility": false,
-                        "mapOnly": false,
-                        "rootOnly": false
-                    },
-                    {
-                        "ref": {
-                            "type": "Location",
-                            "name": "castle_ganon.tower_pot_2"
-                        },
-                        "pos": {
-                            "x": 1689,
-                            "y": 423,
-                            "scale": 35
-                        },
-                        "visible": {
-                            "type": "not",
-                            "content": {
-                                "type": "value",
-                                "ref": "option[shuffle_ganon_tower]"
-                            }
-                        },
-                        "ignoreEntryVisibility": false,
-                        "mapOnly": false,
-                        "rootOnly": false
-                    },
-                    {
-                        "ref": {
-                            "type": "Location",
-                            "name": "castle_ganon.tower_pot_3"
-                        },
-                        "pos": {
-                            "x": 1696,
-                            "y": 414,
-                            "scale": 35
-                        },
-                        "visible": {
-                            "type": "not",
-                            "content": {
-                                "type": "value",
-                                "ref": "option[shuffle_ganon_tower]"
-                            }
-                        },
-                        "ignoreEntryVisibility": false,
-                        "mapOnly": false,
-                        "rootOnly": false
-                    },
-                    {
-                        "ref": {
-                            "type": "Location",
-                            "name": "castle_ganon.tower_pot_4"
-                        },
-                        "pos": {
-                            "x": 1705,
-                            "y": 407,
-                            "scale": 35
-                        },
-                        "visible": {
-                            "type": "not",
-                            "content": {
-                                "type": "value",
-                                "ref": "option[shuffle_ganon_tower]"
-                            }
-                        },
-                        "ignoreEntryVisibility": false,
-                        "mapOnly": false,
-                        "rootOnly": false
-                    },
-                    {
-                        "ref": {
-                            "type": "Location",
-                            "name": "castle_ganon.tower_pot_5"
-                        },
-                        "pos": {
-                            "x": 1698,
-                            "y": 428,
-                            "scale": 35
-                        },
-                        "visible": {
-                            "type": "not",
-                            "content": {
-                                "type": "value",
-                                "ref": "option[shuffle_ganon_tower]"
-                            }
-                        },
-                        "ignoreEntryVisibility": false,
-                        "mapOnly": false,
-                        "rootOnly": false
-                    },
-                    {
-                        "ref": {
-                            "type": "Location",
-                            "name": "castle_ganon.tower_pot_6"
-                        },
-                        "pos": {
-                            "x": 1707,
-                            "y": 420,
-                            "scale": 35
-                        },
-                        "visible": {
-                            "type": "not",
-                            "content": {
-                                "type": "value",
-                                "ref": "option[shuffle_ganon_tower]"
-                            }
-                        },
-                        "ignoreEntryVisibility": false,
-                        "mapOnly": false,
-                        "rootOnly": false
-                    },
-                    {
-                        "ref": {
-                            "type": "Location",
-                            "name": "castle_ganon.tower_pot_7"
-                        },
-                        "pos": {
-                            "x": 1709,
-                            "y": 430,
-                            "scale": 35
-                        },
-                        "visible": {
-                            "type": "not",
-                            "content": {
-                                "type": "value",
-                                "ref": "option[shuffle_ganon_tower]"
-                            }
-                        },
-                        "ignoreEntryVisibility": false,
-                        "mapOnly": false,
-                        "rootOnly": false
-                    },
-                    {
-                        "ref": {
-                            "type": "Location",
-                            "name": "castle_ganon.tower_pot_8"
-                        },
-                        "pos": {
-                            "x": 1814,
-                            "y": 402,
-                            "scale": 35
-                        },
-                        "visible": {
-                            "type": "not",
-                            "content": {
-                                "type": "value",
-                                "ref": "option[shuffle_ganon_tower]"
-                            }
-                        },
-                        "ignoreEntryVisibility": false,
-                        "mapOnly": false,
-                        "rootOnly": false
-                    },
-                    {
-                        "ref": {
-                            "type": "Location",
-                            "name": "castle_ganon.tower_pot_9"
-                        },
-                        "pos": {
-                            "x": 1822,
-                            "y": 410,
-                            "scale": 35
-                        },
-                        "visible": {
-                            "type": "not",
-                            "content": {
-                                "type": "value",
-                                "ref": "option[shuffle_ganon_tower]"
-                            }
-                        },
-                        "ignoreEntryVisibility": false,
-                        "mapOnly": false,
-                        "rootOnly": false
-                    },
-                    {
-                        "ref": {
-                            "type": "Location",
-                            "name": "castle_ganon.tower_pot_10"
-                        },
-                        "pos": {
-                            "x": 1830,
-                            "y": 418,
-                            "scale": 35
-                        },
-                        "visible": {
-                            "type": "not",
-                            "content": {
-                                "type": "value",
-                                "ref": "option[shuffle_ganon_tower]"
-                            }
-                        },
-                        "ignoreEntryVisibility": false,
-                        "mapOnly": false,
-                        "rootOnly": false
-                    },
-                    {
-                        "ref": {
-                            "type": "Location",
-                            "name": "castle_ganon.tower_pot_11"
-                        },
-                        "pos": {
-                            "x": 1838,
-                            "y": 427,
-                            "scale": 35
-                        },
-                        "visible": {
-                            "type": "not",
-                            "content": {
-                                "type": "value",
-                                "ref": "option[shuffle_ganon_tower]"
-                            }
-                        },
-                        "ignoreEntryVisibility": false,
-                        "mapOnly": false,
-                        "rootOnly": false
-                    },
-                    {
-                        "ref": {
-                            "type": "Location",
-                            "name": "castle_ganon.tower_pot_12"
-                        },
-                        "pos": {
-                            "x": 1815,
-                            "y": 419,
-                            "scale": 35
-                        },
-                        "visible": {
-                            "type": "not",
-                            "content": {
-                                "type": "value",
-                                "ref": "option[shuffle_ganon_tower]"
-                            }
-                        },
-                        "ignoreEntryVisibility": false,
-                        "mapOnly": false,
-                        "rootOnly": false
-                    },
-                    {
-                        "ref": {
-                            "type": "Location",
-                            "name": "castle_ganon.tower_pot_13"
-                        },
-                        "pos": {
-                            "x": 1824,
-                            "y": 428,
-                            "scale": 35
-                        },
-                        "visible": {
-                            "type": "not",
-                            "content": {
-                                "type": "value",
-                                "ref": "option[shuffle_ganon_tower]"
-                            }
-                        },
-                        "ignoreEntryVisibility": false,
-                        "mapOnly": false,
-                        "rootOnly": false
-                    },
-                    {
-                        "ref": {
-                            "type": "Location",
-                            "name": "castle_ganon.tower_pot_14"
-                        },
-                        "pos": {
-                            "x": 1813,
-                            "y": 430,
-                            "scale": 35
-                        },
-                        "visible": {
-                            "type": "not",
-                            "content": {
-                                "type": "value",
-                                "ref": "option[shuffle_ganon_tower]"
-                            }
-                        },
-                        "ignoreEntryVisibility": false,
-                        "mapOnly": false,
-                        "rootOnly": false
-                    },
-                    {
-                        "ref": {
-                            "type": "Location",
-                            "name": "castle_ganon.c_boss"
-                        },
-                        "pos": {
-                            "x": 1762,
-                            "y": 180,
-                            "scale": 100
-                        },
-                        "visible": {
-                            "type": "not",
-                            "content": {
-                                "type": "value",
-                                "ref": "option[shuffle_ganon_tower]"
-                            }
-                        },
-                        "ignoreEntryVisibility": false,
+                        "accessPenetration": null,
                         "mapOnly": false,
                         "rootOnly": false
                     },
@@ -100131,7 +99705,7 @@
                         },
                         "pos": {
                             "x": 845,
-                            "y": 841,
+                            "y": 913,
                             "scale": 100
                         },
                         "visible": true,
@@ -101927,7 +101501,7 @@
             "map": {
                 "active": true,
                 "backgroundColor": "#000000",
-                "backgroundImage": "/images/maps/grotto/grotto_scrubs_2.webp",
+                "backgroundImage": "/images/maps/grotto/grotto_scrubs_2_alt.webp",
                 "width": 148,
                 "height": 373,
                 "zoom": 100
@@ -101986,8 +101560,8 @@
                             "name": "woods"
                         },
                         "pos": {
-                            "x": 73,
-                            "y": 297,
+                            "x": 72,
+                            "y": 304,
                             "scale": 100
                         },
                         "visible": {
@@ -102007,8 +101581,8 @@
                             "name": "scrubs_grotto_woods_gateway -> woods_scrubs_grotto_gateway"
                         },
                         "pos": {
-                            "x": 73,
-                            "y": 297,
+                            "x": 72,
+                            "y": 304,
                             "scale": 100
                         },
                         "visible": true,
@@ -102358,8 +101932,8 @@
                             "name": "meadow.storms_grotto_beehive"
                         },
                         "pos": {
-                            "x": 117,
-                            "y": 173,
+                            "x": 14,
+                            "y": 59,
                             "scale": 60
                         },
                         "visible": true,
@@ -102373,8 +101947,8 @@
                             "name": "woods.c_deku_salesman_meadow_grotto_1"
                         },
                         "pos": {
-                            "x": 50,
-                            "y": 106,
+                            "x": 86,
+                            "y": 99,
                             "scale": 100
                         },
                         "visible": true,
@@ -102388,8 +101962,8 @@
                             "name": "woods.c_deku_salesman_meadow_grotto_2"
                         },
                         "pos": {
-                            "x": 97,
-                            "y": 56,
+                            "x": 49,
+                            "y": 43,
                             "scale": 100
                         },
                         "visible": true,
@@ -103200,8 +102774,8 @@
                             "name": "market.guard_house_adult_pot_1"
                         },
                         "pos": {
-                            "x": 205,
-                            "y": 228,
+                            "x": 198,
+                            "y": 243,
                             "scale": 25
                         },
                         "visible": true,
@@ -103560,8 +103134,8 @@
                             "name": "market.c_treasure_chest_game_salesman"
                         },
                         "pos": {
-                            "x": 72,
-                            "y": 142,
+                            "x": 1104,
+                            "y": 53,
                             "scale": 100
                         },
                         "visible": true,
@@ -103575,8 +103149,8 @@
                             "name": "market.c_treasure_chest_game_room_1_bottom"
                         },
                         "pos": {
-                            "x": 209,
-                            "y": 49,
+                            "x": 969,
+                            "y": 145,
                             "scale": 100
                         },
                         "visible": true,
@@ -103590,8 +103164,8 @@
                             "name": "market.c_treasure_chest_game_room_1_top"
                         },
                         "pos": {
-                            "x": 209,
-                            "y": 145,
+                            "x": 969,
+                            "y": 49,
                             "scale": 100
                         },
                         "visible": true,
@@ -103605,8 +103179,8 @@
                             "name": "market.c_treasure_chest_game_room_2_bottom"
                         },
                         "pos": {
-                            "x": 385,
-                            "y": 49,
+                            "x": 793,
+                            "y": 145,
                             "scale": 100
                         },
                         "visible": true,
@@ -103620,8 +103194,8 @@
                             "name": "market.c_treasure_chest_game_room_2_top"
                         },
                         "pos": {
-                            "x": 385,
-                            "y": 145,
+                            "x": 793,
+                            "y": 49,
                             "scale": 100
                         },
                         "visible": true,
@@ -103635,8 +103209,8 @@
                             "name": "market.c_treasure_chest_game_room_3_bottom"
                         },
                         "pos": {
-                            "x": 561,
-                            "y": 49,
+                            "x": 617,
+                            "y": 145,
                             "scale": 100
                         },
                         "visible": true,
@@ -103650,8 +103224,8 @@
                             "name": "market.c_treasure_chest_game_room_3_top"
                         },
                         "pos": {
-                            "x": 561,
-                            "y": 145,
+                            "x": 617,
+                            "y": 49,
                             "scale": 100
                         },
                         "visible": true,
@@ -103665,7 +103239,7 @@
                             "name": "market.c_treasure_chest_game_room_4_bottom"
                         },
                         "pos": {
-                            "x": 737,
+                            "x": 441,
                             "y": 49,
                             "scale": 100
                         },
@@ -103680,7 +103254,7 @@
                             "name": "market.c_treasure_chest_game_room_4_top"
                         },
                         "pos": {
-                            "x": 737,
+                            "x": 441,
                             "y": 145,
                             "scale": 100
                         },
@@ -103695,8 +103269,8 @@
                             "name": "market.c_treasure_chest_game_room_5_bottom"
                         },
                         "pos": {
-                            "x": 913,
-                            "y": 49,
+                            "x": 265,
+                            "y": 145,
                             "scale": 100
                         },
                         "visible": true,
@@ -103710,8 +103284,8 @@
                             "name": "market.c_treasure_chest_game_room_5_top"
                         },
                         "pos": {
-                            "x": 913,
-                            "y": 145,
+                            "x": 265,
+                            "y": 49,
                             "scale": 100
                         },
                         "visible": true,
@@ -103725,8 +103299,8 @@
                             "name": "castle_town.c_chest_game"
                         },
                         "pos": {
-                            "x": 1113,
-                            "y": 97,
+                            "x": 64,
+                            "y": 98,
                             "scale": 100
                         },
                         "visible": true,
@@ -103740,8 +103314,8 @@
                             "name": "castle_town"
                         },
                         "pos": {
-                            "x": 4,
-                            "y": 74,
+                            "x": 1175,
+                            "y": 117,
                             "scale": 100
                         },
                         "visible": {
@@ -103759,8 +103333,8 @@
                             "name": "treasure_chest_game_market_gateway -> market_treasure_chest_game_gateway"
                         },
                         "pos": {
-                            "x": 4,
-                            "y": 74,
+                            "x": 1175,
+                            "y": 117,
                             "scale": 100
                         },
                         "visible": true,
@@ -104272,7 +103846,7 @@
                         },
                         "pos": {
                             "x": 36,
-                            "y": 233,
+                            "y": 282,
                             "scale": 100
                         },
                         "visible": true,
@@ -104287,7 +103861,7 @@
                         },
                         "pos": {
                             "x": 36,
-                            "y": 282,
+                            "y": 183,
                             "scale": 100
                         },
                         "visible": true,
@@ -104406,8 +103980,8 @@
                             "name": "lonlon.c_cow_tower_1"
                         },
                         "pos": {
-                            "x": 198,
-                            "y": 47,
+                            "x": 270,
+                            "y": 123,
                             "scale": 100
                         },
                         "visible": true,
@@ -108148,8 +107722,8 @@
                             "name": "river.storms_grotto_beehive"
                         },
                         "pos": {
-                            "x": 114,
-                            "y": 173,
+                            "x": 14,
+                            "y": 59,
                             "scale": 65
                         },
                         "visible": true,
@@ -108163,8 +107737,8 @@
                             "name": "river.c_zora_grotto_salesman_1"
                         },
                         "pos": {
-                            "x": 50,
-                            "y": 107,
+                            "x": 86,
+                            "y": 99,
                             "scale": 100
                         },
                         "visible": true,
@@ -108178,8 +107752,8 @@
                             "name": "river.c_zora_grotto_salesman_2"
                         },
                         "pos": {
-                            "x": 97,
-                            "y": 57,
+                            "x": 49,
+                            "y": 43,
                             "scale": 100
                         },
                         "visible": true,
@@ -108194,7 +107768,7 @@
                         },
                         "pos": {
                             "x": 72,
-                            "y": 303,
+                            "y": 304,
                             "scale": 100
                         },
                         "visible": {
@@ -108215,7 +107789,7 @@
                         },
                         "pos": {
                             "x": 72,
-                            "y": 303,
+                            "y": 304,
                             "scale": 100
                         },
                         "visible": true,
@@ -109105,8 +108679,8 @@
                             "name": "gerudo_valley.storms_grotto_beehive"
                         },
                         "pos": {
-                            "x": 118,
-                            "y": 174,
+                            "x": 14,
+                            "y": 59,
                             "scale": 60
                         },
                         "visible": true,
@@ -109120,8 +108694,8 @@
                             "name": "gerudo_valley.c_gerudo_behind_carpenter_tent_grotto_salesman_1"
                         },
                         "pos": {
-                            "x": 50,
-                            "y": 108,
+                            "x": 86,
+                            "y": 99,
                             "scale": 100
                         },
                         "visible": true,
@@ -109135,8 +108709,8 @@
                             "name": "gerudo_valley.c_gerudo_behind_carpenter_tent_grotto_salesman_2"
                         },
                         "pos": {
-                            "x": 96,
-                            "y": 57,
+                            "x": 49,
+                            "y": 43,
                             "scale": 100
                         },
                         "visible": true,
@@ -109151,7 +108725,7 @@
                         },
                         "pos": {
                             "x": 72,
-                            "y": 305,
+                            "y": 304,
                             "scale": 100
                         },
                         "visible": {
@@ -109172,7 +108746,7 @@
                         },
                         "pos": {
                             "x": 72,
-                            "y": 305,
+                            "y": 304,
                             "scale": 100
                         },
                         "visible": true,
@@ -109379,8 +108953,8 @@
                             "name": "colossus.grotto_beehive"
                         },
                         "pos": {
-                            "x": 115,
-                            "y": 176,
+                            "x": 14,
+                            "y": 59,
                             "scale": 60
                         },
                         "visible": true,
@@ -109394,8 +108968,8 @@
                             "name": "desert.c_colossus_grotto_salesman_1"
                         },
                         "pos": {
-                            "x": 52,
-                            "y": 108,
+                            "x": 86,
+                            "y": 99,
                             "scale": 100
                         },
                         "visible": true,
@@ -109409,8 +108983,8 @@
                             "name": "desert.c_colossus_grotto_salesman_2"
                         },
                         "pos": {
-                            "x": 97,
-                            "y": 57,
+                            "x": 49,
+                            "y": 43,
                             "scale": 100
                         },
                         "visible": true,
@@ -109424,8 +108998,8 @@
                             "name": "colossus"
                         },
                         "pos": {
-                            "x": 73,
-                            "y": 305,
+                            "x": 72,
+                            "y": 304,
                             "scale": 100
                         },
                         "visible": {
@@ -109445,8 +109019,8 @@
                             "name": "grotto_colossus_gateway -> colossus_grotto_gateway"
                         },
                         "pos": {
-                            "x": 73,
-                            "y": 305,
+                            "x": 72,
+                            "y": 304,
                             "scale": 100
                         },
                         "visible": true,
@@ -111182,8 +110756,8 @@
                             "name": "market.man_in_green_house_pot_2"
                         },
                         "pos": {
-                            "x": 209,
-                            "y": 64,
+                            "x": 169,
+                            "y": 53,
                             "scale": 49
                         },
                         "visible": true,
@@ -111197,8 +110771,8 @@
                             "name": "market.man_in_green_house_pot_3"
                         },
                         "pos": {
-                            "x": 169,
-                            "y": 53,
+                            "x": 209,
+                            "y": 64,
                             "scale": 49
                         },
                         "visible": true,
