@@ -89411,7 +89411,7 @@
                         },
                         "pos": {
                             "x": 911,
-                            "y": 1359,
+                            "y": 1370,
                             "scale": 35
                         },
                         "visible": true,
@@ -89426,7 +89426,7 @@
                         },
                         "pos": {
                             "x": 911,
-                            "y": 1370,
+                            "y": 1359,
                             "scale": 35
                         },
                         "visible": true,
@@ -89440,7 +89440,7 @@
                             "name": "water_temple.near_compass_pot_1"
                         },
                         "pos": {
-                            "x": 1069,
+                            "x": 1092,
                             "y": 756,
                             "scale": 35
                         },
@@ -89455,7 +89455,7 @@
                             "name": "water_temple.near_compass_pot_2"
                         },
                         "pos": {
-                            "x": 1081,
+                            "x": 1069,
                             "y": 756,
                             "scale": 35
                         },
@@ -89470,7 +89470,7 @@
                             "name": "water_temple.near_compass_pot_3"
                         },
                         "pos": {
-                            "x": 1092,
+                            "x": 1081,
                             "y": 756,
                             "scale": 35
                         },
@@ -89621,7 +89621,7 @@
                         },
                         "pos": {
                             "x": 1075,
-                            "y": 1066,
+                            "y": 1076,
                             "scale": 35
                         },
                         "visible": true,
@@ -89636,7 +89636,7 @@
                         },
                         "pos": {
                             "x": 1075,
-                            "y": 1076,
+                            "y": 1066,
                             "scale": 35
                         },
                         "visible": true,
@@ -89860,7 +89860,7 @@
                             "name": "temple_water.c_central_bow"
                         },
                         "pos": {
-                            "x": 978,
+                            "x": 980,
                             "y": 1579,
                             "scale": 100
                         },
@@ -89875,8 +89875,8 @@
                             "name": "water_temple.central_bow_target_pot_1"
                         },
                         "pos": {
-                            "x": 993,
-                            "y": 1603,
+                            "x": 985,
+                            "y": 1605,
                             "scale": 35
                         },
                         "visible": true,
@@ -89890,8 +89890,8 @@
                             "name": "water_temple.central_bow_target_pot_2"
                         },
                         "pos": {
-                            "x": 967,
-                            "y": 1603,
+                            "x": 974,
+                            "y": 1605,
                             "scale": 35
                         },
                         "visible": true,
@@ -95821,7 +95821,7 @@
                             "name": "temple_spirit.c_hallway_left_invisible"
                         },
                         "pos": {
-                            "x": 1823,
+                            "x": 1856,
                             "y": 1327,
                             "scale": 45
                         },
@@ -95836,7 +95836,7 @@
                             "name": "temple_spirit.c_hallway_right_invisible"
                         },
                         "pos": {
-                            "x": 1856,
+                            "x": 1823,
                             "y": 1327,
                             "scale": 45
                         },
@@ -95926,8 +95926,8 @@
                             "name": "spirit_temple.big_mirror_flying_pot_1"
                         },
                         "pos": {
-                            "x": 365,
-                            "y": 245,
+                            "x": 316,
+                            "y": 148,
                             "scale": 35
                         },
                         "visible": true,
@@ -95956,8 +95956,8 @@
                             "name": "spirit_temple.big_mirror_flying_pot_3"
                         },
                         "pos": {
-                            "x": 392,
-                            "y": 148,
+                            "x": 365,
+                            "y": 245,
                             "scale": 35
                         },
                         "visible": true,
@@ -95986,7 +95986,7 @@
                             "name": "spirit_temple.big_mirror_flying_pot_5"
                         },
                         "pos": {
-                            "x": 316,
+                            "x": 301,
                             "y": 148,
                             "scale": 35
                         },
@@ -96001,7 +96001,7 @@
                             "name": "spirit_temple.big_mirror_flying_pot_6"
                         },
                         "pos": {
-                            "x": 301,
+                            "x": 392,
                             "y": 148,
                             "scale": 35
                         },
@@ -97467,8 +97467,8 @@
                             "name": "castle_ganon.tower_pot_1"
                         },
                         "pos": {
-                            "x": 648,
-                            "y": 91,
+                            "x": 645,
+                            "y": 94,
                             "scale": 25
                         },
                         "visible": {
@@ -97496,8 +97496,8 @@
                             "name": "castle_ganon.tower_pot_2"
                         },
                         "pos": {
-                            "x": 654,
-                            "y": 85,
+                            "x": 652,
+                            "y": 87,
                             "scale": 25
                         },
                         "visible": {
@@ -97525,8 +97525,8 @@
                             "name": "castle_ganon.tower_pot_3"
                         },
                         "pos": {
-                            "x": 660,
-                            "y": 79,
+                            "x": 659,
+                            "y": 80,
                             "scale": 25
                         },
                         "visible": {
@@ -97583,8 +97583,8 @@
                             "name": "castle_ganon.tower_pot_5"
                         },
                         "pos": {
-                            "x": 672,
-                            "y": 67,
+                            "x": 673,
+                            "y": 66,
                             "scale": 25
                         },
                         "visible": {
@@ -97612,8 +97612,8 @@
                             "name": "castle_ganon.tower_pot_6"
                         },
                         "pos": {
-                            "x": 661,
-                            "y": 87,
+                            "x": 652,
+                            "y": 94,
                             "scale": 25
                         },
                         "visible": {
@@ -97641,8 +97641,8 @@
                             "name": "castle_ganon.tower_pot_7"
                         },
                         "pos": {
-                            "x": 667,
-                            "y": 81,
+                            "x": 659,
+                            "y": 87,
                             "scale": 25
                         },
                         "visible": {
@@ -97670,8 +97670,8 @@
                             "name": "castle_ganon.tower_pot_8"
                         },
                         "pos": {
-                            "x": 753,
-                            "y": 68,
+                            "x": 666,
+                            "y": 80,
                             "scale": 25
                         },
                         "visible": {
@@ -97699,8 +97699,8 @@
                             "name": "castle_ganon.tower_pot_9"
                         },
                         "pos": {
-                            "x": 759,
-                            "y": 74,
+                            "x": 772,
+                            "y": 87,
                             "scale": 25
                         },
                         "visible": {
@@ -97757,8 +97757,8 @@
                             "name": "castle_ganon.tower_pot_11"
                         },
                         "pos": {
-                            "x": 771,
-                            "y": 86,
+                            "x": 758,
+                            "y": 73,
                             "scale": 25
                         },
                         "visible": {
@@ -97786,8 +97786,8 @@
                             "name": "castle_ganon.tower_pot_12"
                         },
                         "pos": {
-                            "x": 777,
-                            "y": 92,
+                            "x": 751,
+                            "y": 66,
                             "scale": 25
                         },
                         "visible": {
@@ -97815,8 +97815,8 @@
                             "name": "castle_ganon.tower_pot_13"
                         },
                         "pos": {
-                            "x": 757,
-                            "y": 81,
+                            "x": 772,
+                            "y": 94,
                             "scale": 25
                         },
                         "visible": {
@@ -97844,8 +97844,8 @@
                             "name": "castle_ganon.tower_pot_14"
                         },
                         "pos": {
-                            "x": 763,
-                            "y": 87,
+                            "x": 751,
+                            "y": 73,
                             "scale": 25
                         },
                         "visible": {
@@ -98000,21 +98000,6 @@
                             "name": "castle_ganon.c_under_bridge_salesman_1"
                         },
                         "pos": {
-                            "x": 987,
-                            "y": 1305,
-                            "scale": 100
-                        },
-                        "visible": true,
-                        "ignoreEntryVisibility": false,
-                        "mapOnly": false,
-                        "rootOnly": false
-                    },
-                    {
-                        "ref": {
-                            "type": "Location",
-                            "name": "castle_ganon.c_under_bridge_salesman_2"
-                        },
-                        "pos": {
                             "x": 959,
                             "y": 1331,
                             "scale": 100
@@ -98027,7 +98012,7 @@
                     {
                         "ref": {
                             "type": "Location",
-                            "name": "castle_ganon.c_under_bridge_salesman_3"
+                            "name": "castle_ganon.c_under_bridge_salesman_2"
                         },
                         "pos": {
                             "x": 921,
@@ -98042,10 +98027,25 @@
                     {
                         "ref": {
                             "type": "Location",
-                            "name": "castle_ganon.c_under_bridge_salesman_4"
+                            "name": "castle_ganon.c_under_bridge_salesman_3"
                         },
                         "pos": {
                             "x": 896,
+                            "y": 1305,
+                            "scale": 100
+                        },
+                        "visible": true,
+                        "ignoreEntryVisibility": false,
+                        "mapOnly": false,
+                        "rootOnly": false
+                    },
+                    {
+                        "ref": {
+                            "type": "Location",
+                            "name": "castle_ganon.c_under_bridge_salesman_4"
+                        },
+                        "pos": {
+                            "x": 987,
                             "y": 1305,
                             "scale": 100
                         },
@@ -98150,8 +98150,8 @@
                             "name": "castle_ganon.forest_trial_pot_1"
                         },
                         "pos": {
-                            "x": 1207,
-                            "y": 1434,
+                            "x": 1175,
+                            "y": 1454,
                             "scale": 35
                         },
                         "visible": true,
@@ -98165,8 +98165,8 @@
                             "name": "castle_ganon.forest_trial_pot_2"
                         },
                         "pos": {
-                            "x": 1175,
-                            "y": 1454,
+                            "x": 1207,
+                            "y": 1434,
                             "scale": 35
                         },
                         "visible": true,
@@ -98840,8 +98840,8 @@
                             "name": "castle_ganon.c_spirit_trial_second"
                         },
                         "pos": {
-                            "x": 526,
-                            "y": 1193,
+                            "x": 501,
+                            "y": 1177,
                             "scale": 35
                         },
                         "visible": true,
@@ -113120,8 +113120,8 @@
                             "name": "gerudo.near_kitchen_crate_1"
                         },
                         "pos": {
-                            "x": 286,
-                            "y": 1033,
+                            "x": 473,
+                            "y": 1284,
                             "scale": 60
                         },
                         "visible": true,
@@ -113135,8 +113135,8 @@
                             "name": "gerudo.near_kitchen_crate_2"
                         },
                         "pos": {
-                            "x": 286,
-                            "y": 1056,
+                            "x": 331,
+                            "y": 1219,
                             "scale": 60
                         },
                         "visible": true,
@@ -113165,8 +113165,8 @@
                             "name": "gerudo.near_kitchen_crate_4"
                         },
                         "pos": {
-                            "x": 331,
-                            "y": 1219,
+                            "x": 286,
+                            "y": 1033,
                             "scale": 60
                         },
                         "visible": true,
@@ -113180,8 +113180,8 @@
                             "name": "gerudo.near_kitchen_crate_5"
                         },
                         "pos": {
-                            "x": 473,
-                            "y": 1284,
+                            "x": 286,
+                            "y": 1056,
                             "scale": 60
                         },
                         "visible": true,
@@ -113270,7 +113270,7 @@
                             "name": "gerudo.2_torch_jail_crate_1"
                         },
                         "pos": {
-                            "x": 1095,
+                            "x": 1119,
                             "y": 1071,
                             "scale": 60
                         },
@@ -113285,7 +113285,7 @@
                             "name": "gerudo.2_torch_jail_crate_2"
                         },
                         "pos": {
-                            "x": 1119,
+                            "x": 1095,
                             "y": 1071,
                             "scale": 60
                         },
@@ -113465,8 +113465,8 @@
                             "name": "gerudo.break_room_hallway_crate_1"
                         },
                         "pos": {
-                            "x": 1207,
-                            "y": 348,
+                            "x": 1247,
+                            "y": 281,
                             "scale": 60
                         },
                         "visible": true,
@@ -113480,8 +113480,8 @@
                             "name": "gerudo.break_room_hallway_crate_2"
                         },
                         "pos": {
-                            "x": 1247,
-                            "y": 281,
+                            "x": 1207,
+                            "y": 348,
                             "scale": 60
                         },
                         "visible": true,
@@ -113496,7 +113496,7 @@
                         },
                         "pos": {
                             "x": 1343,
-                            "y": 210,
+                            "y": 189,
                             "scale": 60
                         },
                         "visible": true,
@@ -113511,7 +113511,7 @@
                         },
                         "pos": {
                             "x": 1343,
-                            "y": 189,
+                            "y": 210,
                             "scale": 60
                         },
                         "visible": true,

@@ -126,7 +126,25 @@ export default class CustomLogicUpdater {
         } else {
             Logic.setLogic(logic, getRegion());
         }
+        // load collectibles
         Logic.setCollectible("reach_location[master_sword]", "flag[time_travel]");
+        // inject functions
+        Logic.injectFunction("function[has_soul]{child}", () => {
+            console.info("called custom logic \"function[has_soul]{child}\"");
+            return true;
+        });
+        Logic.injectFunction("function[has_soul]{adult}", () => {
+            console.info("called custom logic \"function[has_soul]{adult}\"");
+            return true;
+        });
+        Logic.injectFunction("function[can_live_dmg]{child}", () => {
+            console.info("called custom logic \"function[can_live_dmg]{child}\"");
+            return true;
+        });
+        Logic.injectFunction("function[can_live_dmg]{adult}", () => {
+            console.info("called custom logic \"function[can_live_dmg]{adult}\"");
+            return true;
+        });
     }
 
 }

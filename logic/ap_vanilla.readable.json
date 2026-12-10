@@ -105726,7 +105726,7 @@
                             "params": [
                                 {
                                     "type": "string",
-                                    "value": "option[stone_count_ganon_bosskey]"
+                                    "value": "option[stone_count_bridge]"
                                 }
                             ]
                         }
@@ -105746,7 +105746,7 @@
                             "params": [
                                 {
                                     "type": "string",
-                                    "value": "option[medallion_count_ganon_bosskey]"
+                                    "value": "option[medallion_count_bridge]"
                                 }
                             ]
                         }
@@ -105766,7 +105766,7 @@
                             "params": [
                                 {
                                     "type": "string",
-                                    "value": "option[dungeon_count_ganon_bosskey]"
+                                    "value": "option[dungeon_count_bridge]"
                                 }
                             ]
                         }
@@ -105861,7 +105861,7 @@
                             "params": [
                                 {
                                     "type": "string",
-                                    "value": "option[stone_count_ganon_bosskey]"
+                                    "value": "option[stone_count_bridge]"
                                 }
                             ]
                         }
@@ -105881,7 +105881,7 @@
                             "params": [
                                 {
                                     "type": "string",
-                                    "value": "option[medallion_count_ganon_bosskey]"
+                                    "value": "option[medallion_count_bridge]"
                                 }
                             ]
                         }
@@ -105901,7 +105901,7 @@
                             "params": [
                                 {
                                     "type": "string",
-                                    "value": "option[dungeon_count_ganon_bosskey]"
+                                    "value": "option[dungeon_count_bridge]"
                                 }
                             ]
                         }
@@ -106224,7 +106224,7 @@
                                     "params": [
                                         {
                                             "type": "string",
-                                            "value": "option[stone_count_bridge]"
+                                            "value": "option[stone_count_ganon_bosskey]"
                                         }
                                     ]
                                 }
@@ -106244,7 +106244,7 @@
                                     "params": [
                                         {
                                             "type": "string",
-                                            "value": "option[medallion_count_bridge]"
+                                            "value": "option[medallion_count_ganon_bosskey]"
                                         }
                                     ]
                                 }
@@ -106264,7 +106264,7 @@
                                     "params": [
                                         {
                                             "type": "string",
-                                            "value": "option[dungeon_count_bridge]"
+                                            "value": "option[dungeon_count_ganon_bosskey]"
                                         }
                                     ]
                                 }
@@ -106411,7 +106411,7 @@
                                     "params": [
                                         {
                                             "type": "string",
-                                            "value": "option[stone_count_bridge]"
+                                            "value": "option[stone_count_ganon_bosskey]"
                                         }
                                     ]
                                 }
@@ -106431,7 +106431,7 @@
                                     "params": [
                                         {
                                             "type": "string",
-                                            "value": "option[medallion_count_bridge]"
+                                            "value": "option[medallion_count_ganon_bosskey]"
                                         }
                                     ]
                                 }
@@ -106451,7 +106451,7 @@
                                     "params": [
                                         {
                                             "type": "string",
-                                            "value": "option[dungeon_count_bridge]"
+                                            "value": "option[dungeon_count_ganon_bosskey]"
                                         }
                                     ]
                                 }
@@ -108986,6 +108986,42 @@
                 ]
             }
         },
+        "function[_oot_has_hearts]{child}": {
+            "params": [
+                "required_hearts"
+            ],
+            "logic": {
+                "type": "gte",
+                "content": [
+                    {
+                        "type": "value",
+                        "ref": "calculated[hearts_total]"
+                    },
+                    {
+                        "type": "paramvalue",
+                        "ref": "required_hearts"
+                    }
+                ]
+            }
+        },
+        "function[_oot_has_hearts]{adult}": {
+            "params": [
+                "required_hearts"
+            ],
+            "logic": {
+                "type": "gte",
+                "content": [
+                    {
+                        "type": "value",
+                        "ref": "calculated[hearts_total]"
+                    },
+                    {
+                        "type": "paramvalue",
+                        "ref": "required_hearts"
+                    }
+                ]
+            }
+        },
         "function[has_stones]{child}": {
             "params": [
                 "count"
@@ -109018,6 +109054,68 @@
             }
         },
         "function[has_stones]{adult}": {
+            "params": [
+                "count"
+            ],
+            "logic": {
+                "type": "gte",
+                "content": [
+                    {
+                        "type": "add",
+                        "content": [
+                            {
+                                "type": "value",
+                                "ref": "item[stone_forest]"
+                            },
+                            {
+                                "type": "value",
+                                "ref": "item[stone_fire]"
+                            },
+                            {
+                                "type": "value",
+                                "ref": "item[stone_water]"
+                            }
+                        ]
+                    },
+                    {
+                        "type": "paramvalue",
+                        "ref": "count"
+                    }
+                ]
+            }
+        },
+        "function[_oot_has_stones]{child}": {
+            "params": [
+                "count"
+            ],
+            "logic": {
+                "type": "gte",
+                "content": [
+                    {
+                        "type": "add",
+                        "content": [
+                            {
+                                "type": "value",
+                                "ref": "item[stone_forest]"
+                            },
+                            {
+                                "type": "value",
+                                "ref": "item[stone_fire]"
+                            },
+                            {
+                                "type": "value",
+                                "ref": "item[stone_water]"
+                            }
+                        ]
+                    },
+                    {
+                        "type": "paramvalue",
+                        "ref": "count"
+                    }
+                ]
+            }
+        },
+        "function[_oot_has_stones]{adult}": {
             "params": [
                 "count"
             ],
@@ -109134,6 +109232,92 @@
                 ]
             }
         },
+        "function[_oot_has_medallions]{child}": {
+            "params": [
+                "count"
+            ],
+            "logic": {
+                "type": "gte",
+                "content": [
+                    {
+                        "type": "add",
+                        "content": [
+                            {
+                                "type": "value",
+                                "ref": "item[medallion_forest]"
+                            },
+                            {
+                                "type": "value",
+                                "ref": "item[medallion_fire]"
+                            },
+                            {
+                                "type": "value",
+                                "ref": "item[medallion_water]"
+                            },
+                            {
+                                "type": "value",
+                                "ref": "item[medallion_spirit]"
+                            },
+                            {
+                                "type": "value",
+                                "ref": "item[medallion_shadow]"
+                            },
+                            {
+                                "type": "value",
+                                "ref": "item[medallion_light]"
+                            }
+                        ]
+                    },
+                    {
+                        "type": "paramvalue",
+                        "ref": "count"
+                    }
+                ]
+            }
+        },
+        "function[_oot_has_medallions]{adult}": {
+            "params": [
+                "count"
+            ],
+            "logic": {
+                "type": "gte",
+                "content": [
+                    {
+                        "type": "add",
+                        "content": [
+                            {
+                                "type": "value",
+                                "ref": "item[medallion_forest]"
+                            },
+                            {
+                                "type": "value",
+                                "ref": "item[medallion_fire]"
+                            },
+                            {
+                                "type": "value",
+                                "ref": "item[medallion_water]"
+                            },
+                            {
+                                "type": "value",
+                                "ref": "item[medallion_spirit]"
+                            },
+                            {
+                                "type": "value",
+                                "ref": "item[medallion_shadow]"
+                            },
+                            {
+                                "type": "value",
+                                "ref": "item[medallion_light]"
+                            }
+                        ]
+                    },
+                    {
+                        "type": "paramvalue",
+                        "ref": "count"
+                    }
+                ]
+            }
+        },
         "function[has_dungeon_rewards]{child}": {
             "params": [
                 "count"
@@ -109190,6 +109374,116 @@
             }
         },
         "function[has_dungeon_rewards]{adult}": {
+            "params": [
+                "count"
+            ],
+            "logic": {
+                "type": "gte",
+                "content": [
+                    {
+                        "type": "add",
+                        "content": [
+                            {
+                                "type": "value",
+                                "ref": "item[stone_forest]"
+                            },
+                            {
+                                "type": "value",
+                                "ref": "item[stone_fire]"
+                            },
+                            {
+                                "type": "value",
+                                "ref": "item[stone_water]"
+                            },
+                            {
+                                "type": "value",
+                                "ref": "item[medallion_forest]"
+                            },
+                            {
+                                "type": "value",
+                                "ref": "item[medallion_fire]"
+                            },
+                            {
+                                "type": "value",
+                                "ref": "item[medallion_water]"
+                            },
+                            {
+                                "type": "value",
+                                "ref": "item[medallion_spirit]"
+                            },
+                            {
+                                "type": "value",
+                                "ref": "item[medallion_shadow]"
+                            },
+                            {
+                                "type": "value",
+                                "ref": "item[medallion_light]"
+                            }
+                        ]
+                    },
+                    {
+                        "type": "paramvalue",
+                        "ref": "count"
+                    }
+                ]
+            }
+        },
+        "function[_oot_has_dungeon_rewards]{child}": {
+            "params": [
+                "count"
+            ],
+            "logic": {
+                "type": "gte",
+                "content": [
+                    {
+                        "type": "add",
+                        "content": [
+                            {
+                                "type": "value",
+                                "ref": "item[stone_forest]"
+                            },
+                            {
+                                "type": "value",
+                                "ref": "item[stone_fire]"
+                            },
+                            {
+                                "type": "value",
+                                "ref": "item[stone_water]"
+                            },
+                            {
+                                "type": "value",
+                                "ref": "item[medallion_forest]"
+                            },
+                            {
+                                "type": "value",
+                                "ref": "item[medallion_fire]"
+                            },
+                            {
+                                "type": "value",
+                                "ref": "item[medallion_water]"
+                            },
+                            {
+                                "type": "value",
+                                "ref": "item[medallion_spirit]"
+                            },
+                            {
+                                "type": "value",
+                                "ref": "item[medallion_shadow]"
+                            },
+                            {
+                                "type": "value",
+                                "ref": "item[medallion_light]"
+                            }
+                        ]
+                    },
+                    {
+                        "type": "paramvalue",
+                        "ref": "count"
+                    }
+                ]
+            }
+        },
+        "function[_oot_has_dungeon_rewards]{adult}": {
             "params": [
                 "count"
             ],
