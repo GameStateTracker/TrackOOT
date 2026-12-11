@@ -79493,7 +79493,7 @@
                         },
                         "pos": {
                             "x": 846,
-                            "y": 1459,
+                            "y": 1444,
                             "scale": 39
                         },
                         "visible": true,
@@ -79508,7 +79508,7 @@
                         },
                         "pos": {
                             "x": 846,
-                            "y": 1444,
+                            "y": 1459,
                             "scale": 39
                         },
                         "visible": true,
@@ -79522,8 +79522,8 @@
                             "name": "ice_cavern_mq.center_room_pot_1"
                         },
                         "pos": {
-                            "x": 1031,
-                            "y": 1090,
+                            "x": 1051,
+                            "y": 1072,
                             "scale": 60
                         },
                         "visible": true,
@@ -79537,8 +79537,8 @@
                             "name": "ice_cavern_mq.center_room_pot_2"
                         },
                         "pos": {
-                            "x": 1051,
-                            "y": 1072,
+                            "x": 1031,
+                            "y": 1090,
                             "scale": 60
                         },
                         "visible": true,
@@ -80482,7 +80482,7 @@
                         },
                         "pos": {
                             "x": 709,
-                            "y": 1674,
+                            "y": 1630,
                             "scale": 45
                         },
                         "visible": true,
@@ -80497,7 +80497,7 @@
                         },
                         "pos": {
                             "x": 709,
-                            "y": 1630,
+                            "y": 1674,
                             "scale": 45
                         },
                         "visible": true,
@@ -81397,6 +81397,26 @@
                     },
                     {
                         "ref": {
+                            "type": "Area",
+                            "name": "deku.bossarea"
+                        },
+                        "pos": {
+                            "x": 1714,
+                            "y": 664,
+                            "scale": 100
+                        },
+                        "visible": {
+                            "type": "state",
+                            "ref": "option[shuffle_bosses]",
+                            "value": "shuffle_bosses_off"
+                        },
+                        "ignoreEntryVisibility": false,
+                        "accessPenetration": null,
+                        "mapOnly": false,
+                        "rootOnly": false
+                    },
+                    {
+                        "ref": {
                             "type": "Exit",
                             "name": "deku_boss_gateway -> boss_deku_gateway"
                         },
@@ -81410,25 +81430,6 @@
                         "accessPenetration": true,
                         "mapOnly": false,
                         "rootOnly": true
-                    },
-                    {
-                        "ref": {
-                            "type": "Location",
-                            "name": "deku.c_gohma"
-                        },
-                        "pos": {
-                            "x": 1589,
-                            "y": 358,
-                            "scale": 100
-                        },
-                        "visible": {
-                            "type": "state",
-                            "ref": "option[shuffle_bosses]",
-                            "value": "shuffle_bosses_off"
-                        },
-                        "ignoreEntryVisibility": false,
-                        "mapOnly": false,
-                        "rootOnly": false
                     }
                 ],
                 "mq": [
@@ -81469,6 +81470,21 @@
                     {
                         "ref": {
                             "type": "Location",
+                            "name": "deku_mq.lower_lobby_recovery_heart"
+                        },
+                        "pos": {
+                            "x": 415,
+                            "y": 502,
+                            "scale": 60
+                        },
+                        "visible": true,
+                        "ignoreEntryVisibility": false,
+                        "mapOnly": false,
+                        "rootOnly": false
+                    },
+                    {
+                        "ref": {
+                            "type": "Location",
                             "name": "deku_mq.c_lobby"
                         },
                         "pos": {
@@ -81504,21 +81520,6 @@
                         "pos": {
                             "x": 502,
                             "y": 597,
-                            "scale": 60
-                        },
-                        "visible": true,
-                        "ignoreEntryVisibility": false,
-                        "mapOnly": false,
-                        "rootOnly": false
-                    },
-                    {
-                        "ref": {
-                            "type": "Location",
-                            "name": "deku_mq.lower_lobby_recovery_heart"
-                        },
-                        "pos": {
-                            "x": 439,
-                            "y": 274,
                             "scale": 60
                         },
                         "visible": true,
@@ -81593,7 +81594,7 @@
                         },
                         "pos": {
                             "x": 245,
-                            "y": 232,
+                            "y": 249,
                             "scale": 60
                         },
                         "visible": true,
@@ -81608,7 +81609,7 @@
                         },
                         "pos": {
                             "x": 245,
-                            "y": 249,
+                            "y": 232,
                             "scale": 60
                         },
                         "visible": true,
@@ -81757,8 +81758,8 @@
                             "name": "deku_mq.basement_recovery_heart_1"
                         },
                         "pos": {
-                            "x": 1851,
-                            "y": 854,
+                            "x": 1716,
+                            "y": 860,
                             "scale": 60
                         },
                         "visible": true,
@@ -81787,12 +81788,32 @@
                             "name": "deku_mq.basement_recovery_heart_3"
                         },
                         "pos": {
-                            "x": 1716,
-                            "y": 860,
+                            "x": 1851,
+                            "y": 854,
                             "scale": 60
                         },
                         "visible": true,
                         "ignoreEntryVisibility": false,
+                        "mapOnly": false,
+                        "rootOnly": false
+                    },
+                    {
+                        "ref": {
+                            "type": "Area",
+                            "name": "deku.bossarea"
+                        },
+                        "pos": {
+                            "x": 1714,
+                            "y": 664,
+                            "scale": 100
+                        },
+                        "visible": {
+                            "type": "state",
+                            "ref": "option[shuffle_bosses]",
+                            "value": "shuffle_bosses_off"
+                        },
+                        "ignoreEntryVisibility": false,
+                        "accessPenetration": null,
                         "mapOnly": false,
                         "rootOnly": false
                     },
@@ -81811,25 +81832,6 @@
                         "accessPenetration": true,
                         "mapOnly": false,
                         "rootOnly": true
-                    },
-                    {
-                        "ref": {
-                            "type": "Location",
-                            "name": "deku.c_gohma"
-                        },
-                        "pos": {
-                            "x": 1589,
-                            "y": 358,
-                            "scale": 100
-                        },
-                        "visible": {
-                            "type": "state",
-                            "ref": "option[shuffle_bosses]",
-                            "value": "shuffle_bosses_off"
-                        },
-                        "ignoreEntryVisibility": false,
-                        "mapOnly": false,
-                        "rootOnly": false
                     }
                 ]
             },
@@ -81854,12 +81856,28 @@
             "visibleIfEmpty": true,
             "filter": {
                 "era": {
+                    "both": true,
                     "child": true,
                     "adult": true
                 },
                 "time": {
+                    "both": true,
                     "day": true,
                     "night": true
+                },
+                "chests": {
+                    "true": true,
+                    "false": true
+                },
+                "skulltulas": {
+                    "true": true,
+                    "dungeons": true,
+                    "overworld": true,
+                    "false": true
+                },
+                "gossipstones": {
+                    "true": true,
+                    "false": true
                 }
             },
             "listContents": true,
@@ -81878,16 +81896,21 @@
                 "v": [
                     {
                         "ref": {
-                            "type": "Location",
-                            "name": "deku.c_gohma"
+                            "type": "Area",
+                            "name": "deku"
                         },
                         "pos": {
-                            "x": 227,
-                            "y": 215,
+                            "x": 347,
+                            "y": 505,
                             "scale": 100
                         },
-                        "visible": true,
+                        "visible": {
+                            "type": "state",
+                            "ref": "option[shuffle_bosses]",
+                            "value": "shuffle_bosses_off"
+                        },
                         "ignoreEntryVisibility": false,
+                        "accessPenetration": null,
                         "mapOnly": false,
                         "rootOnly": false
                     },
@@ -81905,10 +81928,34 @@
                         "ignoreEntryVisibility": false,
                         "mapOnly": false,
                         "rootOnly": true
+                    },
+                    {
+                        "ref": {
+                            "type": "Location",
+                            "name": "deku.c_gohma"
+                        },
+                        "pos": {
+                            "x": 227,
+                            "y": 215,
+                            "scale": 100
+                        },
+                        "visible": true,
+                        "ignoreEntryVisibility": false,
+                        "mapOnly": false,
+                        "rootOnly": false
                     }
                 ]
             },
             "areaContentHints": {
+                "chest": 0,
+                "skulltula": 0,
+                "gossipstone": 0,
+                "scrub": 0,
+                "cow": 0,
+                "fountain": 0,
+                "rupees": 0,
+                "beehive": 0,
+                "pot": 0,
                 "boss": 1
             },
             "tags": []
@@ -82698,6 +82745,26 @@
                     },
                     {
                         "ref": {
+                            "type": "Area",
+                            "name": "dodongo.bossarea"
+                        },
+                        "pos": {
+                            "x": 277,
+                            "y": 272,
+                            "scale": 70
+                        },
+                        "visible": {
+                            "type": "state",
+                            "ref": "option[shuffle_bosses]",
+                            "value": "shuffle_bosses_off"
+                        },
+                        "ignoreEntryVisibility": false,
+                        "accessPenetration": null,
+                        "mapOnly": false,
+                        "rootOnly": false
+                    },
+                    {
+                        "ref": {
                             "type": "Exit",
                             "name": "dodongo_boss_gateway -> boss_dodongo_gateway"
                         },
@@ -82711,44 +82778,6 @@
                         "accessPenetration": true,
                         "mapOnly": false,
                         "rootOnly": true
-                    },
-                    {
-                        "ref": {
-                            "type": "Location",
-                            "name": "dodongo.c_chest_above_dodongo"
-                        },
-                        "pos": {
-                            "x": 190,
-                            "y": 273,
-                            "scale": 34
-                        },
-                        "visible": {
-                            "type": "state",
-                            "ref": "option[shuffle_bosses]",
-                            "value": "shuffle_bosses_off"
-                        },
-                        "ignoreEntryVisibility": false,
-                        "mapOnly": false,
-                        "rootOnly": false
-                    },
-                    {
-                        "ref": {
-                            "type": "Location",
-                            "name": "dodongo.c_dodongo"
-                        },
-                        "pos": {
-                            "x": 212,
-                            "y": 147,
-                            "scale": 100
-                        },
-                        "visible": {
-                            "type": "state",
-                            "ref": "option[shuffle_bosses]",
-                            "value": "shuffle_bosses_off"
-                        },
-                        "ignoreEntryVisibility": false,
-                        "mapOnly": false,
-                        "rootOnly": false
                     }
                 ],
                 "mq": [
@@ -83898,6 +83927,26 @@
                     },
                     {
                         "ref": {
+                            "type": "Area",
+                            "name": "dodongo.bossarea"
+                        },
+                        "pos": {
+                            "x": 281,
+                            "y": 274,
+                            "scale": 100
+                        },
+                        "visible": {
+                            "type": "state",
+                            "ref": "option[shuffle_bosses]",
+                            "value": "shuffle_bosses_off"
+                        },
+                        "ignoreEntryVisibility": false,
+                        "accessPenetration": null,
+                        "mapOnly": false,
+                        "rootOnly": false
+                    },
+                    {
+                        "ref": {
                             "type": "Exit",
                             "name": "dodongo_boss_gateway -> boss_dodongo_gateway"
                         },
@@ -83911,44 +83960,6 @@
                         "accessPenetration": true,
                         "mapOnly": false,
                         "rootOnly": true
-                    },
-                    {
-                        "ref": {
-                            "type": "Location",
-                            "name": "dodongo.c_chest_above_dodongo"
-                        },
-                        "pos": {
-                            "x": 191,
-                            "y": 273,
-                            "scale": 60
-                        },
-                        "visible": {
-                            "type": "state",
-                            "ref": "option[shuffle_bosses]",
-                            "value": "shuffle_bosses_off"
-                        },
-                        "ignoreEntryVisibility": false,
-                        "mapOnly": false,
-                        "rootOnly": false
-                    },
-                    {
-                        "ref": {
-                            "type": "Location",
-                            "name": "dodongo.c_dodongo"
-                        },
-                        "pos": {
-                            "x": 211,
-                            "y": 149,
-                            "scale": 100
-                        },
-                        "visible": {
-                            "type": "state",
-                            "ref": "option[shuffle_bosses]",
-                            "value": "shuffle_bosses_off"
-                        },
-                        "ignoreEntryVisibility": false,
-                        "mapOnly": false,
-                        "rootOnly": false
                     }
                 ]
             },
@@ -83973,12 +83984,28 @@
             "visibleIfEmpty": true,
             "filter": {
                 "era": {
+                    "both": true,
                     "child": true,
                     "adult": true
                 },
                 "time": {
+                    "both": true,
                     "day": true,
                     "night": true
+                },
+                "chests": {
+                    "true": true,
+                    "false": true
+                },
+                "skulltulas": {
+                    "true": true,
+                    "dungeons": true,
+                    "overworld": true,
+                    "false": true
+                },
+                "gossipstones": {
+                    "true": true,
+                    "false": true
                 }
             },
             "listContents": true,
@@ -83995,6 +84022,41 @@
             "connections": [],
             "lists": {
                 "v": [
+                    {
+                        "ref": {
+                            "type": "Area",
+                            "name": "dodongo"
+                        },
+                        "pos": {
+                            "x": 148,
+                            "y": 211,
+                            "scale": 70
+                        },
+                        "visible": {
+                            "type": "state",
+                            "ref": "option[shuffle_bosses]",
+                            "value": "shuffle_bosses_off"
+                        },
+                        "ignoreEntryVisibility": false,
+                        "accessPenetration": null,
+                        "mapOnly": false,
+                        "rootOnly": false
+                    },
+                    {
+                        "ref": {
+                            "type": "Exit",
+                            "name": "boss_dodongo_gateway -> dodongo_boss_gateway"
+                        },
+                        "pos": {
+                            "x": 148,
+                            "y": 211,
+                            "scale": 70
+                        },
+                        "visible": true,
+                        "ignoreEntryVisibility": false,
+                        "mapOnly": false,
+                        "rootOnly": true
+                    },
                     {
                         "ref": {
                             "type": "Location",
@@ -84024,26 +84086,19 @@
                         "ignoreEntryVisibility": false,
                         "mapOnly": false,
                         "rootOnly": false
-                    },
-                    {
-                        "ref": {
-                            "type": "Exit",
-                            "name": "boss_dodongo_gateway -> dodongo_boss_gateway"
-                        },
-                        "pos": {
-                            "x": 148,
-                            "y": 211,
-                            "scale": 70
-                        },
-                        "visible": true,
-                        "ignoreEntryVisibility": false,
-                        "mapOnly": false,
-                        "rootOnly": true
                     }
                 ]
             },
             "areaContentHints": {
                 "chest": 1,
+                "skulltula": 0,
+                "gossipstone": 0,
+                "scrub": 0,
+                "cow": 0,
+                "fountain": 0,
+                "rupees": 0,
+                "beehive": 0,
+                "pot": 0,
                 "boss": 1
             },
             "tags": []
@@ -84496,6 +84551,26 @@
                     },
                     {
                         "ref": {
+                            "type": "Area",
+                            "name": "jabujabu.bossarea"
+                        },
+                        "pos": {
+                            "x": 874,
+                            "y": 988,
+                            "scale": 100
+                        },
+                        "visible": {
+                            "type": "state",
+                            "ref": "option[shuffle_bosses]",
+                            "value": "shuffle_bosses_off"
+                        },
+                        "ignoreEntryVisibility": false,
+                        "accessPenetration": null,
+                        "mapOnly": false,
+                        "rootOnly": false
+                    },
+                    {
+                        "ref": {
                             "type": "Exit",
                             "name": "jabu_boss_gateway -> boss_jabu_gateway"
                         },
@@ -84509,139 +84584,6 @@
                         "accessPenetration": true,
                         "mapOnly": false,
                         "rootOnly": true
-                    },
-                    {
-                        "ref": {
-                            "type": "Location",
-                            "name": "jabujabu.barinade_pot_1"
-                        },
-                        "pos": {
-                            "x": 945,
-                            "y": 635,
-                            "scale": 45
-                        },
-                        "visible": {
-                            "type": "state",
-                            "ref": "option[shuffle_bosses]",
-                            "value": "shuffle_bosses_off"
-                        },
-                        "ignoreEntryVisibility": false,
-                        "mapOnly": false,
-                        "rootOnly": false
-                    },
-                    {
-                        "ref": {
-                            "type": "Location",
-                            "name": "jabujabu.barinade_pot_2"
-                        },
-                        "pos": {
-                            "x": 805,
-                            "y": 635,
-                            "scale": 45
-                        },
-                        "visible": {
-                            "type": "state",
-                            "ref": "option[shuffle_bosses]",
-                            "value": "shuffle_bosses_off"
-                        },
-                        "ignoreEntryVisibility": false,
-                        "mapOnly": false,
-                        "rootOnly": false
-                    },
-                    {
-                        "ref": {
-                            "type": "Location",
-                            "name": "jabujabu.barinade_pot_3"
-                        },
-                        "pos": {
-                            "x": 733,
-                            "y": 707,
-                            "scale": 45
-                        },
-                        "visible": {
-                            "type": "state",
-                            "ref": "option[shuffle_bosses]",
-                            "value": "shuffle_bosses_off"
-                        },
-                        "ignoreEntryVisibility": false,
-                        "mapOnly": false,
-                        "rootOnly": false
-                    },
-                    {
-                        "ref": {
-                            "type": "Location",
-                            "name": "jabujabu.barinade_pot_4"
-                        },
-                        "pos": {
-                            "x": 1018,
-                            "y": 707,
-                            "scale": 45
-                        },
-                        "visible": {
-                            "type": "state",
-                            "ref": "option[shuffle_bosses]",
-                            "value": "shuffle_bosses_off"
-                        },
-                        "ignoreEntryVisibility": false,
-                        "mapOnly": false,
-                        "rootOnly": false
-                    },
-                    {
-                        "ref": {
-                            "type": "Location",
-                            "name": "jabujabu.barinade_pot_5"
-                        },
-                        "pos": {
-                            "x": 1018,
-                            "y": 845,
-                            "scale": 45
-                        },
-                        "visible": {
-                            "type": "state",
-                            "ref": "option[shuffle_bosses]",
-                            "value": "shuffle_bosses_off"
-                        },
-                        "ignoreEntryVisibility": false,
-                        "mapOnly": false,
-                        "rootOnly": false
-                    },
-                    {
-                        "ref": {
-                            "type": "Location",
-                            "name": "jabujabu.barinade_pot_6"
-                        },
-                        "pos": {
-                            "x": 733,
-                            "y": 845,
-                            "scale": 45
-                        },
-                        "visible": {
-                            "type": "state",
-                            "ref": "option[shuffle_bosses]",
-                            "value": "shuffle_bosses_off"
-                        },
-                        "ignoreEntryVisibility": false,
-                        "mapOnly": false,
-                        "rootOnly": false
-                    },
-                    {
-                        "ref": {
-                            "type": "Location",
-                            "name": "jabujabu.c_barinade"
-                        },
-                        "pos": {
-                            "x": 873,
-                            "y": 780,
-                            "scale": 100
-                        },
-                        "visible": {
-                            "type": "state",
-                            "ref": "option[shuffle_bosses]",
-                            "value": "shuffle_bosses_off"
-                        },
-                        "ignoreEntryVisibility": false,
-                        "mapOnly": false,
-                        "rootOnly": false
                     }
                 ],
                 "mq": [
@@ -84685,8 +84627,8 @@
                             "name": "jabujabu_mq.first_room_pot_1"
                         },
                         "pos": {
-                            "x": 576,
-                            "y": 1588,
+                            "x": 470,
+                            "y": 1475,
                             "scale": 51
                         },
                         "visible": true,
@@ -84700,8 +84642,8 @@
                             "name": "jabujabu_mq.first_room_pot_2"
                         },
                         "pos": {
-                            "x": 470,
-                            "y": 1475,
+                            "x": 576,
+                            "y": 1588,
                             "scale": 51
                         },
                         "visible": true,
@@ -85116,6 +85058,26 @@
                     },
                     {
                         "ref": {
+                            "type": "Area",
+                            "name": "jabujabu.bossarea"
+                        },
+                        "pos": {
+                            "x": 874,
+                            "y": 1033,
+                            "scale": 100
+                        },
+                        "visible": {
+                            "type": "state",
+                            "ref": "option[shuffle_bosses]",
+                            "value": "shuffle_bosses_off"
+                        },
+                        "ignoreEntryVisibility": false,
+                        "accessPenetration": null,
+                        "mapOnly": false,
+                        "rootOnly": false
+                    },
+                    {
+                        "ref": {
                             "type": "Exit",
                             "name": "jabu_boss_gateway -> boss_jabu_gateway"
                         },
@@ -85129,139 +85091,6 @@
                         "accessPenetration": true,
                         "mapOnly": false,
                         "rootOnly": true
-                    },
-                    {
-                        "ref": {
-                            "type": "Location",
-                            "name": "jabujabu.barinade_pot_1"
-                        },
-                        "pos": {
-                            "x": 731,
-                            "y": 847,
-                            "scale": 49
-                        },
-                        "visible": {
-                            "type": "state",
-                            "ref": "option[shuffle_bosses]",
-                            "value": "shuffle_bosses_off"
-                        },
-                        "ignoreEntryVisibility": false,
-                        "mapOnly": false,
-                        "rootOnly": false
-                    },
-                    {
-                        "ref": {
-                            "type": "Location",
-                            "name": "jabujabu.barinade_pot_2"
-                        },
-                        "pos": {
-                            "x": 733,
-                            "y": 709,
-                            "scale": 49
-                        },
-                        "visible": {
-                            "type": "state",
-                            "ref": "option[shuffle_bosses]",
-                            "value": "shuffle_bosses_off"
-                        },
-                        "ignoreEntryVisibility": false,
-                        "mapOnly": false,
-                        "rootOnly": false
-                    },
-                    {
-                        "ref": {
-                            "type": "Location",
-                            "name": "jabujabu.barinade_pot_3"
-                        },
-                        "pos": {
-                            "x": 805,
-                            "y": 634,
-                            "scale": 49
-                        },
-                        "visible": {
-                            "type": "state",
-                            "ref": "option[shuffle_bosses]",
-                            "value": "shuffle_bosses_off"
-                        },
-                        "ignoreEntryVisibility": false,
-                        "mapOnly": false,
-                        "rootOnly": false
-                    },
-                    {
-                        "ref": {
-                            "type": "Location",
-                            "name": "jabujabu.barinade_pot_4"
-                        },
-                        "pos": {
-                            "x": 947,
-                            "y": 640,
-                            "scale": 49
-                        },
-                        "visible": {
-                            "type": "state",
-                            "ref": "option[shuffle_bosses]",
-                            "value": "shuffle_bosses_off"
-                        },
-                        "ignoreEntryVisibility": false,
-                        "mapOnly": false,
-                        "rootOnly": false
-                    },
-                    {
-                        "ref": {
-                            "type": "Location",
-                            "name": "jabujabu.barinade_pot_5"
-                        },
-                        "pos": {
-                            "x": 1019,
-                            "y": 709,
-                            "scale": 49
-                        },
-                        "visible": {
-                            "type": "state",
-                            "ref": "option[shuffle_bosses]",
-                            "value": "shuffle_bosses_off"
-                        },
-                        "ignoreEntryVisibility": false,
-                        "mapOnly": false,
-                        "rootOnly": false
-                    },
-                    {
-                        "ref": {
-                            "type": "Location",
-                            "name": "jabujabu.barinade_pot_6"
-                        },
-                        "pos": {
-                            "x": 1018,
-                            "y": 847,
-                            "scale": 49
-                        },
-                        "visible": {
-                            "type": "state",
-                            "ref": "option[shuffle_bosses]",
-                            "value": "shuffle_bosses_off"
-                        },
-                        "ignoreEntryVisibility": false,
-                        "mapOnly": false,
-                        "rootOnly": false
-                    },
-                    {
-                        "ref": {
-                            "type": "Location",
-                            "name": "jabujabu.c_barinade"
-                        },
-                        "pos": {
-                            "x": 876,
-                            "y": 778,
-                            "scale": 100
-                        },
-                        "visible": {
-                            "type": "state",
-                            "ref": "option[shuffle_bosses]",
-                            "value": "shuffle_bosses_off"
-                        },
-                        "ignoreEntryVisibility": false,
-                        "mapOnly": false,
-                        "rootOnly": false
                     }
                 ]
             },
@@ -85324,6 +85153,41 @@
             "connections": [],
             "lists": {
                 "v": [
+                    {
+                        "ref": {
+                            "type": "Area",
+                            "name": "jabujabu"
+                        },
+                        "pos": {
+                            "x": 163,
+                            "y": 409,
+                            "scale": 100
+                        },
+                        "visible": {
+                            "type": "state",
+                            "ref": "option[shuffle_bosses]",
+                            "value": "shuffle_bosses_off"
+                        },
+                        "ignoreEntryVisibility": false,
+                        "accessPenetration": null,
+                        "mapOnly": false,
+                        "rootOnly": false
+                    },
+                    {
+                        "ref": {
+                            "type": "Exit",
+                            "name": "boss_jabu_gateway -> jabu_boss_gateway"
+                        },
+                        "pos": {
+                            "x": 163,
+                            "y": 409,
+                            "scale": 100
+                        },
+                        "visible": true,
+                        "ignoreEntryVisibility": false,
+                        "mapOnly": false,
+                        "rootOnly": true
+                    },
                     {
                         "ref": {
                             "type": "Location",
@@ -85428,21 +85292,6 @@
                         "ignoreEntryVisibility": false,
                         "mapOnly": false,
                         "rootOnly": false
-                    },
-                    {
-                        "ref": {
-                            "type": "Exit",
-                            "name": "boss_jabu_gateway -> jabu_boss_gateway"
-                        },
-                        "pos": {
-                            "x": 163,
-                            "y": 409,
-                            "scale": 100
-                        },
-                        "visible": true,
-                        "ignoreEntryVisibility": false,
-                        "mapOnly": false,
-                        "rootOnly": true
                     }
                 ]
             },
@@ -85715,7 +85564,7 @@
                         "pos": {
                             "x": 739,
                             "y": 1593,
-                            "scale": 35
+                            "scale": 50
                         },
                         "visible": true,
                         "ignoreEntryVisibility": false,
@@ -85730,7 +85579,7 @@
                         "pos": {
                             "x": 727,
                             "y": 1581,
-                            "scale": 35
+                            "scale": 50
                         },
                         "visible": true,
                         "ignoreEntryVisibility": false,
@@ -85745,7 +85594,7 @@
                         "pos": {
                             "x": 715,
                             "y": 1569,
-                            "scale": 35
+                            "scale": 50
                         },
                         "visible": true,
                         "ignoreEntryVisibility": false,
@@ -85760,7 +85609,7 @@
                         "pos": {
                             "x": 1000,
                             "y": 1591,
-                            "scale": 35
+                            "scale": 50
                         },
                         "visible": true,
                         "ignoreEntryVisibility": false,
@@ -85775,7 +85624,7 @@
                         "pos": {
                             "x": 1012,
                             "y": 1579,
-                            "scale": 35
+                            "scale": 50
                         },
                         "visible": true,
                         "ignoreEntryVisibility": false,
@@ -85790,7 +85639,7 @@
                         "pos": {
                             "x": 1024,
                             "y": 1567,
-                            "scale": 35
+                            "scale": 50
                         },
                         "visible": true,
                         "ignoreEntryVisibility": false,
@@ -86060,7 +85909,7 @@
                         "pos": {
                             "x": 892,
                             "y": 170,
-                            "scale": 35
+                            "scale": 50
                         },
                         "visible": true,
                         "ignoreEntryVisibility": false,
@@ -86075,7 +85924,7 @@
                         "pos": {
                             "x": 846,
                             "y": 328,
-                            "scale": 35
+                            "scale": 50
                         },
                         "visible": true,
                         "ignoreEntryVisibility": false,
@@ -86090,7 +85939,7 @@
                         "pos": {
                             "x": 846,
                             "y": 170,
-                            "scale": 35
+                            "scale": 50
                         },
                         "visible": true,
                         "ignoreEntryVisibility": false,
@@ -86105,7 +85954,7 @@
                         "pos": {
                             "x": 892,
                             "y": 328,
-                            "scale": 35
+                            "scale": 50
                         },
                         "visible": true,
                         "ignoreEntryVisibility": false,
@@ -86279,6 +86128,26 @@
                     },
                     {
                         "ref": {
+                            "type": "Area",
+                            "name": "temple_forest.bossarea"
+                        },
+                        "pos": {
+                            "x": 1684,
+                            "y": 1033,
+                            "scale": 100
+                        },
+                        "visible": {
+                            "type": "state",
+                            "ref": "option[shuffle_bosses]",
+                            "value": "shuffle_bosses_off"
+                        },
+                        "ignoreEntryVisibility": false,
+                        "accessPenetration": null,
+                        "mapOnly": false,
+                        "rootOnly": false
+                    },
+                    {
+                        "ref": {
                             "type": "Exit",
                             "name": "forest_temple_boss_gateway -> boss_forest_temple_gateway"
                         },
@@ -86292,25 +86161,6 @@
                         "accessPenetration": true,
                         "mapOnly": false,
                         "rootOnly": true
-                    },
-                    {
-                        "ref": {
-                            "type": "Location",
-                            "name": "temple_forest.c_phantomganon"
-                        },
-                        "pos": {
-                            "x": 1686,
-                            "y": 898,
-                            "scale": 100
-                        },
-                        "visible": {
-                            "type": "state",
-                            "ref": "option[shuffle_bosses]",
-                            "value": "shuffle_bosses_off"
-                        },
-                        "ignoreEntryVisibility": false,
-                        "mapOnly": false,
-                        "rootOnly": false
                     }
                 ],
                 "mq": [
@@ -86381,57 +86231,12 @@
                     {
                         "ref": {
                             "type": "Location",
-                            "name": "forest_temple_mq.center_room_right_pot_1"
-                        },
-                        "pos": {
-                            "x": 1000,
-                            "y": 1593,
-                            "scale": 51
-                        },
-                        "visible": true,
-                        "ignoreEntryVisibility": false,
-                        "mapOnly": false,
-                        "rootOnly": false
-                    },
-                    {
-                        "ref": {
-                            "type": "Location",
-                            "name": "forest_temple_mq.center_room_right_pot_2"
-                        },
-                        "pos": {
-                            "x": 1013,
-                            "y": 1581,
-                            "scale": 51
-                        },
-                        "visible": true,
-                        "ignoreEntryVisibility": false,
-                        "mapOnly": false,
-                        "rootOnly": false
-                    },
-                    {
-                        "ref": {
-                            "type": "Location",
-                            "name": "forest_temple_mq.center_room_right_pot_3"
-                        },
-                        "pos": {
-                            "x": 1024,
-                            "y": 1568,
-                            "scale": 51
-                        },
-                        "visible": true,
-                        "ignoreEntryVisibility": false,
-                        "mapOnly": false,
-                        "rootOnly": false
-                    },
-                    {
-                        "ref": {
-                            "type": "Location",
                             "name": "forest_temple_mq.center_room_left_pot_1"
                         },
                         "pos": {
-                            "x": 739,
-                            "y": 1594,
-                            "scale": 51
+                            "x": 727,
+                            "y": 1581,
+                            "scale": 50
                         },
                         "visible": true,
                         "ignoreEntryVisibility": false,
@@ -86444,9 +86249,9 @@
                             "name": "forest_temple_mq.center_room_left_pot_2"
                         },
                         "pos": {
-                            "x": 728,
-                            "y": 1583,
-                            "scale": 51
+                            "x": 715,
+                            "y": 1569,
+                            "scale": 50
                         },
                         "visible": true,
                         "ignoreEntryVisibility": false,
@@ -86459,9 +86264,54 @@
                             "name": "forest_temple_mq.center_room_left_pot_3"
                         },
                         "pos": {
-                            "x": 716,
-                            "y": 1569,
-                            "scale": 51
+                            "x": 739,
+                            "y": 1593,
+                            "scale": 50
+                        },
+                        "visible": true,
+                        "ignoreEntryVisibility": false,
+                        "mapOnly": false,
+                        "rootOnly": false
+                    },
+                    {
+                        "ref": {
+                            "type": "Location",
+                            "name": "forest_temple_mq.center_room_right_pot_1"
+                        },
+                        "pos": {
+                            "x": 1012,
+                            "y": 1579,
+                            "scale": 50
+                        },
+                        "visible": true,
+                        "ignoreEntryVisibility": false,
+                        "mapOnly": false,
+                        "rootOnly": false
+                    },
+                    {
+                        "ref": {
+                            "type": "Location",
+                            "name": "forest_temple_mq.center_room_right_pot_2"
+                        },
+                        "pos": {
+                            "x": 1024,
+                            "y": 1567,
+                            "scale": 50
+                        },
+                        "visible": true,
+                        "ignoreEntryVisibility": false,
+                        "mapOnly": false,
+                        "rootOnly": false
+                    },
+                    {
+                        "ref": {
+                            "type": "Location",
+                            "name": "forest_temple_mq.center_room_right_pot_3"
+                        },
+                        "pos": {
+                            "x": 1000,
+                            "y": 1591,
+                            "scale": 50
                         },
                         "visible": true,
                         "ignoreEntryVisibility": false,
@@ -86534,8 +86384,8 @@
                             "name": "forest_temple_mq.courtyard_recovery_heart_1"
                         },
                         "pos": {
-                            "x": 526,
-                            "y": 1135,
+                            "x": 548,
+                            "y": 1100,
                             "scale": 51
                         },
                         "visible": true,
@@ -86564,8 +86414,8 @@
                             "name": "forest_temple_mq.courtyard_recovery_heart_3"
                         },
                         "pos": {
-                            "x": 548,
-                            "y": 1100,
+                            "x": 526,
+                            "y": 1136,
                             "scale": 51
                         },
                         "visible": true,
@@ -86624,9 +86474,9 @@
                             "name": "forest_temple_mq.upper_stalfos_pot_1"
                         },
                         "pos": {
-                            "x": 845,
-                            "y": 172,
-                            "scale": 41
+                            "x": 892,
+                            "y": 170,
+                            "scale": 50
                         },
                         "visible": true,
                         "ignoreEntryVisibility": false,
@@ -86639,9 +86489,9 @@
                             "name": "forest_temple_mq.upper_stalfos_pot_2"
                         },
                         "pos": {
-                            "x": 891,
-                            "y": 172,
-                            "scale": 41
+                            "x": 846,
+                            "y": 328,
+                            "scale": 50
                         },
                         "visible": true,
                         "ignoreEntryVisibility": false,
@@ -86655,8 +86505,8 @@
                         },
                         "pos": {
                             "x": 846,
-                            "y": 330,
-                            "scale": 39
+                            "y": 170,
+                            "scale": 50
                         },
                         "visible": true,
                         "ignoreEntryVisibility": false,
@@ -86669,54 +86519,9 @@
                             "name": "forest_temple_mq.upper_stalfos_pot_4"
                         },
                         "pos": {
-                            "x": 890,
-                            "y": 330,
-                            "scale": 41
-                        },
-                        "visible": true,
-                        "ignoreEntryVisibility": false,
-                        "mapOnly": false,
-                        "rootOnly": false
-                    },
-                    {
-                        "ref": {
-                            "type": "Location",
-                            "name": "forest_temple_mq.blue_poe_room_pot_1"
-                        },
-                        "pos": {
-                            "x": 1052,
-                            "y": 168,
-                            "scale": 41
-                        },
-                        "visible": true,
-                        "ignoreEntryVisibility": false,
-                        "mapOnly": false,
-                        "rootOnly": false
-                    },
-                    {
-                        "ref": {
-                            "type": "Location",
-                            "name": "forest_temple_mq.blue_poe_room_pot_2"
-                        },
-                        "pos": {
-                            "x": 1067,
-                            "y": 168,
-                            "scale": 41
-                        },
-                        "visible": true,
-                        "ignoreEntryVisibility": false,
-                        "mapOnly": false,
-                        "rootOnly": false
-                    },
-                    {
-                        "ref": {
-                            "type": "Location",
-                            "name": "forest_temple_mq.blue_poe_room_pot_3"
-                        },
-                        "pos": {
-                            "x": 1080,
-                            "y": 168,
-                            "scale": 41
+                            "x": 892,
+                            "y": 328,
+                            "scale": 50
                         },
                         "visible": true,
                         "ignoreEntryVisibility": false,
@@ -86732,6 +86537,51 @@
                             "x": 984,
                             "y": 206,
                             "scale": 100
+                        },
+                        "visible": true,
+                        "ignoreEntryVisibility": false,
+                        "mapOnly": false,
+                        "rootOnly": false
+                    },
+                    {
+                        "ref": {
+                            "type": "Location",
+                            "name": "forest_temple_mq.blue_poe_room_pot_1"
+                        },
+                        "pos": {
+                            "x": 1051,
+                            "y": 167,
+                            "scale": 35
+                        },
+                        "visible": true,
+                        "ignoreEntryVisibility": false,
+                        "mapOnly": false,
+                        "rootOnly": false
+                    },
+                    {
+                        "ref": {
+                            "type": "Location",
+                            "name": "forest_temple_mq.blue_poe_room_pot_2"
+                        },
+                        "pos": {
+                            "x": 1081,
+                            "y": 167,
+                            "scale": 35
+                        },
+                        "visible": true,
+                        "ignoreEntryVisibility": false,
+                        "mapOnly": false,
+                        "rootOnly": false
+                    },
+                    {
+                        "ref": {
+                            "type": "Location",
+                            "name": "forest_temple_mq.blue_poe_room_pot_3"
+                        },
+                        "pos": {
+                            "x": 1066,
+                            "y": 167,
+                            "scale": 35
                         },
                         "visible": true,
                         "ignoreEntryVisibility": false,
@@ -86804,9 +86654,9 @@
                             "name": "forest_temple_mq.well_recovery_heart_1"
                         },
                         "pos": {
-                            "x": 1318,
+                            "x": 1300,
                             "y": 1747,
-                            "scale": 51
+                            "scale": 50
                         },
                         "visible": true,
                         "ignoreEntryVisibility": false,
@@ -86819,9 +86669,9 @@
                             "name": "forest_temple_mq.well_recovery_heart_2"
                         },
                         "pos": {
-                            "x": 1300,
+                            "x": 1280,
                             "y": 1747,
-                            "scale": 51
+                            "scale": 50
                         },
                         "visible": true,
                         "ignoreEntryVisibility": false,
@@ -86834,9 +86684,9 @@
                             "name": "forest_temple_mq.well_recovery_heart_3"
                         },
                         "pos": {
-                            "x": 1280,
+                            "x": 1320,
                             "y": 1747,
-                            "scale": 51
+                            "scale": 50
                         },
                         "visible": true,
                         "ignoreEntryVisibility": false,
@@ -86879,9 +86729,9 @@
                             "name": "forest_temple_mq.frozen_eye_switch_room_small_wooden_crate_1"
                         },
                         "pos": {
-                            "x": 1261,
-                            "y": 765,
-                            "scale": 51
+                            "x": 1433,
+                            "y": 880,
+                            "scale": 35
                         },
                         "visible": true,
                         "ignoreEntryVisibility": false,
@@ -86894,9 +86744,9 @@
                             "name": "forest_temple_mq.frozen_eye_switch_room_small_wooden_crate_2"
                         },
                         "pos": {
-                            "x": 1430,
-                            "y": 881,
-                            "scale": 51
+                            "x": 1448,
+                            "y": 880,
+                            "scale": 35
                         },
                         "visible": true,
                         "ignoreEntryVisibility": false,
@@ -86909,8 +86759,8 @@
                             "name": "forest_temple_mq.frozen_eye_switch_room_small_wooden_crate_3"
                         },
                         "pos": {
-                            "x": 1446,
-                            "y": 881,
+                            "x": 1261,
+                            "y": 765,
                             "scale": 51
                         },
                         "visible": true,
@@ -86966,26 +86816,11 @@
                     {
                         "ref": {
                             "type": "Location",
-                            "name": "forest_temple_mq.basement_pot_1"
-                        },
-                        "pos": {
-                            "x": 1561,
-                            "y": 1529,
-                            "scale": 41
-                        },
-                        "visible": true,
-                        "ignoreEntryVisibility": false,
-                        "mapOnly": false,
-                        "rootOnly": false
-                    },
-                    {
-                        "ref": {
-                            "type": "Location",
                             "name": "forest_temple_mq.basement_pot_2"
                         },
                         "pos": {
-                            "x": 1549,
-                            "y": 1519,
+                            "x": 1562,
+                            "y": 1529,
                             "scale": 41
                         },
                         "visible": true,
@@ -86999,8 +86834,8 @@
                             "name": "forest_temple_mq.basement_pot_3"
                         },
                         "pos": {
-                            "x": 1536,
-                            "y": 1507,
+                            "x": 1552,
+                            "y": 1519,
                             "scale": 41
                         },
                         "visible": true,
@@ -87014,8 +86849,23 @@
                             "name": "forest_temple_mq.basement_pot_4"
                         },
                         "pos": {
-                            "x": 1526,
-                            "y": 1497,
+                            "x": 1542,
+                            "y": 1509,
+                            "scale": 41
+                        },
+                        "visible": true,
+                        "ignoreEntryVisibility": false,
+                        "mapOnly": false,
+                        "rootOnly": false
+                    },
+                    {
+                        "ref": {
+                            "type": "Location",
+                            "name": "forest_temple_mq.basement_pot_1"
+                        },
+                        "pos": {
+                            "x": 1532,
+                            "y": 1499,
                             "scale": 41
                         },
                         "visible": true,
@@ -87040,6 +86890,26 @@
                     },
                     {
                         "ref": {
+                            "type": "Area",
+                            "name": "temple_forest.bossarea"
+                        },
+                        "pos": {
+                            "x": 1686,
+                            "y": 1046,
+                            "scale": 100
+                        },
+                        "visible": {
+                            "type": "state",
+                            "ref": "option[shuffle_bosses]",
+                            "value": "shuffle_bosses_off"
+                        },
+                        "ignoreEntryVisibility": false,
+                        "accessPenetration": null,
+                        "mapOnly": false,
+                        "rootOnly": false
+                    },
+                    {
+                        "ref": {
                             "type": "Exit",
                             "name": "forest_temple_boss_gateway -> boss_forest_temple_gateway"
                         },
@@ -87053,25 +86923,6 @@
                         "accessPenetration": true,
                         "mapOnly": false,
                         "rootOnly": true
-                    },
-                    {
-                        "ref": {
-                            "type": "Location",
-                            "name": "temple_forest.c_phantomganon"
-                        },
-                        "pos": {
-                            "x": 1685,
-                            "y": 897,
-                            "scale": 100
-                        },
-                        "visible": {
-                            "type": "state",
-                            "ref": "option[shuffle_bosses]",
-                            "value": "shuffle_bosses_off"
-                        },
-                        "ignoreEntryVisibility": false,
-                        "mapOnly": false,
-                        "rootOnly": false
                     }
                 ]
             },
@@ -87096,12 +86947,28 @@
             "visibleIfEmpty": true,
             "filter": {
                 "era": {
+                    "both": true,
                     "child": true,
                     "adult": true
                 },
                 "time": {
+                    "both": true,
                     "day": true,
                     "night": true
+                },
+                "chests": {
+                    "true": true,
+                    "false": true
+                },
+                "skulltulas": {
+                    "true": true,
+                    "dungeons": true,
+                    "overworld": true,
+                    "false": true
+                },
+                "gossipstones": {
+                    "true": true,
+                    "false": true
                 }
             },
             "listContents": true,
@@ -87120,16 +86987,21 @@
                 "v": [
                     {
                         "ref": {
-                            "type": "Location",
-                            "name": "temple_forest.c_phantomganon"
+                            "type": "Area",
+                            "name": "temple_forest"
                         },
                         "pos": {
-                            "x": 131,
-                            "y": 121,
+                            "x": 129,
+                            "y": 257,
                             "scale": 100
                         },
-                        "visible": true,
+                        "visible": {
+                            "type": "state",
+                            "ref": "option[shuffle_bosses]",
+                            "value": "shuffle_bosses_off"
+                        },
                         "ignoreEntryVisibility": false,
+                        "accessPenetration": null,
                         "mapOnly": false,
                         "rootOnly": false
                     },
@@ -87147,10 +87019,34 @@
                         "ignoreEntryVisibility": false,
                         "mapOnly": false,
                         "rootOnly": true
+                    },
+                    {
+                        "ref": {
+                            "type": "Location",
+                            "name": "temple_forest.c_phantomganon"
+                        },
+                        "pos": {
+                            "x": 131,
+                            "y": 121,
+                            "scale": 100
+                        },
+                        "visible": true,
+                        "ignoreEntryVisibility": false,
+                        "mapOnly": false,
+                        "rootOnly": false
                     }
                 ]
             },
             "areaContentHints": {
+                "chest": 0,
+                "skulltula": 0,
+                "gossipstone": 0,
+                "scrub": 0,
+                "cow": 0,
+                "fountain": 0,
+                "rupees": 0,
+                "beehive": 0,
+                "pot": 0,
                 "boss": 1
             },
             "tags": []
@@ -87428,41 +87324,6 @@
                             "scale": 100
                         },
                         "visible": true,
-                        "ignoreEntryVisibility": false,
-                        "mapOnly": false,
-                        "rootOnly": false
-                    },
-                    {
-                        "ref": {
-                            "type": "Exit",
-                            "name": "fire_temple_boss_gateway -> boss_fire_temple_gateway"
-                        },
-                        "pos": {
-                            "x": 578,
-                            "y": 2200,
-                            "scale": 100
-                        },
-                        "visible": true,
-                        "ignoreEntryVisibility": false,
-                        "accessPenetration": true,
-                        "mapOnly": false,
-                        "rootOnly": true
-                    },
-                    {
-                        "ref": {
-                            "type": "Location",
-                            "name": "temple_fire.c_volvagia"
-                        },
-                        "pos": {
-                            "x": 295,
-                            "y": 2202,
-                            "scale": 100
-                        },
-                        "visible": {
-                            "type": "state",
-                            "ref": "option[shuffle_bosses]",
-                            "value": "shuffle_bosses_off"
-                        },
                         "ignoreEntryVisibility": false,
                         "mapOnly": false,
                         "rootOnly": false
@@ -88021,6 +87882,42 @@
                         "ignoreEntryVisibility": false,
                         "mapOnly": false,
                         "rootOnly": false
+                    },
+                    {
+                        "ref": {
+                            "type": "Area",
+                            "name": "temple_fire.bossarea"
+                        },
+                        "pos": {
+                            "x": 578,
+                            "y": 2200,
+                            "scale": 100
+                        },
+                        "visible": {
+                            "type": "state",
+                            "ref": "option[shuffle_bosses]",
+                            "value": "shuffle_bosses_off"
+                        },
+                        "ignoreEntryVisibility": false,
+                        "accessPenetration": null,
+                        "mapOnly": false,
+                        "rootOnly": false
+                    },
+                    {
+                        "ref": {
+                            "type": "Exit",
+                            "name": "fire_temple_boss_gateway -> boss_fire_temple_gateway"
+                        },
+                        "pos": {
+                            "x": 578,
+                            "y": 2200,
+                            "scale": 100
+                        },
+                        "visible": true,
+                        "ignoreEntryVisibility": false,
+                        "accessPenetration": true,
+                        "mapOnly": false,
+                        "rootOnly": true
                     }
                 ],
                 "mq": [
@@ -88030,8 +87927,8 @@
                             "name": "crater"
                         },
                         "pos": {
-                            "x": 1306,
-                            "y": 70,
+                            "x": 976,
+                            "y": 2557,
                             "scale": 100
                         },
                         "visible": {
@@ -89020,6 +88917,26 @@
                     },
                     {
                         "ref": {
+                            "type": "Area",
+                            "name": "temple_fire.bossarea"
+                        },
+                        "pos": {
+                            "x": 574,
+                            "y": 2202,
+                            "scale": 100
+                        },
+                        "visible": {
+                            "type": "state",
+                            "ref": "option[shuffle_bosses]",
+                            "value": "shuffle_bosses_off"
+                        },
+                        "ignoreEntryVisibility": false,
+                        "accessPenetration": null,
+                        "mapOnly": false,
+                        "rootOnly": false
+                    },
+                    {
+                        "ref": {
                             "type": "Exit",
                             "name": "fire_temple_boss_gateway -> boss_fire_temple_gateway"
                         },
@@ -89033,25 +88950,6 @@
                         "accessPenetration": true,
                         "mapOnly": false,
                         "rootOnly": true
-                    },
-                    {
-                        "ref": {
-                            "type": "Location",
-                            "name": "temple_fire.c_volvagia"
-                        },
-                        "pos": {
-                            "x": 292,
-                            "y": 2202,
-                            "scale": 100
-                        },
-                        "visible": {
-                            "type": "state",
-                            "ref": "option[shuffle_bosses]",
-                            "value": "shuffle_bosses_off"
-                        },
-                        "ignoreEntryVisibility": false,
-                        "mapOnly": false,
-                        "rootOnly": false
                     }
                 ]
             },
@@ -89076,12 +88974,28 @@
             "visibleIfEmpty": true,
             "filter": {
                 "era": {
+                    "both": true,
                     "child": true,
                     "adult": true
                 },
                 "time": {
+                    "both": true,
                     "day": true,
                     "night": true
+                },
+                "chests": {
+                    "true": true,
+                    "false": true
+                },
+                "skulltulas": {
+                    "true": true,
+                    "dungeons": true,
+                    "overworld": true,
+                    "false": true
+                },
+                "gossipstones": {
+                    "true": true,
+                    "false": true
                 }
             },
             "listContents": true,
@@ -89100,16 +89014,21 @@
                 "v": [
                     {
                         "ref": {
-                            "type": "Location",
-                            "name": "temple_fire.c_volvagia"
+                            "type": "Area",
+                            "name": "temple_fire"
                         },
                         "pos": {
-                            "x": 289,
-                            "y": 287,
+                            "x": 555,
+                            "y": 288,
                             "scale": 100
                         },
-                        "visible": true,
+                        "visible": {
+                            "type": "state",
+                            "ref": "option[shuffle_bosses]",
+                            "value": "shuffle_bosses_off"
+                        },
                         "ignoreEntryVisibility": false,
+                        "accessPenetration": null,
                         "mapOnly": false,
                         "rootOnly": false
                     },
@@ -89127,10 +89046,34 @@
                         "ignoreEntryVisibility": false,
                         "mapOnly": false,
                         "rootOnly": true
+                    },
+                    {
+                        "ref": {
+                            "type": "Location",
+                            "name": "temple_fire.c_volvagia"
+                        },
+                        "pos": {
+                            "x": 289,
+                            "y": 287,
+                            "scale": 100
+                        },
+                        "visible": true,
+                        "ignoreEntryVisibility": false,
+                        "mapOnly": false,
+                        "rootOnly": false
                     }
                 ]
             },
             "areaContentHints": {
+                "chest": 0,
+                "skulltula": 0,
+                "gossipstone": 0,
+                "scrub": 0,
+                "cow": 0,
+                "fountain": 0,
+                "rupees": 0,
+                "beehive": 0,
+                "pot": 0,
                 "boss": 1
             },
             "tags": []
@@ -89961,6 +89904,26 @@
                     },
                     {
                         "ref": {
+                            "type": "Area",
+                            "name": "temple_water.bossarea"
+                        },
+                        "pos": {
+                            "x": 810,
+                            "y": 459,
+                            "scale": 100
+                        },
+                        "visible": {
+                            "type": "state",
+                            "ref": "option[shuffle_bosses]",
+                            "value": "shuffle_bosses_off"
+                        },
+                        "ignoreEntryVisibility": false,
+                        "accessPenetration": null,
+                        "mapOnly": false,
+                        "rootOnly": false
+                    },
+                    {
+                        "ref": {
                             "type": "Exit",
                             "name": "water_temple_boss_gateway -> boss_water_temple_gateway"
                         },
@@ -89974,25 +89937,6 @@
                         "accessPenetration": true,
                         "mapOnly": false,
                         "rootOnly": true
-                    },
-                    {
-                        "ref": {
-                            "type": "Location",
-                            "name": "temple_water.c_morpha"
-                        },
-                        "pos": {
-                            "x": 809,
-                            "y": 323,
-                            "scale": 100
-                        },
-                        "visible": {
-                            "type": "state",
-                            "ref": "option[shuffle_bosses]",
-                            "value": "shuffle_bosses_off"
-                        },
-                        "ignoreEntryVisibility": false,
-                        "mapOnly": false,
-                        "rootOnly": false
                     }
                 ],
                 "mq": [
@@ -90141,7 +90085,7 @@
                             "name": "water_temple_mq.storage_room_pot_1"
                         },
                         "pos": {
-                            "x": 1071,
+                            "x": 1093,
                             "y": 755,
                             "scale": 39
                         },
@@ -90156,7 +90100,7 @@
                             "name": "water_temple_mq.storage_room_pot_2"
                         },
                         "pos": {
-                            "x": 1082,
+                            "x": 1071,
                             "y": 755,
                             "scale": 39
                         },
@@ -90171,7 +90115,7 @@
                             "name": "water_temple_mq.storage_room_pot_3"
                         },
                         "pos": {
-                            "x": 1093,
+                            "x": 1082,
                             "y": 755,
                             "scale": 39
                         },
@@ -90186,8 +90130,8 @@
                             "name": "water_temple_mq.storage_room_crate_1"
                         },
                         "pos": {
-                            "x": 1153,
-                            "y": 741,
+                            "x": 1085,
+                            "y": 676,
                             "scale": 51
                         },
                         "visible": true,
@@ -90199,66 +90143,6 @@
                         "ref": {
                             "type": "Location",
                             "name": "water_temple_mq.storage_room_crate_2"
-                        },
-                        "pos": {
-                            "x": 1153,
-                            "y": 717,
-                            "scale": 51
-                        },
-                        "visible": true,
-                        "ignoreEntryVisibility": false,
-                        "mapOnly": false,
-                        "rootOnly": false
-                    },
-                    {
-                        "ref": {
-                            "type": "Location",
-                            "name": "water_temple_mq.storage_room_crate_3"
-                        },
-                        "pos": {
-                            "x": 1153,
-                            "y": 692,
-                            "scale": 51
-                        },
-                        "visible": true,
-                        "ignoreEntryVisibility": false,
-                        "mapOnly": false,
-                        "rootOnly": false
-                    },
-                    {
-                        "ref": {
-                            "type": "Location",
-                            "name": "water_temple_mq.storage_room_crate_4"
-                        },
-                        "pos": {
-                            "x": 1138,
-                            "y": 676,
-                            "scale": 51
-                        },
-                        "visible": true,
-                        "ignoreEntryVisibility": false,
-                        "mapOnly": false,
-                        "rootOnly": false
-                    },
-                    {
-                        "ref": {
-                            "type": "Location",
-                            "name": "water_temple_mq.storage_room_crate_5"
-                        },
-                        "pos": {
-                            "x": 1123,
-                            "y": 676,
-                            "scale": 51
-                        },
-                        "visible": true,
-                        "ignoreEntryVisibility": false,
-                        "mapOnly": false,
-                        "rootOnly": false
-                    },
-                    {
-                        "ref": {
-                            "type": "Location",
-                            "name": "water_temple_mq.storage_room_crate_6"
                         },
                         "pos": {
                             "x": 1100,
@@ -90273,10 +90157,70 @@
                     {
                         "ref": {
                             "type": "Location",
+                            "name": "water_temple_mq.storage_room_crate_3"
+                        },
+                        "pos": {
+                            "x": 1123,
+                            "y": 676,
+                            "scale": 51
+                        },
+                        "visible": true,
+                        "ignoreEntryVisibility": false,
+                        "mapOnly": false,
+                        "rootOnly": false
+                    },
+                    {
+                        "ref": {
+                            "type": "Location",
+                            "name": "water_temple_mq.storage_room_crate_4"
+                        },
+                        "pos": {
+                            "x": 1153,
+                            "y": 692,
+                            "scale": 51
+                        },
+                        "visible": true,
+                        "ignoreEntryVisibility": false,
+                        "mapOnly": false,
+                        "rootOnly": false
+                    },
+                    {
+                        "ref": {
+                            "type": "Location",
+                            "name": "water_temple_mq.storage_room_crate_5"
+                        },
+                        "pos": {
+                            "x": 1153,
+                            "y": 717,
+                            "scale": 51
+                        },
+                        "visible": true,
+                        "ignoreEntryVisibility": false,
+                        "mapOnly": false,
+                        "rootOnly": false
+                    },
+                    {
+                        "ref": {
+                            "type": "Location",
+                            "name": "water_temple_mq.storage_room_crate_6"
+                        },
+                        "pos": {
+                            "x": 1153,
+                            "y": 741,
+                            "scale": 51
+                        },
+                        "visible": true,
+                        "ignoreEntryVisibility": false,
+                        "mapOnly": false,
+                        "rootOnly": false
+                    },
+                    {
+                        "ref": {
+                            "type": "Location",
                             "name": "water_temple_mq.storage_room_crate_7"
                         },
                         "pos": {
-                            "x": 1085,
+                            "x": 1138,
                             "y": 676,
                             "scale": 51
                         },
@@ -90318,21 +90262,6 @@
                     {
                         "ref": {
                             "type": "Location",
-                            "name": "water_temple_mq.lizalfos_hallway_pot_1"
-                        },
-                        "pos": {
-                            "x": 934,
-                            "y": 1520,
-                            "scale": 41
-                        },
-                        "visible": true,
-                        "ignoreEntryVisibility": false,
-                        "mapOnly": false,
-                        "rootOnly": false
-                    },
-                    {
-                        "ref": {
-                            "type": "Location",
                             "name": "water_temple_mq.lizalfos_hallway_hall_crate_3"
                         },
                         "pos": {
@@ -90348,26 +90277,11 @@
                     {
                         "ref": {
                             "type": "Location",
-                            "name": "water_temple_mq.lizalfos_hallway_room_crate_1"
+                            "name": "water_temple_mq.lizalfos_hallway_pot_1"
                         },
                         "pos": {
-                            "x": 954,
-                            "y": 1566,
-                            "scale": 41
-                        },
-                        "visible": true,
-                        "ignoreEntryVisibility": false,
-                        "mapOnly": false,
-                        "rootOnly": false
-                    },
-                    {
-                        "ref": {
-                            "type": "Location",
-                            "name": "water_temple_mq.lizalfos_hallway_room_crate_2"
-                        },
-                        "pos": {
-                            "x": 954,
-                            "y": 1592,
+                            "x": 934,
+                            "y": 1520,
                             "scale": 41
                         },
                         "visible": true,
@@ -90393,11 +90307,11 @@
                     {
                         "ref": {
                             "type": "Location",
-                            "name": "water_temple_mq.lizalfos_hallway_room_crate_3"
+                            "name": "water_temple_mq.lizalfos_hallway_pot_3"
                         },
                         "pos": {
-                            "x": 983,
-                            "y": 1604,
+                            "x": 1004,
+                            "y": 1597,
                             "scale": 41
                         },
                         "visible": true,
@@ -90408,11 +90322,41 @@
                     {
                         "ref": {
                             "type": "Location",
-                            "name": "water_temple_mq.lizalfos_hallway_pot_3"
+                            "name": "water_temple_mq.lizalfos_hallway_room_crate_1"
+                        },
+                        "pos": {
+                            "x": 954,
+                            "y": 1592,
+                            "scale": 41
+                        },
+                        "visible": true,
+                        "ignoreEntryVisibility": false,
+                        "mapOnly": false,
+                        "rootOnly": false
+                    },
+                    {
+                        "ref": {
+                            "type": "Location",
+                            "name": "water_temple_mq.lizalfos_hallway_room_crate_2"
+                        },
+                        "pos": {
+                            "x": 954,
+                            "y": 1566,
+                            "scale": 41
+                        },
+                        "visible": true,
+                        "ignoreEntryVisibility": false,
+                        "mapOnly": false,
+                        "rootOnly": false
+                    },
+                    {
+                        "ref": {
+                            "type": "Location",
+                            "name": "water_temple_mq.lizalfos_hallway_room_crate_3"
                         },
                         "pos": {
                             "x": 1004,
-                            "y": 1597,
+                            "y": 1564,
                             "scale": 41
                         },
                         "visible": true,
@@ -90441,8 +90385,8 @@
                             "name": "water_temple_mq.lizalfos_hallway_room_crate_5"
                         },
                         "pos": {
-                            "x": 1004,
-                            "y": 1564,
+                            "x": 983,
+                            "y": 1604,
                             "scale": 41
                         },
                         "visible": true,
@@ -90487,7 +90431,7 @@
                         },
                         "pos": {
                             "x": 1010,
-                            "y": 1520,
+                            "y": 1507,
                             "scale": 41
                         },
                         "visible": true,
@@ -90502,7 +90446,7 @@
                         },
                         "pos": {
                             "x": 1010,
-                            "y": 1507,
+                            "y": 1520,
                             "scale": 41
                         },
                         "visible": true,
@@ -90531,8 +90475,8 @@
                             "name": "water_temple_mq.before_upper_water_switch_lower_crate_1"
                         },
                         "pos": {
-                            "x": 665,
-                            "y": 1381,
+                            "x": 624,
+                            "y": 1341,
                             "scale": 41
                         },
                         "visible": true,
@@ -90546,8 +90490,8 @@
                             "name": "water_temple_mq.before_upper_water_switch_lower_crate_2"
                         },
                         "pos": {
-                            "x": 659,
-                            "y": 1341,
+                            "x": 614,
+                            "y": 1380,
                             "scale": 41
                         },
                         "visible": true,
@@ -90561,7 +90505,7 @@
                             "name": "water_temple_mq.before_upper_water_switch_lower_crate_3"
                         },
                         "pos": {
-                            "x": 624,
+                            "x": 659,
                             "y": 1341,
                             "scale": 41
                         },
@@ -90592,7 +90536,7 @@
                         },
                         "pos": {
                             "x": 614,
-                            "y": 1380,
+                            "y": 1423,
                             "scale": 41
                         },
                         "visible": true,
@@ -90606,8 +90550,8 @@
                             "name": "water_temple_mq.before_upper_water_switch_lower_crate_6"
                         },
                         "pos": {
-                            "x": 614,
-                            "y": 1423,
+                            "x": 665,
+                            "y": 1381,
                             "scale": 41
                         },
                         "visible": true,
@@ -90621,7 +90565,7 @@
                             "name": "water_temple_mq.before_upper_water_switch_pot_1"
                         },
                         "pos": {
-                            "x": 625,
+                            "x": 651,
                             "y": 1454,
                             "scale": 41
                         },
@@ -90651,7 +90595,7 @@
                             "name": "water_temple_mq.before_upper_water_switch_pot_3"
                         },
                         "pos": {
-                            "x": 651,
+                            "x": 625,
                             "y": 1454,
                             "scale": 41
                         },
@@ -90711,8 +90655,8 @@
                             "name": "water_temple_mq.central_pillar_lower_crate_1"
                         },
                         "pos": {
-                            "x": 1696,
-                            "y": 1083,
+                            "x": 1659,
+                            "y": 1118,
                             "scale": 41
                         },
                         "visible": true,
@@ -90724,36 +90668,6 @@
                         "ref": {
                             "type": "Location",
                             "name": "water_temple_mq.central_pillar_lower_crate_2"
-                        },
-                        "pos": {
-                            "x": 1696,
-                            "y": 1092,
-                            "scale": 41
-                        },
-                        "visible": true,
-                        "ignoreEntryVisibility": false,
-                        "mapOnly": false,
-                        "rootOnly": false
-                    },
-                    {
-                        "ref": {
-                            "type": "Location",
-                            "name": "water_temple_mq.central_pillar_lower_crate_3"
-                        },
-                        "pos": {
-                            "x": 1696,
-                            "y": 1102,
-                            "scale": 41
-                        },
-                        "visible": true,
-                        "ignoreEntryVisibility": false,
-                        "mapOnly": false,
-                        "rootOnly": false
-                    },
-                    {
-                        "ref": {
-                            "type": "Location",
-                            "name": "water_temple_mq.central_pillar_lower_crate_4"
                         },
                         "pos": {
                             "x": 1659,
@@ -90768,11 +90682,41 @@
                     {
                         "ref": {
                             "type": "Location",
+                            "name": "water_temple_mq.central_pillar_lower_crate_3"
+                        },
+                        "pos": {
+                            "x": 1671,
+                            "y": 1130,
+                            "scale": 41
+                        },
+                        "visible": true,
+                        "ignoreEntryVisibility": false,
+                        "mapOnly": false,
+                        "rootOnly": false
+                    },
+                    {
+                        "ref": {
+                            "type": "Location",
+                            "name": "water_temple_mq.central_pillar_lower_crate_4"
+                        },
+                        "pos": {
+                            "x": 1675,
+                            "y": 1045,
+                            "scale": 41
+                        },
+                        "visible": true,
+                        "ignoreEntryVisibility": false,
+                        "mapOnly": false,
+                        "rootOnly": false
+                    },
+                    {
+                        "ref": {
+                            "type": "Location",
                             "name": "water_temple_mq.central_pillar_lower_crate_5"
                         },
                         "pos": {
-                            "x": 1659,
-                            "y": 1118,
+                            "x": 1683,
+                            "y": 1130,
                             "scale": 41
                         },
                         "visible": true,
@@ -90801,8 +90745,8 @@
                             "name": "water_temple_mq.central_pillar_lower_crate_7"
                         },
                         "pos": {
-                            "x": 1671,
-                            "y": 1130,
+                            "x": 1687,
+                            "y": 1045,
                             "scale": 41
                         },
                         "visible": true,
@@ -90816,8 +90760,8 @@
                             "name": "water_temple_mq.central_pillar_lower_crate_8"
                         },
                         "pos": {
-                            "x": 1683,
-                            "y": 1130,
+                            "x": 1696,
+                            "y": 1077,
                             "scale": 41
                         },
                         "visible": true,
@@ -90831,8 +90775,8 @@
                             "name": "water_temple_mq.central_pillar_lower_crate_9"
                         },
                         "pos": {
-                            "x": 1708,
-                            "y": 1101,
+                            "x": 1696,
+                            "y": 1089,
                             "scale": 41
                         },
                         "visible": true,
@@ -90847,7 +90791,7 @@
                         },
                         "pos": {
                             "x": 1745,
-                            "y": 1093,
+                            "y": 1076,
                             "scale": 41
                         },
                         "visible": true,
@@ -90862,7 +90806,7 @@
                         },
                         "pos": {
                             "x": 1745,
-                            "y": 1080,
+                            "y": 1088,
                             "scale": 41
                         },
                         "visible": true,
@@ -90876,7 +90820,7 @@
                             "name": "water_temple_mq.central_pillar_lower_crate_12"
                         },
                         "pos": {
-                            "x": 1694,
+                            "x": 1699,
                             "y": 1045,
                             "scale": 41
                         },
@@ -90891,8 +90835,8 @@
                             "name": "water_temple_mq.central_pillar_lower_crate_13"
                         },
                         "pos": {
-                            "x": 1681,
-                            "y": 1045,
+                            "x": 1696,
+                            "y": 1101,
                             "scale": 41
                         },
                         "visible": true,
@@ -90906,8 +90850,8 @@
                             "name": "water_temple_mq.central_pillar_lower_crate_14"
                         },
                         "pos": {
-                            "x": 1669,
-                            "y": 1045,
+                            "x": 1714,
+                            "y": 1101,
                             "scale": 41
                         },
                         "visible": true,
@@ -91026,7 +90970,7 @@
                             "name": "water_temple_mq.dragon_statue_near_door_crate_1"
                         },
                         "pos": {
-                            "x": 1315,
+                            "x": 1303,
                             "y": 493,
                             "scale": 41
                         },
@@ -91041,7 +90985,7 @@
                             "name": "water_temple_mq.dragon_statue_near_door_crate_2"
                         },
                         "pos": {
-                            "x": 1303,
+                            "x": 1315,
                             "y": 493,
                             "scale": 41
                         },
@@ -91056,8 +91000,8 @@
                             "name": "water_temple_mq.dragon_statue_submerged_crate_1"
                         },
                         "pos": {
-                            "x": 1195,
-                            "y": 478,
+                            "x": 1132,
+                            "y": 480,
                             "scale": 41
                         },
                         "visible": true,
@@ -91069,6 +91013,21 @@
                         "ref": {
                             "type": "Location",
                             "name": "water_temple_mq.dragon_statue_submerged_crate_2"
+                        },
+                        "pos": {
+                            "x": 1132,
+                            "y": 493,
+                            "scale": 41
+                        },
+                        "visible": true,
+                        "ignoreEntryVisibility": false,
+                        "mapOnly": false,
+                        "rootOnly": false
+                    },
+                    {
+                        "ref": {
+                            "type": "Location",
+                            "name": "water_temple_mq.dragon_statue_submerged_crate_3"
                         },
                         "pos": {
                             "x": 1183,
@@ -91083,26 +91042,11 @@
                     {
                         "ref": {
                             "type": "Location",
-                            "name": "water_temple_mq.dragon_statue_submerged_crate_3"
-                        },
-                        "pos": {
-                            "x": 1132,
-                            "y": 480,
-                            "scale": 41
-                        },
-                        "visible": true,
-                        "ignoreEntryVisibility": false,
-                        "mapOnly": false,
-                        "rootOnly": false
-                    },
-                    {
-                        "ref": {
-                            "type": "Location",
                             "name": "water_temple_mq.dragon_statue_submerged_crate_4"
                         },
                         "pos": {
-                            "x": 1132,
-                            "y": 493,
+                            "x": 1195,
+                            "y": 478,
                             "scale": 41
                         },
                         "visible": true,
@@ -91176,8 +91120,8 @@
                             "name": "water_temple_mq.boss_key_chest_room_lower_crate_1"
                         },
                         "pos": {
-                            "x": 1336,
-                            "y": 610,
+                            "x": 1322,
+                            "y": 601,
                             "scale": 41
                         },
                         "visible": true,
@@ -91191,8 +91135,8 @@
                             "name": "water_temple_mq.boss_key_chest_room_lower_crate_2"
                         },
                         "pos": {
-                            "x": 1322,
-                            "y": 601,
+                            "x": 1275,
+                            "y": 621,
                             "scale": 41
                         },
                         "visible": true,
@@ -91206,8 +91150,8 @@
                             "name": "water_temple_mq.boss_key_chest_room_lower_crate_3"
                         },
                         "pos": {
-                            "x": 1275,
-                            "y": 621,
+                            "x": 1336,
+                            "y": 610,
                             "scale": 41
                         },
                         "visible": true,
@@ -91251,8 +91195,8 @@
                             "name": "water_temple_mq.triple_wall_torch_submerged_crate_1"
                         },
                         "pos": {
-                            "x": 1335,
-                            "y": 1032,
+                            "x": 1217,
+                            "y": 1035,
                             "scale": 41
                         },
                         "visible": true,
@@ -91264,36 +91208,6 @@
                         "ref": {
                             "type": "Location",
                             "name": "water_temple_mq.triple_wall_torch_submerged_crate_2"
-                        },
-                        "pos": {
-                            "x": 1336,
-                            "y": 1078,
-                            "scale": 41
-                        },
-                        "visible": true,
-                        "ignoreEntryVisibility": false,
-                        "mapOnly": false,
-                        "rootOnly": false
-                    },
-                    {
-                        "ref": {
-                            "type": "Location",
-                            "name": "water_temple_mq.triple_wall_torch_submerged_crate_3"
-                        },
-                        "pos": {
-                            "x": 1233,
-                            "y": 1078,
-                            "scale": 41
-                        },
-                        "visible": true,
-                        "ignoreEntryVisibility": false,
-                        "mapOnly": false,
-                        "rootOnly": false
-                    },
-                    {
-                        "ref": {
-                            "type": "Location",
-                            "name": "water_temple_mq.triple_wall_torch_submerged_crate_4"
                         },
                         "pos": {
                             "x": 1220,
@@ -91308,7 +91222,7 @@
                     {
                         "ref": {
                             "type": "Location",
-                            "name": "water_temple_mq.triple_wall_torch_submerged_crate_5"
+                            "name": "water_temple_mq.triple_wall_torch_submerged_crate_3"
                         },
                         "pos": {
                             "x": 1217,
@@ -91323,11 +91237,41 @@
                     {
                         "ref": {
                             "type": "Location",
+                            "name": "water_temple_mq.triple_wall_torch_submerged_crate_4"
+                        },
+                        "pos": {
+                            "x": 1233,
+                            "y": 1078,
+                            "scale": 41
+                        },
+                        "visible": true,
+                        "ignoreEntryVisibility": false,
+                        "mapOnly": false,
+                        "rootOnly": false
+                    },
+                    {
+                        "ref": {
+                            "type": "Location",
+                            "name": "water_temple_mq.triple_wall_torch_submerged_crate_5"
+                        },
+                        "pos": {
+                            "x": 1336,
+                            "y": 1078,
+                            "scale": 41
+                        },
+                        "visible": true,
+                        "ignoreEntryVisibility": false,
+                        "mapOnly": false,
+                        "rootOnly": false
+                    },
+                    {
+                        "ref": {
+                            "type": "Location",
                             "name": "water_temple_mq.triple_wall_torch_submerged_crate_6"
                         },
                         "pos": {
-                            "x": 1217,
-                            "y": 1035,
+                            "x": 1335,
+                            "y": 1032,
                             "scale": 41
                         },
                         "visible": true,
@@ -91341,8 +91285,8 @@
                             "name": "water_temple_mq.triple_wall_torch_behind_gate_crate_1"
                         },
                         "pos": {
-                            "x": 1097,
-                            "y": 1077,
+                            "x": 1084,
+                            "y": 1034,
                             "scale": 41
                         },
                         "visible": true,
@@ -91371,8 +91315,8 @@
                             "name": "water_temple_mq.triple_wall_torch_behind_gate_crate_3"
                         },
                         "pos": {
-                            "x": 1085,
-                            "y": 1034,
+                            "x": 1097,
+                            "y": 1077,
                             "scale": 41
                         },
                         "visible": true,
@@ -91417,7 +91361,7 @@
                         },
                         "pos": {
                             "x": 1073,
-                            "y": 1063,
+                            "y": 1075,
                             "scale": 35
                         },
                         "visible": true,
@@ -91432,7 +91376,7 @@
                         },
                         "pos": {
                             "x": 1073,
-                            "y": 1075,
+                            "y": 1064,
                             "scale": 35
                         },
                         "visible": true,
@@ -91491,8 +91435,8 @@
                             "name": "water_temple_mq.freestanding_key_area_submerged_crate_1"
                         },
                         "pos": {
-                            "x": 1444,
-                            "y": 399,
+                            "x": 1562,
+                            "y": 379,
                             "scale": 41
                         },
                         "visible": true,
@@ -91521,36 +91465,6 @@
                             "name": "water_temple_mq.freestanding_key_area_submerged_crate_3"
                         },
                         "pos": {
-                            "x": 1562,
-                            "y": 379,
-                            "scale": 41
-                        },
-                        "visible": true,
-                        "ignoreEntryVisibility": false,
-                        "mapOnly": false,
-                        "rootOnly": false
-                    },
-                    {
-                        "ref": {
-                            "type": "Location",
-                            "name": "water_temple_mq.freestanding_key_area_submerged_crate_4"
-                        },
-                        "pos": {
-                            "x": 1438,
-                            "y": 344,
-                            "scale": 41
-                        },
-                        "visible": true,
-                        "ignoreEntryVisibility": false,
-                        "mapOnly": false,
-                        "rootOnly": false
-                    },
-                    {
-                        "ref": {
-                            "type": "Location",
-                            "name": "water_temple_mq.freestanding_key_area_submerged_crate_5"
-                        },
-                        "pos": {
                             "x": 1484,
                             "y": 327,
                             "scale": 41
@@ -91563,7 +91477,7 @@
                     {
                         "ref": {
                             "type": "Location",
-                            "name": "water_temple_mq.freestanding_key_area_submerged_crate_6"
+                            "name": "water_temple_mq.freestanding_key_area_submerged_crate_4"
                         },
                         "pos": {
                             "x": 1540,
@@ -91578,11 +91492,11 @@
                     {
                         "ref": {
                             "type": "Location",
-                            "name": "water_temple_mq.freestanding_key_room_crate_1"
+                            "name": "water_temple_mq.freestanding_key_area_submerged_crate_5"
                         },
                         "pos": {
-                            "x": 1247,
-                            "y": 324,
+                            "x": 1438,
+                            "y": 344,
                             "scale": 41
                         },
                         "visible": true,
@@ -91593,7 +91507,22 @@
                     {
                         "ref": {
                             "type": "Location",
-                            "name": "water_temple_mq.freestanding_key_room_crate_2"
+                            "name": "water_temple_mq.freestanding_key_area_submerged_crate_6"
+                        },
+                        "pos": {
+                            "x": 1444,
+                            "y": 399,
+                            "scale": 41
+                        },
+                        "visible": true,
+                        "ignoreEntryVisibility": false,
+                        "mapOnly": false,
+                        "rootOnly": false
+                    },
+                    {
+                        "ref": {
+                            "type": "Location",
+                            "name": "water_temple_mq.freestanding_key_room_crate_1"
                         },
                         "pos": {
                             "x": 1247,
@@ -91608,11 +91537,26 @@
                     {
                         "ref": {
                             "type": "Location",
-                            "name": "water_temple_mq.freestanding_key_room_crate_3"
+                            "name": "water_temple_mq.freestanding_key_room_crate_2"
                         },
                         "pos": {
                             "x": 1247,
-                            "y": 293,
+                            "y": 294,
+                            "scale": 41
+                        },
+                        "visible": true,
+                        "ignoreEntryVisibility": false,
+                        "mapOnly": false,
+                        "rootOnly": false
+                    },
+                    {
+                        "ref": {
+                            "type": "Location",
+                            "name": "water_temple_mq.freestanding_key_room_crate_3"
+                        },
+                        "pos": {
+                            "x": 1306,
+                            "y": 294,
                             "scale": 41
                         },
                         "visible": true,
@@ -91627,7 +91571,7 @@
                         },
                         "pos": {
                             "x": 1306,
-                            "y": 305,
+                            "y": 306,
                             "scale": 41
                         },
                         "visible": true,
@@ -91641,8 +91585,8 @@
                             "name": "water_temple_mq.freestanding_key_room_crate_5"
                         },
                         "pos": {
-                            "x": 1306,
-                            "y": 294,
+                            "x": 1247,
+                            "y": 324,
                             "scale": 41
                         },
                         "visible": true,
@@ -91717,7 +91661,7 @@
                         },
                         "pos": {
                             "x": 1544,
-                            "y": 109,
+                            "y": 110,
                             "scale": 41
                         },
                         "visible": true,
@@ -91746,6 +91690,21 @@
                             "name": "water_temple_mq.dodongo_room_lower_crate_1"
                         },
                         "pos": {
+                            "x": 1542,
+                            "y": 132,
+                            "scale": 41
+                        },
+                        "visible": true,
+                        "ignoreEntryVisibility": false,
+                        "mapOnly": false,
+                        "rootOnly": false
+                    },
+                    {
+                        "ref": {
+                            "type": "Location",
+                            "name": "water_temple_mq.dodongo_room_lower_crate_2"
+                        },
+                        "pos": {
                             "x": 1480,
                             "y": 110,
                             "scale": 41
@@ -91758,7 +91717,7 @@
                     {
                         "ref": {
                             "type": "Location",
-                            "name": "water_temple_mq.dodongo_room_lower_crate_2"
+                            "name": "water_temple_mq.dodongo_room_lower_crate_3"
                         },
                         "pos": {
                             "x": 1518,
@@ -91773,25 +91732,10 @@
                     {
                         "ref": {
                             "type": "Location",
-                            "name": "water_temple_mq.dodongo_room_lower_crate_3"
-                        },
-                        "pos": {
-                            "x": 1542,
-                            "y": 132,
-                            "scale": 41
-                        },
-                        "visible": true,
-                        "ignoreEntryVisibility": false,
-                        "mapOnly": false,
-                        "rootOnly": false
-                    },
-                    {
-                        "ref": {
-                            "type": "Location",
                             "name": "water_temple_mq.freestanding_key_area_behind_gate_crate_1"
                         },
                         "pos": {
-                            "x": 1458,
+                            "x": 1461,
                             "y": 251,
                             "scale": 41
                         },
@@ -91806,7 +91750,7 @@
                             "name": "water_temple_mq.freestanding_key_area_behind_gate_crate_2"
                         },
                         "pos": {
-                            "x": 1472,
+                            "x": 1475,
                             "y": 251,
                             "scale": 41
                         },
@@ -91821,7 +91765,7 @@
                             "name": "water_temple_mq.freestanding_key_area_behind_gate_crate_3"
                         },
                         "pos": {
-                            "x": 1526,
+                            "x": 1516,
                             "y": 251,
                             "scale": 41
                         },
@@ -91836,7 +91780,7 @@
                             "name": "water_temple_mq.freestanding_key_area_behind_gate_crate_4"
                         },
                         "pos": {
-                            "x": 1539,
+                            "x": 1530,
                             "y": 251,
                             "scale": 41
                         },
@@ -91862,6 +91806,26 @@
                     },
                     {
                         "ref": {
+                            "type": "Area",
+                            "name": "temple_water.bossarea"
+                        },
+                        "pos": {
+                            "x": 809,
+                            "y": 461,
+                            "scale": 100
+                        },
+                        "visible": {
+                            "type": "state",
+                            "ref": "option[shuffle_bosses]",
+                            "value": "shuffle_bosses_off"
+                        },
+                        "ignoreEntryVisibility": false,
+                        "accessPenetration": null,
+                        "mapOnly": false,
+                        "rootOnly": false
+                    },
+                    {
+                        "ref": {
                             "type": "Exit",
                             "name": "water_temple_boss_gateway -> boss_water_temple_gateway"
                         },
@@ -91875,25 +91839,6 @@
                         "accessPenetration": true,
                         "mapOnly": false,
                         "rootOnly": true
-                    },
-                    {
-                        "ref": {
-                            "type": "Location",
-                            "name": "temple_water.c_morpha"
-                        },
-                        "pos": {
-                            "x": 809,
-                            "y": 325,
-                            "scale": 100
-                        },
-                        "visible": {
-                            "type": "state",
-                            "ref": "option[shuffle_bosses]",
-                            "value": "shuffle_bosses_off"
-                        },
-                        "ignoreEntryVisibility": false,
-                        "mapOnly": false,
-                        "rootOnly": false
                     }
                 ]
             },
@@ -91918,12 +91863,28 @@
             "visibleIfEmpty": true,
             "filter": {
                 "era": {
+                    "both": true,
                     "child": true,
                     "adult": true
                 },
                 "time": {
+                    "both": true,
                     "day": true,
                     "night": true
+                },
+                "chests": {
+                    "true": true,
+                    "false": true
+                },
+                "skulltulas": {
+                    "true": true,
+                    "dungeons": true,
+                    "overworld": true,
+                    "false": true
+                },
+                "gossipstones": {
+                    "true": true,
+                    "false": true
                 }
             },
             "listContents": true,
@@ -91942,16 +91903,21 @@
                 "v": [
                     {
                         "ref": {
-                            "type": "Location",
-                            "name": "temple_water.c_morpha"
+                            "type": "Area",
+                            "name": "temple_water"
                         },
                         "pos": {
                             "x": 147,
-                            "y": 148,
-                            "scale": 100
+                            "y": 276,
+                            "scale": 75
                         },
-                        "visible": true,
+                        "visible": {
+                            "type": "state",
+                            "ref": "option[shuffle_bosses]",
+                            "value": "shuffle_bosses_off"
+                        },
                         "ignoreEntryVisibility": false,
+                        "accessPenetration": null,
                         "mapOnly": false,
                         "rootOnly": false
                     },
@@ -91969,10 +91935,34 @@
                         "ignoreEntryVisibility": false,
                         "mapOnly": false,
                         "rootOnly": true
+                    },
+                    {
+                        "ref": {
+                            "type": "Location",
+                            "name": "temple_water.c_morpha"
+                        },
+                        "pos": {
+                            "x": 147,
+                            "y": 148,
+                            "scale": 100
+                        },
+                        "visible": true,
+                        "ignoreEntryVisibility": false,
+                        "mapOnly": false,
+                        "rootOnly": false
                     }
                 ]
             },
             "areaContentHints": {
+                "chest": 0,
+                "skulltula": 0,
+                "gossipstone": 0,
+                "scrub": 0,
+                "cow": 0,
+                "fountain": 0,
+                "rupees": 0,
+                "beehive": 0,
+                "pot": 0,
                 "boss": 1
             },
             "tags": []
@@ -93238,6 +93228,26 @@
                     },
                     {
                         "ref": {
+                            "type": "Area",
+                            "name": "temple_shadow.bossarea"
+                        },
+                        "pos": {
+                            "x": 547,
+                            "y": 1123,
+                            "scale": 100
+                        },
+                        "visible": {
+                            "type": "state",
+                            "ref": "option[shuffle_bosses]",
+                            "value": "shuffle_bosses_off"
+                        },
+                        "ignoreEntryVisibility": false,
+                        "accessPenetration": null,
+                        "mapOnly": false,
+                        "rootOnly": false
+                    },
+                    {
+                        "ref": {
                             "type": "Exit",
                             "name": "shadow_temple_boss_gateway -> boss_shadow_temple_gateway"
                         },
@@ -93251,25 +93261,6 @@
                         "accessPenetration": true,
                         "mapOnly": false,
                         "rootOnly": true
-                    },
-                    {
-                        "ref": {
-                            "type": "Location",
-                            "name": "temple_shadow.c_bongobongo"
-                        },
-                        "pos": {
-                            "x": 761,
-                            "y": 1128,
-                            "scale": 100
-                        },
-                        "visible": {
-                            "type": "state",
-                            "ref": "option[shuffle_bosses]",
-                            "value": "shuffle_bosses_off"
-                        },
-                        "ignoreEntryVisibility": false,
-                        "mapOnly": false,
-                        "rootOnly": false
                     }
                 ],
                 "mq": [
@@ -94779,6 +94770,26 @@
                     },
                     {
                         "ref": {
+                            "type": "Area",
+                            "name": "temple_shadow.bossarea"
+                        },
+                        "pos": {
+                            "x": 546,
+                            "y": 1079,
+                            "scale": 100
+                        },
+                        "visible": {
+                            "type": "state",
+                            "ref": "option[shuffle_bosses]",
+                            "value": "shuffle_bosses_off"
+                        },
+                        "ignoreEntryVisibility": false,
+                        "accessPenetration": null,
+                        "mapOnly": false,
+                        "rootOnly": false
+                    },
+                    {
+                        "ref": {
                             "type": "Exit",
                             "name": "shadow_temple_boss_gateway -> boss_shadow_temple_gateway"
                         },
@@ -94792,25 +94803,6 @@
                         "accessPenetration": true,
                         "mapOnly": false,
                         "rootOnly": true
-                    },
-                    {
-                        "ref": {
-                            "type": "Location",
-                            "name": "temple_shadow.c_bongobongo"
-                        },
-                        "pos": {
-                            "x": 762,
-                            "y": 1126,
-                            "scale": 100
-                        },
-                        "visible": {
-                            "type": "state",
-                            "ref": "option[shuffle_bosses]",
-                            "value": "shuffle_bosses_off"
-                        },
-                        "ignoreEntryVisibility": false,
-                        "mapOnly": false,
-                        "rootOnly": false
                     }
                 ]
             },
@@ -94835,12 +94827,28 @@
             "visibleIfEmpty": true,
             "filter": {
                 "era": {
+                    "both": true,
                     "child": true,
                     "adult": true
                 },
                 "time": {
+                    "both": true,
                     "day": true,
                     "night": true
+                },
+                "chests": {
+                    "true": true,
+                    "false": true
+                },
+                "skulltulas": {
+                    "true": true,
+                    "dungeons": true,
+                    "overworld": true,
+                    "false": true
+                },
+                "gossipstones": {
+                    "true": true,
+                    "false": true
                 }
             },
             "listContents": true,
@@ -94859,16 +94867,21 @@
                 "v": [
                     {
                         "ref": {
-                            "type": "Location",
-                            "name": "temple_shadow.c_bongobongo"
+                            "type": "Area",
+                            "name": "temple_shadow"
                         },
                         "pos": {
-                            "x": 265,
-                            "y": 152,
+                            "x": 47,
+                            "y": 150,
                             "scale": 100
                         },
-                        "visible": true,
+                        "visible": {
+                            "type": "state",
+                            "ref": "option[shuffle_bosses]",
+                            "value": "shuffle_bosses_off"
+                        },
                         "ignoreEntryVisibility": false,
+                        "accessPenetration": null,
                         "mapOnly": false,
                         "rootOnly": false
                     },
@@ -94886,10 +94899,34 @@
                         "ignoreEntryVisibility": false,
                         "mapOnly": false,
                         "rootOnly": true
+                    },
+                    {
+                        "ref": {
+                            "type": "Location",
+                            "name": "temple_shadow.c_bongobongo"
+                        },
+                        "pos": {
+                            "x": 265,
+                            "y": 152,
+                            "scale": 100
+                        },
+                        "visible": true,
+                        "ignoreEntryVisibility": false,
+                        "mapOnly": false,
+                        "rootOnly": false
                     }
                 ]
             },
             "areaContentHints": {
+                "chest": 0,
+                "skulltula": 0,
+                "gossipstone": 0,
+                "scrub": 0,
+                "cow": 0,
+                "fountain": 0,
+                "rupees": 0,
+                "beehive": 0,
+                "pot": 0,
                 "boss": 1
             },
             "tags": []
@@ -96027,6 +96064,26 @@
                     },
                     {
                         "ref": {
+                            "type": "Area",
+                            "name": "temple_spirit.bossarea"
+                        },
+                        "pos": {
+                            "x": 1429,
+                            "y": 769,
+                            "scale": 100
+                        },
+                        "visible": {
+                            "type": "state",
+                            "ref": "option[shuffle_bosses]",
+                            "value": "shuffle_bosses_off"
+                        },
+                        "ignoreEntryVisibility": false,
+                        "accessPenetration": null,
+                        "mapOnly": false,
+                        "rootOnly": false
+                    },
+                    {
+                        "ref": {
                             "type": "Exit",
                             "name": "spirit_temple_boss_gateway -> boss_spirit_temple_gateway"
                         },
@@ -96040,25 +96097,6 @@
                         "accessPenetration": true,
                         "mapOnly": false,
                         "rootOnly": true
-                    },
-                    {
-                        "ref": {
-                            "type": "Location",
-                            "name": "temple_spirit.c_twinrova"
-                        },
-                        "pos": {
-                            "x": 1427,
-                            "y": 230,
-                            "scale": 100
-                        },
-                        "visible": {
-                            "type": "state",
-                            "ref": "option[shuffle_bosses]",
-                            "value": "shuffle_bosses_off"
-                        },
-                        "ignoreEntryVisibility": false,
-                        "mapOnly": false,
-                        "rootOnly": false
                     }
                 ],
                 "mq": [
@@ -96102,8 +96140,8 @@
                             "name": "spirit_temple_mq.lobby_pot_1"
                         },
                         "pos": {
-                            "x": 373,
-                            "y": 1164,
+                            "x": 382,
+                            "y": 1174,
                             "scale": 35
                         },
                         "visible": true,
@@ -96117,8 +96155,8 @@
                             "name": "spirit_temple_mq.lobby_pot_2"
                         },
                         "pos": {
-                            "x": 382,
-                            "y": 1174,
+                            "x": 502,
+                            "y": 1165,
                             "scale": 35
                         },
                         "visible": true,
@@ -96132,8 +96170,8 @@
                             "name": "spirit_temple_mq.lobby_pot_3"
                         },
                         "pos": {
-                            "x": 491,
-                            "y": 1173,
+                            "x": 373,
+                            "y": 1164,
                             "scale": 35
                         },
                         "visible": true,
@@ -96147,8 +96185,8 @@
                             "name": "spirit_temple_mq.lobby_pot_4"
                         },
                         "pos": {
-                            "x": 502,
-                            "y": 1165,
+                            "x": 491,
+                            "y": 1173,
                             "scale": 35
                         },
                         "visible": true,
@@ -96327,8 +96365,8 @@
                             "name": "spirit_temple_mq.child_stalfos_fight_pot_1"
                         },
                         "pos": {
-                            "x": 256,
-                            "y": 611,
+                            "x": 185,
+                            "y": 593,
                             "scale": 45
                         },
                         "visible": true,
@@ -96357,8 +96395,8 @@
                             "name": "spirit_temple_mq.child_stalfos_fight_pot_3"
                         },
                         "pos": {
-                            "x": 185,
-                            "y": 593,
+                            "x": 256,
+                            "y": 611,
                             "scale": 45
                         },
                         "visible": true,
@@ -96444,21 +96482,6 @@
                     {
                         "ref": {
                             "type": "Location",
-                            "name": "spirit_temple_mq.central_chamber_floor_pot_1"
-                        },
-                        "pos": {
-                            "x": 728,
-                            "y": 170,
-                            "scale": 45
-                        },
-                        "visible": true,
-                        "ignoreEntryVisibility": false,
-                        "mapOnly": false,
-                        "rootOnly": false
-                    },
-                    {
-                        "ref": {
-                            "type": "Location",
                             "name": "temple_spirit_mq.c_compass_chest"
                         },
                         "pos": {
@@ -96474,10 +96497,25 @@
                     {
                         "ref": {
                             "type": "Location",
-                            "name": "spirit_temple_mq.central_chamber_floor_pot_2"
+                            "name": "spirit_temple_mq.central_chamber_floor_pot_1"
                         },
                         "pos": {
                             "x": 990,
+                            "y": 170,
+                            "scale": 45
+                        },
+                        "visible": true,
+                        "ignoreEntryVisibility": false,
+                        "mapOnly": false,
+                        "rootOnly": false
+                    },
+                    {
+                        "ref": {
+                            "type": "Location",
+                            "name": "spirit_temple_mq.central_chamber_floor_pot_2"
+                        },
+                        "pos": {
+                            "x": 728,
                             "y": 170,
                             "scale": 45
                         },
@@ -96507,7 +96545,7 @@
                             "name": "spirit_temple_mq.central_chamber_crate_1"
                         },
                         "pos": {
-                            "x": 955,
+                            "x": 970,
                             "y": 98,
                             "scale": 45
                         },
@@ -96522,7 +96560,7 @@
                             "name": "spirit_temple_mq.central_chamber_crate_2"
                         },
                         "pos": {
-                            "x": 970,
+                            "x": 955,
                             "y": 98,
                             "scale": 45
                         },
@@ -96688,8 +96726,8 @@
                             "name": "spirit_temple_mq.below_4_wallmasters_pot_1"
                         },
                         "pos": {
-                            "x": 698,
-                            "y": 790,
+                            "x": 699,
+                            "y": 816,
                             "scale": 45
                         },
                         "visible": true,
@@ -96703,8 +96741,8 @@
                             "name": "spirit_temple_mq.below_4_wallmasters_pot_2"
                         },
                         "pos": {
-                            "x": 699,
-                            "y": 816,
+                            "x": 698,
+                            "y": 790,
                             "scale": 45
                         },
                         "visible": true,
@@ -97004,7 +97042,7 @@
                             "name": "spirit_temple_mq.after_shifting_wall_room_pot_1"
                         },
                         "pos": {
-                            "x": 462,
+                            "x": 501,
                             "y": 214,
                             "scale": 45
                         },
@@ -97019,7 +97057,7 @@
                             "name": "spirit_temple_mq.after_shifting_wall_room_pot_2"
                         },
                         "pos": {
-                            "x": 501,
+                            "x": 462,
                             "y": 214,
                             "scale": 45
                         },
@@ -97079,7 +97117,7 @@
                             "name": "spirit_temple_mq.big_mirror_pot_2"
                         },
                         "pos": {
-                            "x": 391,
+                            "x": 301,
                             "y": 241,
                             "scale": 35
                         },
@@ -97094,8 +97132,8 @@
                             "name": "spirit_temple_mq.big_mirror_pot_3"
                         },
                         "pos": {
-                            "x": 301,
-                            "y": 209,
+                            "x": 391,
+                            "y": 241,
                             "scale": 35
                         },
                         "visible": true,
@@ -97110,7 +97148,7 @@
                         },
                         "pos": {
                             "x": 301,
-                            "y": 241,
+                            "y": 209,
                             "scale": 35
                         },
                         "visible": true,
@@ -97139,8 +97177,8 @@
                             "name": "spirit_temple_mq.big_mirror_crate_2"
                         },
                         "pos": {
-                            "x": 393,
-                            "y": 163,
+                            "x": 304,
+                            "y": 148,
                             "scale": 45
                         },
                         "visible": true,
@@ -97154,8 +97192,8 @@
                             "name": "spirit_temple_mq.big_mirror_crate_3"
                         },
                         "pos": {
-                            "x": 304,
-                            "y": 148,
+                            "x": 393,
+                            "y": 163,
                             "scale": 45
                         },
                         "visible": true,
@@ -97195,6 +97233,26 @@
                     },
                     {
                         "ref": {
+                            "type": "Area",
+                            "name": "temple_spirit.bossarea"
+                        },
+                        "pos": {
+                            "x": 1428,
+                            "y": 766,
+                            "scale": 100
+                        },
+                        "visible": {
+                            "type": "state",
+                            "ref": "option[shuffle_bosses]",
+                            "value": "shuffle_bosses_off"
+                        },
+                        "ignoreEntryVisibility": false,
+                        "accessPenetration": null,
+                        "mapOnly": false,
+                        "rootOnly": false
+                    },
+                    {
+                        "ref": {
                             "type": "Exit",
                             "name": "spirit_temple_boss_gateway -> boss_spirit_temple_gateway"
                         },
@@ -97208,25 +97266,6 @@
                         "accessPenetration": true,
                         "mapOnly": false,
                         "rootOnly": true
-                    },
-                    {
-                        "ref": {
-                            "type": "Location",
-                            "name": "temple_spirit.c_twinrova"
-                        },
-                        "pos": {
-                            "x": 1426,
-                            "y": 228,
-                            "scale": 100
-                        },
-                        "visible": {
-                            "type": "state",
-                            "ref": "option[shuffle_bosses]",
-                            "value": "shuffle_bosses_off"
-                        },
-                        "ignoreEntryVisibility": false,
-                        "mapOnly": false,
-                        "rootOnly": false
                     }
                 ]
             },
@@ -97251,12 +97290,28 @@
             "visibleIfEmpty": true,
             "filter": {
                 "era": {
+                    "both": true,
                     "child": true,
                     "adult": true
                 },
                 "time": {
+                    "both": true,
                     "day": true,
                     "night": true
+                },
+                "chests": {
+                    "true": true,
+                    "false": true
+                },
+                "skulltulas": {
+                    "true": true,
+                    "dungeons": true,
+                    "overworld": true,
+                    "false": true
+                },
+                "gossipstones": {
+                    "true": true,
+                    "false": true
                 }
             },
             "listContents": true,
@@ -97267,12 +97322,47 @@
                 "backgroundColor": "#000000",
                 "backgroundImage": "/images/maps/bossarea/spirit_temple.webp",
                 "width": 435,
-                "height": 560,
+                "height": 750,
                 "zoom": 60
             },
             "connections": [],
             "lists": {
                 "v": [
+                    {
+                        "ref": {
+                            "type": "Area",
+                            "name": "temple_spirit"
+                        },
+                        "pos": {
+                            "x": 217,
+                            "y": 720,
+                            "scale": 100
+                        },
+                        "visible": {
+                            "type": "state",
+                            "ref": "option[shuffle_bosses]",
+                            "value": "shuffle_bosses_off"
+                        },
+                        "ignoreEntryVisibility": false,
+                        "accessPenetration": null,
+                        "mapOnly": false,
+                        "rootOnly": false
+                    },
+                    {
+                        "ref": {
+                            "type": "Exit",
+                            "name": "boss_spirit_temple_gateway -> spirit_temple_boss_gateway"
+                        },
+                        "pos": {
+                            "x": 217,
+                            "y": 720,
+                            "scale": 100
+                        },
+                        "visible": true,
+                        "ignoreEntryVisibility": false,
+                        "mapOnly": false,
+                        "rootOnly": true
+                    },
                     {
                         "ref": {
                             "type": "Location",
@@ -97287,25 +97377,19 @@
                         "ignoreEntryVisibility": false,
                         "mapOnly": false,
                         "rootOnly": false
-                    },
-                    {
-                        "ref": {
-                            "type": "Exit",
-                            "name": "boss_spirit_temple_gateway -> spirit_temple_boss_gateway"
-                        },
-                        "pos": {
-                            "x": 218,
-                            "y": 535,
-                            "scale": 100
-                        },
-                        "visible": true,
-                        "ignoreEntryVisibility": false,
-                        "mapOnly": false,
-                        "rootOnly": true
                     }
                 ]
             },
             "areaContentHints": {
+                "chest": 0,
+                "skulltula": 0,
+                "gossipstone": 0,
+                "scrub": 0,
+                "cow": 0,
+                "fountain": 0,
+                "rupees": 0,
+                "beehive": 0,
+                "pot": 0,
                 "boss": 1
             },
             "tags": []
