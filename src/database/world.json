@@ -82986,8 +82986,53 @@
                             "name": "dodongo_mq.poes_room_pot_1"
                         },
                         "pos": {
+                            "x": 582,
+                            "y": 385,
+                            "scale": 35
+                        },
+                        "visible": true,
+                        "ignoreEntryVisibility": false,
+                        "mapOnly": false,
+                        "rootOnly": false
+                    },
+                    {
+                        "ref": {
+                            "type": "Location",
+                            "name": "dodongo_mq.poes_room_pot_2"
+                        },
+                        "pos": {
                             "x": 638,
                             "y": 350,
+                            "scale": 35
+                        },
+                        "visible": true,
+                        "ignoreEntryVisibility": false,
+                        "mapOnly": false,
+                        "rootOnly": false
+                    },
+                    {
+                        "ref": {
+                            "type": "Location",
+                            "name": "dodongo_mq.poes_room_pot_3"
+                        },
+                        "pos": {
+                            "x": 634,
+                            "y": 469,
+                            "scale": 35
+                        },
+                        "visible": true,
+                        "ignoreEntryVisibility": false,
+                        "mapOnly": false,
+                        "rootOnly": false
+                    },
+                    {
+                        "ref": {
+                            "type": "Location",
+                            "name": "dodongo_mq.poes_room_pot_4"
+                        },
+                        "pos": {
+                            "x": 538,
+                            "y": 469,
                             "scale": 35
                         },
                         "visible": true,
@@ -83028,21 +83073,6 @@
                     {
                         "ref": {
                             "type": "Location",
-                            "name": "dodongo_mq.poes_room_pot_2"
-                        },
-                        "pos": {
-                            "x": 582,
-                            "y": 385,
-                            "scale": 35
-                        },
-                        "visible": true,
-                        "ignoreEntryVisibility": false,
-                        "mapOnly": false,
-                        "rootOnly": false
-                    },
-                    {
-                        "ref": {
-                            "type": "Location",
                             "name": "dodongo_mq.poes_room_crate_3"
                         },
                         "pos": {
@@ -83064,36 +83094,6 @@
                             "x": 537,
                             "y": 457,
                             "scale": 45
-                        },
-                        "visible": true,
-                        "ignoreEntryVisibility": false,
-                        "mapOnly": false,
-                        "rootOnly": false
-                    },
-                    {
-                        "ref": {
-                            "type": "Location",
-                            "name": "dodongo_mq.poes_room_pot_3"
-                        },
-                        "pos": {
-                            "x": 538,
-                            "y": 469,
-                            "scale": 35
-                        },
-                        "visible": true,
-                        "ignoreEntryVisibility": false,
-                        "mapOnly": false,
-                        "rootOnly": false
-                    },
-                    {
-                        "ref": {
-                            "type": "Location",
-                            "name": "dodongo_mq.poes_room_pot_4"
-                        },
-                        "pos": {
-                            "x": 634,
-                            "y": 469,
-                            "scale": 35
                         },
                         "visible": true,
                         "ignoreEntryVisibility": false,
@@ -83181,8 +83181,53 @@
                             "name": "dodongo_mq.staircase_pot_1"
                         },
                         "pos": {
+                            "x": 18,
+                            "y": 402,
+                            "scale": 35
+                        },
+                        "visible": true,
+                        "ignoreEntryVisibility": false,
+                        "mapOnly": false,
+                        "rootOnly": false
+                    },
+                    {
+                        "ref": {
+                            "type": "Location",
+                            "name": "dodongo_mq.staircase_pot_2"
+                        },
+                        "pos": {
+                            "x": 28,
+                            "y": 491,
+                            "scale": 35
+                        },
+                        "visible": true,
+                        "ignoreEntryVisibility": false,
+                        "mapOnly": false,
+                        "rootOnly": false
+                    },
+                    {
+                        "ref": {
+                            "type": "Location",
+                            "name": "dodongo_mq.staircase_pot_3"
+                        },
+                        "pos": {
                             "x": 136,
                             "y": 402,
+                            "scale": 35
+                        },
+                        "visible": true,
+                        "ignoreEntryVisibility": false,
+                        "mapOnly": false,
+                        "rootOnly": false
+                    },
+                    {
+                        "ref": {
+                            "type": "Location",
+                            "name": "dodongo_mq.staircase_pot_4"
+                        },
+                        "pos": {
+                            "x": 130,
+                            "y": 490,
                             "scale": 35
                         },
                         "visible": true,
@@ -83208,12 +83253,12 @@
                     {
                         "ref": {
                             "type": "Location",
-                            "name": "dodongo_mq.staircase_pot_2"
+                            "name": "dodongo_mq.staircase_crate_bottom_left"
                         },
                         "pos": {
-                            "x": 130,
-                            "y": 490,
-                            "scale": 35
+                            "x": 48,
+                            "y": 402,
+                            "scale": 45
                         },
                         "visible": true,
                         "ignoreEntryVisibility": false,
@@ -83238,57 +83283,12 @@
                     {
                         "ref": {
                             "type": "Location",
-                            "name": "dodongo_mq.staircase_pot_3"
-                        },
-                        "pos": {
-                            "x": 28,
-                            "y": 491,
-                            "scale": 35
-                        },
-                        "visible": true,
-                        "ignoreEntryVisibility": false,
-                        "mapOnly": false,
-                        "rootOnly": false
-                    },
-                    {
-                        "ref": {
-                            "type": "Location",
                             "name": "dodongo_mq.staircase_silver_rupee_beamos"
                         },
                         "pos": {
                             "x": 37,
                             "y": 463,
                             "scale": 60
-                        },
-                        "visible": true,
-                        "ignoreEntryVisibility": false,
-                        "mapOnly": false,
-                        "rootOnly": false
-                    },
-                    {
-                        "ref": {
-                            "type": "Location",
-                            "name": "dodongo_mq.staircase_pot_4"
-                        },
-                        "pos": {
-                            "x": 18,
-                            "y": 402,
-                            "scale": 35
-                        },
-                        "visible": true,
-                        "ignoreEntryVisibility": false,
-                        "mapOnly": false,
-                        "rootOnly": false
-                    },
-                    {
-                        "ref": {
-                            "type": "Location",
-                            "name": "dodongo_mq.staircase_crate_bottom_left"
-                        },
-                        "pos": {
-                            "x": 48,
-                            "y": 402,
-                            "scale": 45
                         },
                         "visible": true,
                         "ignoreEntryVisibility": false,
@@ -83343,6 +83343,21 @@
                     {
                         "ref": {
                             "type": "Location",
+                            "name": "dodongo_mq.staircase_crate_mid_right"
+                        },
+                        "pos": {
+                            "x": 1079,
+                            "y": 495,
+                            "scale": 45
+                        },
+                        "visible": true,
+                        "ignoreEntryVisibility": false,
+                        "mapOnly": false,
+                        "rootOnly": false
+                    },
+                    {
+                        "ref": {
+                            "type": "Location",
                             "name": "dodongo_mq.staircase_silver_rupee_mid_left_crate"
                         },
                         "pos": {
@@ -83358,11 +83373,11 @@
                     {
                         "ref": {
                             "type": "Location",
-                            "name": "dodongo_mq.staircase_crate_mid_right"
+                            "name": "dodongo_mq.staircase_crate_top_left"
                         },
                         "pos": {
-                            "x": 1079,
-                            "y": 403,
+                            "x": 964,
+                            "y": 495,
                             "scale": 45
                         },
                         "visible": true,
@@ -83377,7 +83392,7 @@
                         },
                         "pos": {
                             "x": 1079,
-                            "y": 495,
+                            "y": 403,
                             "scale": 45
                         },
                         "visible": true,
@@ -83408,21 +83423,6 @@
                         "pos": {
                             "x": 1024,
                             "y": 476,
-                            "scale": 45
-                        },
-                        "visible": true,
-                        "ignoreEntryVisibility": false,
-                        "mapOnly": false,
-                        "rootOnly": false
-                    },
-                    {
-                        "ref": {
-                            "type": "Location",
-                            "name": "dodongo_mq.staircase_crate_top_left"
-                        },
-                        "pos": {
-                            "x": 964,
-                            "y": 495,
                             "scale": 45
                         },
                         "visible": true,
@@ -83527,7 +83527,7 @@
                         },
                         "pos": {
                             "x": 1500,
-                            "y": 416,
+                            "y": 402,
                             "scale": 45
                         },
                         "visible": true,
@@ -83542,7 +83542,7 @@
                         },
                         "pos": {
                             "x": 1500,
-                            "y": 402,
+                            "y": 416,
                             "scale": 45
                         },
                         "visible": true,
@@ -83556,7 +83556,7 @@
                             "name": "dodongo_mq.larvae_room_crate_3"
                         },
                         "pos": {
-                            "x": 1518,
+                            "x": 1517,
                             "y": 383,
                             "scale": 45
                         },
@@ -83571,7 +83571,7 @@
                             "name": "dodongo_mq.larvae_room_crate_4"
                         },
                         "pos": {
-                            "x": 1530,
+                            "x": 1531,
                             "y": 383,
                             "scale": 45
                         },
@@ -83631,8 +83631,8 @@
                             "name": "dodongo_mq.before_upper_lizalfos_pot_1"
                         },
                         "pos": {
-                            "x": 1641,
-                            "y": 579,
+                            "x": 1699,
+                            "y": 621,
                             "scale": 35
                         },
                         "visible": true,
@@ -83646,8 +83646,8 @@
                             "name": "dodongo_mq.before_upper_lizalfos_pot_2"
                         },
                         "pos": {
-                            "x": 1699,
-                            "y": 621,
+                            "x": 1641,
+                            "y": 579,
                             "scale": 35
                         },
                         "visible": true,
@@ -83659,36 +83659,6 @@
                         "ref": {
                             "type": "Location",
                             "name": "dodongo_mq.upper_lizalfos_pot_1"
-                        },
-                        "pos": {
-                            "x": 1901,
-                            "y": 503,
-                            "scale": 45
-                        },
-                        "visible": true,
-                        "ignoreEntryVisibility": false,
-                        "mapOnly": false,
-                        "rootOnly": false
-                    },
-                    {
-                        "ref": {
-                            "type": "Location",
-                            "name": "dodongo_mq.upper_lizalfos_pot_2"
-                        },
-                        "pos": {
-                            "x": 1901,
-                            "y": 474,
-                            "scale": 45
-                        },
-                        "visible": true,
-                        "ignoreEntryVisibility": false,
-                        "mapOnly": false,
-                        "rootOnly": false
-                    },
-                    {
-                        "ref": {
-                            "type": "Location",
-                            "name": "dodongo_mq.upper_lizalfos_pot_3"
                         },
                         "pos": {
                             "x": 1788,
@@ -83703,11 +83673,41 @@
                     {
                         "ref": {
                             "type": "Location",
-                            "name": "dodongo_mq.upper_lizalfos_pot_4"
+                            "name": "dodongo_mq.upper_lizalfos_pot_2"
                         },
                         "pos": {
                             "x": 1788,
                             "y": 516,
+                            "scale": 45
+                        },
+                        "visible": true,
+                        "ignoreEntryVisibility": false,
+                        "mapOnly": false,
+                        "rootOnly": false
+                    },
+                    {
+                        "ref": {
+                            "type": "Location",
+                            "name": "dodongo_mq.upper_lizalfos_pot_3"
+                        },
+                        "pos": {
+                            "x": 1901,
+                            "y": 503,
+                            "scale": 45
+                        },
+                        "visible": true,
+                        "ignoreEntryVisibility": false,
+                        "mapOnly": false,
+                        "rootOnly": false
+                    },
+                    {
+                        "ref": {
+                            "type": "Location",
+                            "name": "dodongo_mq.upper_lizalfos_pot_4"
+                        },
+                        "pos": {
+                            "x": 1901,
+                            "y": 474,
                             "scale": 45
                         },
                         "visible": true,
@@ -83737,7 +83737,7 @@
                         },
                         "pos": {
                             "x": 1719,
-                            "y": 544,
+                            "y": 535,
                             "scale": 25
                         },
                         "visible": true,
@@ -83752,7 +83752,7 @@
                         },
                         "pos": {
                             "x": 1719,
-                            "y": 535,
+                            "y": 544,
                             "scale": 25
                         },
                         "visible": true,
@@ -83764,21 +83764,6 @@
                         "ref": {
                             "type": "Location",
                             "name": "dodongo_mq.after_upper_lizalfos_crate_1"
-                        },
-                        "pos": {
-                            "x": 1703,
-                            "y": 522,
-                            "scale": 35
-                        },
-                        "visible": true,
-                        "ignoreEntryVisibility": false,
-                        "mapOnly": false,
-                        "rootOnly": false
-                    },
-                    {
-                        "ref": {
-                            "type": "Location",
-                            "name": "dodongo_mq.after_upper_lizalfos_crate_2"
                         },
                         "pos": {
                             "x": 1648,
@@ -83793,11 +83778,26 @@
                     {
                         "ref": {
                             "type": "Location",
+                            "name": "dodongo_mq.after_upper_lizalfos_crate_2"
+                        },
+                        "pos": {
+                            "x": 1703,
+                            "y": 522,
+                            "scale": 35
+                        },
+                        "visible": true,
+                        "ignoreEntryVisibility": false,
+                        "mapOnly": false,
+                        "rootOnly": false
+                    },
+                    {
+                        "ref": {
+                            "type": "Location",
                             "name": "dodongo_mq.room_before_boss_pot_1"
                         },
                         "pos": {
                             "x": 374,
-                            "y": 312,
+                            "y": 237,
                             "scale": 45
                         },
                         "visible": true,
@@ -83811,8 +83811,8 @@
                             "name": "dodongo_mq.room_before_boss_pot_2"
                         },
                         "pos": {
-                            "x": 302,
-                            "y": 237,
+                            "x": 301,
+                            "y": 308,
                             "scale": 45
                         },
                         "visible": true,
@@ -83826,7 +83826,7 @@
                             "name": "dodongo_mq.armos_army_room_pot_1"
                         },
                         "pos": {
-                            "x": 500,
+                            "x": 569,
                             "y": 216,
                             "scale": 45
                         },
@@ -83841,8 +83841,8 @@
                             "name": "dodongo_mq.armos_army_room_pot_2"
                         },
                         "pos": {
-                            "x": 569,
-                            "y": 217,
+                            "x": 500,
+                            "y": 216,
                             "scale": 45
                         },
                         "visible": true,
@@ -87961,8 +87961,8 @@
                             "name": "fire_temple_mq.first_room_pot_1"
                         },
                         "pos": {
-                            "x": 1068,
-                            "y": 2452,
+                            "x": 882,
+                            "y": 2450,
                             "scale": 60
                         },
                         "visible": true,
@@ -87976,8 +87976,8 @@
                             "name": "fire_temple_mq.first_room_pot_2"
                         },
                         "pos": {
-                            "x": 882,
-                            "y": 2450,
+                            "x": 1068,
+                            "y": 2452,
                             "scale": 60
                         },
                         "visible": true,
@@ -87992,7 +87992,7 @@
                         },
                         "pos": {
                             "x": 666,
-                            "y": 2400,
+                            "y": 2385,
                             "scale": 49
                         },
                         "visible": true,
@@ -88007,7 +88007,7 @@
                         },
                         "pos": {
                             "x": 666,
-                            "y": 2387,
+                            "y": 2400,
                             "scale": 49
                         },
                         "visible": true,
@@ -88037,7 +88037,7 @@
                         },
                         "pos": {
                             "x": 606,
-                            "y": 2096,
+                            "y": 2067,
                             "scale": 60
                         },
                         "visible": true,
@@ -88052,7 +88052,7 @@
                         },
                         "pos": {
                             "x": 606,
-                            "y": 2067,
+                            "y": 2096,
                             "scale": 60
                         },
                         "visible": true,
@@ -88067,7 +88067,7 @@
                         },
                         "pos": {
                             "x": 608,
-                            "y": 2038,
+                            "y": 2017,
                             "scale": 49
                         },
                         "visible": true,
@@ -88082,7 +88082,7 @@
                         },
                         "pos": {
                             "x": 608,
-                            "y": 2017,
+                            "y": 2038,
                             "scale": 49
                         },
                         "visible": true,
@@ -88126,8 +88126,8 @@
                             "name": "fire_temple_mq.iron_knuckle_room_pot_1"
                         },
                         "pos": {
-                            "x": 990,
-                            "y": 1896,
+                            "x": 1029,
+                            "y": 1815,
                             "scale": 41
                         },
                         "visible": true,
@@ -88141,8 +88141,8 @@
                             "name": "fire_temple_mq.iron_knuckle_room_pot_2"
                         },
                         "pos": {
-                            "x": 990,
-                            "y": 1865,
+                            "x": 1097,
+                            "y": 1815,
                             "scale": 41
                         },
                         "visible": true,
@@ -88156,8 +88156,8 @@
                             "name": "fire_temple_mq.iron_knuckle_room_pot_3"
                         },
                         "pos": {
-                            "x": 1029,
-                            "y": 1815,
+                            "x": 990,
+                            "y": 1896,
                             "scale": 41
                         },
                         "visible": true,
@@ -88171,8 +88171,8 @@
                             "name": "fire_temple_mq.iron_knuckle_room_pot_4"
                         },
                         "pos": {
-                            "x": 1097,
-                            "y": 1816,
+                            "x": 990,
+                            "y": 1865,
                             "scale": 41
                         },
                         "visible": true,
@@ -88381,9 +88381,9 @@
                             "name": "fire_temple_mq.lower_lizalfos_maze_crate_1"
                         },
                         "pos": {
-                            "x": 1442,
-                            "y": 1541,
-                            "scale": 39
+                            "x": 1419,
+                            "y": 1544,
+                            "scale": 50
                         },
                         "visible": true,
                         "ignoreEntryVisibility": false,
@@ -88396,9 +88396,9 @@
                             "name": "fire_temple_mq.lower_lizalfos_maze_crate_2"
                         },
                         "pos": {
-                            "x": 1419,
-                            "y": 1554,
-                            "scale": 39
+                            "x": 1446,
+                            "y": 1562,
+                            "scale": 50
                         },
                         "visible": true,
                         "ignoreEntryVisibility": false,
@@ -88412,8 +88412,8 @@
                         },
                         "pos": {
                             "x": 1446,
-                            "y": 1567,
-                            "scale": 39
+                            "y": 1544,
+                            "scale": 50
                         },
                         "visible": true,
                         "ignoreEntryVisibility": false,
@@ -88457,8 +88457,8 @@
                         },
                         "pos": {
                             "x": 1310,
-                            "y": 1582,
-                            "scale": 49
+                            "y": 1600,
+                            "scale": 50
                         },
                         "visible": true,
                         "ignoreEntryVisibility": false,
@@ -88472,8 +88472,8 @@
                         },
                         "pos": {
                             "x": 1310,
-                            "y": 1600,
-                            "scale": 49
+                            "y": 1582,
+                            "scale": 50
                         },
                         "visible": true,
                         "ignoreEntryVisibility": false,
@@ -88487,8 +88487,8 @@
                         },
                         "pos": {
                             "x": 1338,
-                            "y": 1604,
-                            "scale": 49
+                            "y": 1600,
+                            "scale": 50
                         },
                         "visible": true,
                         "ignoreEntryVisibility": false,
@@ -88531,7 +88531,7 @@
                             "name": "fire_temple_mq.shortcut_crate_2"
                         },
                         "pos": {
-                            "x": 1547,
+                            "x": 1549,
                             "y": 1658,
                             "scale": 60
                         },
@@ -88546,8 +88546,8 @@
                             "name": "fire_temple_mq.shortcut_crate_3"
                         },
                         "pos": {
-                            "x": 1563,
-                            "y": 1658,
+                            "x": 1567,
+                            "y": 1633,
                             "scale": 60
                         },
                         "visible": true,
@@ -88561,8 +88561,8 @@
                             "name": "fire_temple_mq.shortcut_crate_4"
                         },
                         "pos": {
-                            "x": 1555,
-                            "y": 1633,
+                            "x": 1567,
+                            "y": 1658,
                             "scale": 60
                         },
                         "visible": true,
@@ -88576,7 +88576,7 @@
                             "name": "fire_temple_mq.shortcut_crate_5"
                         },
                         "pos": {
-                            "x": 1570,
+                            "x": 1585,
                             "y": 1633,
                             "scale": 60
                         },
@@ -88591,7 +88591,7 @@
                             "name": "fire_temple_mq.shortcut_crate_6"
                         },
                         "pos": {
-                            "x": 1584,
+                            "x": 1603,
                             "y": 1633,
                             "scale": 60
                         },
@@ -88637,7 +88637,7 @@
                         },
                         "pos": {
                             "x": 1230,
-                            "y": 1063,
+                            "y": 963,
                             "scale": 60
                         },
                         "visible": true,
@@ -88652,7 +88652,7 @@
                         },
                         "pos": {
                             "x": 1230,
-                            "y": 963,
+                            "y": 1063,
                             "scale": 60
                         },
                         "visible": true,
@@ -88711,8 +88711,8 @@
                             "name": "fire_temple_mq.shoot_torch_on_wall_room_pot_1"
                         },
                         "pos": {
-                            "x": 1242,
-                            "y": 1374,
+                            "x": 1253,
+                            "y": 1361,
                             "scale": 41
                         },
                         "visible": true,
@@ -88726,8 +88726,8 @@
                             "name": "fire_temple_mq.shoot_torch_on_wall_room_pot_2"
                         },
                         "pos": {
-                            "x": 1253,
-                            "y": 1361,
+                            "x": 1242,
+                            "y": 1374,
                             "scale": 41
                         },
                         "visible": true,
@@ -94414,7 +94414,7 @@
                             "name": "shadow_temple_mq.after_boat_pot_1"
                         },
                         "pos": {
-                            "x": 626,
+                            "x": 599,
                             "y": 725,
                             "scale": 45
                         },
@@ -94429,7 +94429,7 @@
                             "name": "shadow_temple_mq.after_boat_pot_2"
                         },
                         "pos": {
-                            "x": 599,
+                            "x": 626,
                             "y": 725,
                             "scale": 45
                         },
@@ -94444,7 +94444,7 @@
                             "name": "shadow_temple_mq.near_boss_pot_1"
                         },
                         "pos": {
-                            "x": 565,
+                            "x": 528,
                             "y": 876,
                             "scale": 45
                         },
@@ -94459,7 +94459,7 @@
                             "name": "shadow_temple_mq.near_boss_pot_2"
                         },
                         "pos": {
-                            "x": 528,
+                            "x": 565,
                             "y": 876,
                             "scale": 45
                         },
@@ -94490,7 +94490,7 @@
                         },
                         "pos": {
                             "x": 434,
-                            "y": 817,
+                            "y": 807,
                             "scale": 35
                         },
                         "visible": true,
@@ -94505,7 +94505,7 @@
                         },
                         "pos": {
                             "x": 434,
-                            "y": 807,
+                            "y": 817,
                             "scale": 35
                         },
                         "visible": true,
@@ -94519,7 +94519,7 @@
                             "name": "shadow_temple_mq.bomb_flower_room_pot_1"
                         },
                         "pos": {
-                            "x": 347,
+                            "x": 265,
                             "y": 827,
                             "scale": 45
                         },
@@ -94534,7 +94534,7 @@
                             "name": "shadow_temple_mq.bomb_flower_room_pot_2"
                         },
                         "pos": {
-                            "x": 265,
+                            "x": 347,
                             "y": 827,
                             "scale": 45
                         },
@@ -94579,9 +94579,9 @@
                             "name": "shadow_temple_mq.3_spinning_pots_rupee_1"
                         },
                         "pos": {
-                            "x": 103,
-                            "y": 668,
-                            "scale": 45
+                            "x": 135,
+                            "y": 707,
+                            "scale": 35
                         },
                         "visible": true,
                         "ignoreEntryVisibility": false,
@@ -94594,9 +94594,9 @@
                             "name": "shadow_temple_mq.3_spinning_pots_rupee_2"
                         },
                         "pos": {
-                            "x": 88,
-                            "y": 677,
-                            "scale": 45
+                            "x": 130,
+                            "y": 721,
+                            "scale": 35
                         },
                         "visible": true,
                         "ignoreEntryVisibility": false,
@@ -94609,9 +94609,9 @@
                             "name": "shadow_temple_mq.3_spinning_pots_rupee_3"
                         },
                         "pos": {
-                            "x": 116,
-                            "y": 677,
-                            "scale": 45
+                            "x": 118,
+                            "y": 728,
+                            "scale": 35
                         },
                         "visible": true,
                         "ignoreEntryVisibility": false,
@@ -94624,9 +94624,9 @@
                             "name": "shadow_temple_mq.3_spinning_pots_rupee_4"
                         },
                         "pos": {
-                            "x": 135,
-                            "y": 688,
-                            "scale": 45
+                            "x": 104,
+                            "y": 725,
+                            "scale": 35
                         },
                         "visible": true,
                         "ignoreEntryVisibility": false,
@@ -94639,9 +94639,9 @@
                             "name": "shadow_temple_mq.3_spinning_pots_rupee_5"
                         },
                         "pos": {
-                            "x": 121,
-                            "y": 700,
-                            "scale": 45
+                            "x": 94,
+                            "y": 714,
+                            "scale": 35
                         },
                         "visible": true,
                         "ignoreEntryVisibility": false,
@@ -94654,9 +94654,9 @@
                             "name": "shadow_temple_mq.3_spinning_pots_rupee_6"
                         },
                         "pos": {
-                            "x": 150,
+                            "x": 94,
                             "y": 700,
-                            "scale": 45
+                            "scale": 35
                         },
                         "visible": true,
                         "ignoreEntryVisibility": false,
@@ -94669,9 +94669,9 @@
                             "name": "shadow_temple_mq.3_spinning_pots_rupee_7"
                         },
                         "pos": {
-                            "x": 101,
-                            "y": 707,
-                            "scale": 45
+                            "x": 104,
+                            "y": 689,
+                            "scale": 35
                         },
                         "visible": true,
                         "ignoreEntryVisibility": false,
@@ -94684,9 +94684,9 @@
                             "name": "shadow_temple_mq.3_spinning_pots_rupee_8"
                         },
                         "pos": {
-                            "x": 88,
-                            "y": 717,
-                            "scale": 45
+                            "x": 118,
+                            "y": 686,
+                            "scale": 35
                         },
                         "visible": true,
                         "ignoreEntryVisibility": false,
@@ -94699,9 +94699,9 @@
                             "name": "shadow_temple_mq.3_spinning_pots_rupee_9"
                         },
                         "pos": {
-                            "x": 115,
-                            "y": 718,
-                            "scale": 45
+                            "x": 130,
+                            "y": 694,
+                            "scale": 35
                         },
                         "visible": true,
                         "ignoreEntryVisibility": false,
@@ -99046,21 +99046,6 @@
                             "name": "castle_ganon_mq.c_under_bridge_salesman_1"
                         },
                         "pos": {
-                            "x": 978,
-                            "y": 1312,
-                            "scale": 70
-                        },
-                        "visible": true,
-                        "ignoreEntryVisibility": false,
-                        "mapOnly": false,
-                        "rootOnly": false
-                    },
-                    {
-                        "ref": {
-                            "type": "Location",
-                            "name": "castle_ganon_mq.c_under_bridge_salesman_2"
-                        },
-                        "pos": {
                             "x": 956,
                             "y": 1333,
                             "scale": 69
@@ -99073,7 +99058,7 @@
                     {
                         "ref": {
                             "type": "Location",
-                            "name": "castle_ganon_mq.c_under_bridge_salesman_3"
+                            "name": "castle_ganon_mq.c_under_bridge_salesman_2"
                         },
                         "pos": {
                             "x": 920,
@@ -99088,11 +99073,26 @@
                     {
                         "ref": {
                             "type": "Location",
-                            "name": "castle_ganon_mq.c_under_bridge_salesman_4"
+                            "name": "castle_ganon_mq.c_under_bridge_salesman_3"
                         },
                         "pos": {
                             "x": 901,
                             "y": 1311,
+                            "scale": 70
+                        },
+                        "visible": true,
+                        "ignoreEntryVisibility": false,
+                        "mapOnly": false,
+                        "rootOnly": false
+                    },
+                    {
+                        "ref": {
+                            "type": "Location",
+                            "name": "castle_ganon_mq.c_under_bridge_salesman_4"
+                        },
+                        "pos": {
+                            "x": 978,
+                            "y": 1312,
                             "scale": 70
                         },
                         "visible": true,
@@ -99302,7 +99302,7 @@
                         },
                         "pos": {
                             "x": 1528,
-                            "y": 861,
+                            "y": 827,
                             "scale": 45
                         },
                         "visible": true,
@@ -99317,7 +99317,7 @@
                         },
                         "pos": {
                             "x": 1528,
-                            "y": 827,
+                            "y": 861,
                             "scale": 45
                         },
                         "visible": true,
@@ -99436,8 +99436,8 @@
                             "name": "castle_ganon_mq.shadow_trial_pot_1"
                         },
                         "pos": {
-                            "x": 1271,
-                            "y": 139,
+                            "x": 1242,
+                            "y": 124,
                             "scale": 45
                         },
                         "visible": true,
@@ -99451,8 +99451,8 @@
                             "name": "castle_ganon_mq.shadow_trial_pot_2"
                         },
                         "pos": {
-                            "x": 1242,
-                            "y": 124,
+                            "x": 1271,
+                            "y": 139,
                             "scale": 45
                         },
                         "visible": true,

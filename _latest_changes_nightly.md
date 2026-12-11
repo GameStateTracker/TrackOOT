@@ -7,4 +7,4 @@
 
 ### BUG FIXES
 
-- fix some locations map positions [wip] (mq missing)
+- fix some locations map positions (pots, crates, ruppes & hearts)

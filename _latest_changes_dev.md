@@ -72,4 +72,4 @@
 - fix deku not opening properly after closed was set with entrance randomizer active
 - fix ap settings parser for adult trade sequence
 - fix gerudo valley to lake area marker visibility
-- fix some locations map positions [wip] (mq missing)
+- fix some locations map positions (pots, crates, ruppes & hearts)
