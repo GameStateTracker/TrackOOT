@@ -1,10 +1,12 @@
-import OverlayPanel from "@emcjs/fe/ui/overlay/OverlayPanel.js";
 import ModalDialog from "@emcjs/fe/ui/modal/ModalDialog.js";
-import ActionMessage from "@emcjs/fe/ui/overlay/message/ActionMessage.js";
+import OverlayPanel from "@emcjs/fe/ui/overlay/OverlayPanel.js";
+import Toast from "@emcjs/fe/util/toast/Toast.js";
+
 import "./components/AboutPanel.js";
 import "./components/CreditsPanel.js";
-import TPL from "./AboutOverlay.js.html" assert {type: "html"};
+
 import STYLE from "./AboutOverlay.js.css" assert {type: "css"};
+import TPL from "./AboutOverlay.js.html" assert {type: "html"};
 
 export default class AboutOverlay extends OverlayPanel {
 
@@ -26,12 +28,13 @@ export default class AboutOverlay extends OverlayPanel {
         this.#aboutEl.addEventListener("updateavailable", () => {
             if (this.#showUpdatePopup) {
                 this.#showUpdatePopup = false;
-                ActionMessage.info({
+                Toast.info({
                     text: "A new update is available.\nClick here to download!",
-                    time: 60
-                }).addEventListener("action", () => {
-                    this.show();
-                    this.#aboutEl.focusUpdate();
+                    time: 60000,
+                    onClick() {
+                        this.show();
+                        this.#aboutEl.focusUpdate();
+                    }
                 });
             }
         });

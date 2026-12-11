@@ -1,14 +1,17 @@
+import ToastPosition from "@emcjs/fe/enum/toast/ToastPosition.js";
 import CustomElement from "@emcjs/fe/ui/element/CustomElement.js";
-import Toast from "@emcjs/fe/ui/overlay/message/Toast.js";
-import "@emcjs/fe/ui/SignalIndicator.js";
 import "@emcjs/fe/ui/i18n/I18nLabel.js";
 import "@emcjs/fe/ui/icon/FontIcon.js";
+import "@emcjs/fe/ui/SignalIndicator.js";
+import Toast from "@emcjs/fe/util/toast/Toast.js";
 import MultiplayerClient from "gametrackerjs/util/rtc/multiplayer/peer/MultiplayerClient.js";
+
 import MultiplayerControllerInst from "../../../../../util/rtc/MultiplayerControllerInst.js";
-import "./entry/MultiplayerUser.js";
 import "../logger/MultiplayerLogger.js";
-import TPL from "./MultiplayerRoomClient.js.html" assert {type: "html"};
+import "./entry/MultiplayerUser.js";
+
 import STYLE from "./MultiplayerRoomClient.js.css" assert {type: "css"};
+import TPL from "./MultiplayerRoomClient.js.html" assert {type: "html"};
 
 const PING_DEBOUNCE_TIME = 10000;
 const PING_TIMEOUT_TIME = 1000;
@@ -44,7 +47,10 @@ export default class MultiplayerRoomClient extends CustomElement {
             this.dispatchEvent(new Event("disconnected"));
         });
         MultiplayerControllerInst.addEventListener("disconnected", () => {
-            Toast.warn("Multiplayer: Connection lost");
+            Toast.warn({
+                text: "Multiplayer: Connection lost",
+                position: ToastPosition.BOTTOM_CENTER
+            });
             this.dispatchEvent(new Event("disconnected"));
         });
         MultiplayerControllerInst.addEventListener("ping", (event) => {

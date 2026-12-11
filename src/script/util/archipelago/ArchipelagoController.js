@@ -1,23 +1,25 @@
+import ToastPosition from "@emcjs/fe/enum/toast/ToastPosition.js";
 import ModalDialog from "@emcjs/fe/ui/modal/ModalDialog.js";
-import Toast from "@emcjs/fe/ui/overlay/message/Toast.js";
-import SavestateHandler from "gametrackerjs/savestate/SavestateHandler.js";
-import Savestate from "gametrackerjs/savestate/Savestate.js";
-import WorldResource from "gametrackerjs/data/resource/WorldResource.js";
+import Toast from "@emcjs/fe/util/toast/Toast.js";
 import Client from "archipelagojs/Client.js";
-import {COMMON_TAGS} from "archipelagojs/consts/CommonTags.js";
-import {ITEMS_HANDLING_FLAGS} from "archipelagojs/consts/ItemsHandlingFlags.js";
-import {CONNECTION_STATUS} from "archipelagojs/consts/ConnectionStatus.js";
 import {
     CLIENT_PACKET_TYPE,
     SERVER_PACKET_TYPE
 } from "archipelagojs/consts/CommandPacketType.js";
-import {AP_STORAGES} from "./storage/RegisterAPStorage.js";
+import {COMMON_TAGS} from "archipelagojs/consts/CommonTags.js";
+import {CONNECTION_STATUS} from "archipelagojs/consts/ConnectionStatus.js";
+import {ITEMS_HANDLING_FLAGS} from "archipelagojs/consts/ItemsHandlingFlags.js";
+import WorldResource from "gametrackerjs/data/resource/WorldResource.js";
+import Savestate from "gametrackerjs/savestate/Savestate.js";
+import SavestateHandler from "gametrackerjs/savestate/SavestateHandler.js";
+
+import APHintLocations from "../../resource/APHintLocations.js";
 import {
     translateItem,
     translateLocation
 } from "./APNameTranslator.js";
 import {translateAPSettings} from "./APSettingsTranslator.js";
-import APHintLocations from "../../resource/APHintLocations.js";
+import {AP_STORAGES} from "./storage/RegisterAPStorage.js";
 
 const AP_VERSION = {
     major: 0,
@@ -210,7 +212,10 @@ class ArchipelagoController extends EventTarget {
 
         this.#slotId = slot;
         this.#teamId = team;
-        Toast.success("You are now connected to Archipelago");
+        Toast.success({
+            text: "You are now connected to Archipelago",
+            position: ToastPosition.BOTTOM_CENTER
+        });
         this.#resetTimeout();
 
         const translatedCheckedLocations = this.#translateLocations(checked_locations);
@@ -259,7 +264,10 @@ class ArchipelagoController extends EventTarget {
     #onClosedEvent() {
         clearTimeout(this.#connectionTimeout);
         clearTimeout(this.#periodTimer);
-        Toast.warn("You are no longer connected to Archipelago");
+        Toast.warn({
+            text: "You are no longer connected to Archipelago",
+            position: ToastPosition.BOTTOM_CENTER
+        });
 
         const ev = new Event("disconnected");
         this.dispatchEvent(ev);

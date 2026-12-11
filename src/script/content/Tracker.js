@@ -1,14 +1,15 @@
 import modalRegistry from "@emcjs/fe/registry/ModalRegistry.js";
 import ModalDialog from "@emcjs/fe/ui/modal/ModalDialog.js";
-import Toast from "@emcjs/fe/ui/overlay/message/Toast.js";
+import Toast from "@emcjs/fe/util/toast/Toast.js";
 import SavestateHandler from "gametrackerjs/savestate/SavestateHandler.js";
-import PageSwitcher from "../util/PageSwitcher.js";
-import "../savestateConverter/StateConverter.js";
+
 import {
     aboutOverlay,
     romOptionsOverlay,
     trackerSettingsOverlay
 } from "../registry/OverlayRegistry.js";
+import "../savestateConverter/StateConverter.js";
+import PageSwitcher from "../util/PageSwitcher.js";
 
 PageSwitcher.register("main", [{
     "content": "FILE",

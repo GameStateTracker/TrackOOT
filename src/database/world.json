@@ -93320,7 +93320,7 @@
                         },
                         "pos": {
                             "x": 1022,
-                            "y": 270,
+                            "y": 258,
                             "scale": 35
                         },
                         "visible": true,
@@ -93335,7 +93335,7 @@
                         },
                         "pos": {
                             "x": 1022,
-                            "y": 257,
+                            "y": 246,
                             "scale": 35
                         },
                         "visible": true,
@@ -93350,7 +93350,7 @@
                         },
                         "pos": {
                             "x": 1022,
-                            "y": 244,
+                            "y": 270,
                             "scale": 35
                         },
                         "visible": true,
@@ -93469,7 +93469,7 @@
                             "name": "shadow_temple_mq.whispering_walls_after_time_block_flying_pot_1"
                         },
                         "pos": {
-                            "x": 736,
+                            "x": 719,
                             "y": 267,
                             "scale": 35
                         },
@@ -93484,7 +93484,7 @@
                             "name": "shadow_temple_mq.whispering_walls_after_time_block_flying_pot_2"
                         },
                         "pos": {
-                            "x": 719,
+                            "x": 736,
                             "y": 267,
                             "scale": 35
                         },
@@ -93934,7 +93934,7 @@
                             "name": "shadow_temple_mq.falling_spikes_lower_pot_1"
                         },
                         "pos": {
-                            "x": 1090,
+                            "x": 1065,
                             "y": 1503,
                             "scale": 45
                         },
@@ -93949,7 +93949,7 @@
                             "name": "shadow_temple_mq.falling_spikes_lower_pot_2"
                         },
                         "pos": {
-                            "x": 1065,
+                            "x": 1090,
                             "y": 1503,
                             "scale": 45
                         },
@@ -94010,7 +94010,7 @@
                         },
                         "pos": {
                             "x": 1150,
-                            "y": 1507,
+                            "y": 1522,
                             "scale": 25
                         },
                         "visible": true,
@@ -94025,7 +94025,7 @@
                         },
                         "pos": {
                             "x": 1150,
-                            "y": 1522,
+                            "y": 1507,
                             "scale": 25
                         },
                         "visible": true,
