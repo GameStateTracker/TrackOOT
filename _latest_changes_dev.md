@@ -73,3 +73,4 @@
 - fix ap settings parser for adult trade sequence
 - fix gerudo valley to lake area marker visibility
 - fix some locations map positions (pots, crates, ruppes & hearts)
+- fix logic viewer to actually load the new logic after switching

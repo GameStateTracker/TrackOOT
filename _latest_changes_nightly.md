@@ -8,3 +8,6 @@
 ### BUG FIXES
 
 - fix some locations map positions (pots, crates, ruppes & hearts)
+- fix adult boss entrance logic (only affecting boss entrance shuffle)
+- fix logic viewer to actually load the new logic after switching
+- fix map tooltips to stay inside their viewport

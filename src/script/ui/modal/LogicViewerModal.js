@@ -1,15 +1,20 @@
-import Modal from "@emcjs/fe/ui/modal/Modal.js";
 import EventManager from "@emcjs/core/util/event/EventManager.js";
-import EdgeLogicCompiler from "@emcjs/logic/compiler/EdgeLogicCompiler.js";
 import LogicUIAbstractElement from "@emcjs/fe/ui/logic/abstract/AbstractElement.js";
+import Modal from "@emcjs/fe/ui/modal/Modal.js";
+import EdgeLogicCompiler from "@emcjs/logic/compiler/EdgeLogicCompiler.js";
 import LogicValueAliasesResource from "gametrackerjs/data/resource/LogicValueAliasesResource.js";
 import Logic from "gametrackerjs/util/logic/Logic.js";
+import OptionsObserver from "gametrackerjs/util/observer/OptionsObserver.js";
+
 import {
     getEdgeLogic,
     getMixinLogic
 } from "../../util/logic/LogicExtractor.js";
-import TPL from "./LogicViewerModal.js.html" assert {type: "html"};
+
 import STYLE from "./LogicViewerModal.js.css" assert {type: "css"};
+import TPL from "./LogicViewerModal.js.html" assert {type: "html"};
+
+const logicRulesObserver = new OptionsObserver("logic_rules");
 
 const LOGIC_VALUE_ALIASES = new Map();
 { // register logic value aliases
@@ -40,6 +45,10 @@ export default class LogicViewerModal extends Modal {
     #logicContainerEl;
 
     #ref;
+
+    #lastRenderedLogicRule;
+
+    #lastRenderedRef;
 
     #parentEventManager = new EventManager(false);
 
@@ -76,24 +85,19 @@ export default class LogicViewerModal extends Modal {
 
     show(ref, caption = ref) {
         if (ref != null) {
-            this.ref = ref;
+            this.#ref = ref;
             super.caption = caption;
         }
+        this.#renderLogic();
         super.show();
     }
 
-    set ref(value) {
-        if (this.#ref != value) {
-            this.#ref = value;
-            this.#renderLogic();
-        }
-    }
-
-    get ref() {
-        return this.#ref;
-    }
-
     async #renderLogic() {
+        if (this.#ref === this.#lastRenderedRef && logicRulesObserver.value === this.#lastRenderedLogicRule) {
+            return;
+        }
+        this.#lastRenderedLogicRule = logicRulesObserver.value;
+        this.#lastRenderedRef = this.#ref;
         this.#parentEventManager.clear();
         this.#logicContainerEl.innerHTML = "";
         const edgeList = await getEdgeLogic(this.#ref);

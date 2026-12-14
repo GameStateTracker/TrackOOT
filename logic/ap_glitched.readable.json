@@ -15475,7 +15475,7 @@
             }
         },
         "region[fire_temple_boss_door]{child}": {
-            "region[volvagia_boss_room]{child}": {
+            "region[fire_temple_boss_gateway:in]{child}": {
                 "type": "or",
                 "content": [
                     {
@@ -15523,7 +15523,7 @@
             }
         },
         "region[fire_temple_boss_door]{adult}": {
-            "region[volvagia_boss_room]{adult}": {
+            "region[fire_temple_boss_gateway:in]{adult}": {
                 "type": "or",
                 "content": [
                     {
@@ -19229,12 +19229,12 @@
             }
         },
         "region[forest_temple_boss_door]{child}": {
-            "region[phantom_ganon_boss_room]{child}": {
+            "region[forest_temple_boss_gateway:in]{child}": {
                 "type": "true"
             }
         },
         "region[forest_temple_boss_door]{adult}": {
-            "region[phantom_ganon_boss_room]{adult}": {
+            "region[forest_temple_boss_gateway:in]{adult}": {
                 "type": "true"
             }
         },
@@ -51013,12 +51013,12 @@
             }
         },
         "region[shadow_temple_boss_door]{child}": {
-            "region[bongo_bongo_boss_room]{child}": {
+            "region[shadow_temple_boss_gateway:in]{child}": {
                 "type": "true"
             }
         },
         "region[shadow_temple_boss_door]{adult}": {
-            "region[bongo_bongo_boss_room]{adult}": {
+            "region[shadow_temple_boss_gateway:in]{adult}": {
                 "type": "true"
             }
         },
@@ -57071,12 +57071,12 @@
             }
         },
         "region[spirit_temple_boss_door]{child}": {
-            "region[twinrova_boss_room]{child}": {
+            "region[spirit_temple_boss_gateway:in]{child}": {
                 "type": "true"
             }
         },
         "region[spirit_temple_boss_door]{adult}": {
-            "region[twinrova_boss_room]{adult}": {
+            "region[spirit_temple_boss_gateway:in]{adult}": {
                 "type": "true"
             }
         },
@@ -61459,12 +61459,12 @@
             }
         },
         "region[water_temple_boss_door]{child}": {
-            "region[morpha_boss_room]{child}": {
+            "region[water_temple_boss_gateway:in]{child}": {
                 "type": "true"
             }
         },
         "region[water_temple_boss_door]{adult}": {
-            "region[morpha_boss_room]{adult}": {
+            "region[water_temple_boss_gateway:in]{adult}": {
                 "type": "true"
             }
         },
