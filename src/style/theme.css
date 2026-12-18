@@ -8,7 +8,7 @@
     --emc-back-color: #070707;
     --emc-text-color: #ffffff;
     --emc-back-color-subtle: #f5e0b7;
-    --emc-text-color-subtle: #c9a661;
+    --emc-text-color-subtle: #585858;
     --emc-hover-back-color: #74571d;
     --emc-hover-text-color: #f5e8ce;
     --emc-marked-back-color: #cb9c3d;
@@ -165,13 +165,13 @@
     --scrollbar-thumb-border-radius: 0px;
 
     --emc-focus-ring-color: #8f5bd3;
-    --emc-color-primary-focus: #8f5bd3;
-    --emc-color-secondary-focus: #8f5bd3;
-    --emc-color-success-focus: #8f5bd3;
-    --emc-color-danger-focus: #8f5bd3;
-    --emc-color-warn-focus: #8f5bd3;
-    --emc-color-info-focus: #8f5bd3;
-    --emc-color-inverse-focus: #8f5bd3;
+    --emc-color-primary-focus: var(--emc-focus-ring-color);
+    --emc-color-secondary-focus: var(--emc-focus-ring-color);
+    --emc-color-success-focus: var(--emc-focus-ring-color);
+    --emc-color-danger-focus: var(--emc-focus-ring-color);
+    --emc-color-warn-focus: var(--emc-focus-ring-color);
+    --emc-color-info-focus: var(--emc-focus-ring-color);
+    --emc-color-inverse-focus: var(--emc-focus-ring-color);
 
     /* === ally color variables for world entities === */
     --world-entry-status-opened-color: #777777;

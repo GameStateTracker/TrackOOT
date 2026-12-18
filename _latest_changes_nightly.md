@@ -3,7 +3,7 @@
 - add song icon for song locations
 - flip treasure game map to be more accurate to the game
 - add adult part to market guardtower
-- remove boss areas from the dungeon maps, use boss areea links instead [wip]
+- remove boss areas from the dungeon maps, use boss areea links instead
 
 ### BUG FIXES
 
