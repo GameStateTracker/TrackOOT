@@ -1,17 +1,19 @@
-import Modal from "@emcjs/fe/ui/modal/Modal.js";
-import ModalDialog from "@emcjs/fe/ui/modal/ModalDialog.js";
-import "@emcjs/fe/ui/i18n/I18nLabel.js";
 import "@emcjs/fe/ui/form/button/Button.js";
 import "@emcjs/fe/ui/form/element/input/number/NumberInput.js";
 import "@emcjs/fe/ui/form/element/input/password/PasswordInput.js";
 import "@emcjs/fe/ui/form/element/input/string/StringInput.js";
 import "@emcjs/fe/ui/form/element/input/switch/SwitchInput.js";
+import "@emcjs/fe/ui/i18n/I18nLabel.js";
+import Modal from "@emcjs/fe/ui/modal/Modal.js";
+import ModalDialog from "@emcjs/fe/ui/modal/ModalDialog.js";
 import Savestate from "gametrackerjs/savestate/Savestate.js";
 import SavestateHandler from "gametrackerjs/savestate/SavestateHandler.js";
+
 import ArchipelagoController from "../../util/archipelago/ArchipelagoController.js";
 import {AP_STORAGES} from "../../util/archipelago/storage/RegisterAPStorage.js";
-import TPL from "./APConnectModal.js.html" assert {type: "html"};
+
 import STYLE from "./APConnectModal.js.css" assert {type: "css"};
+import TPL from "./APConnectModal.js.html" assert {type: "html"};
 
 const APStateStorage = Savestate.getStorage("APConfig");
 
@@ -136,10 +138,6 @@ export default class APConnectModal extends Modal {
 
     cancel() {
         this.remove();
-    }
-
-    focusLast() {
-        this.#cancelEl.focus();
     }
 
     async #purgeAPState() {

@@ -1,17 +1,19 @@
-import Modal from "@emcjs/fe/ui/modal/Modal.js";
-import ModalDialog from "@emcjs/fe/ui/modal/ModalDialog.js";
-import I18nOption from "@emcjs/fe/ui/i18n/builtin/I18nOption.js";
-import "@emcjs/fe/ui/i18n/I18nLabel.js";
 import "@emcjs/fe/ui/form/button/Button.js";
 import "@emcjs/fe/ui/form/element/input/password/PasswordInput.js";
 import "@emcjs/fe/ui/form/element/input/string/StringInput.js";
 import "@emcjs/fe/ui/form/element/input/text/TextInput.js";
 import "@emcjs/fe/ui/form/element/select/simple/SimpleSelect.js";
+import I18nOption from "@emcjs/fe/ui/i18n/builtin/I18nOption.js";
+import "@emcjs/fe/ui/i18n/I18nLabel.js";
+import Modal from "@emcjs/fe/ui/modal/Modal.js";
+import ModalDialog from "@emcjs/fe/ui/modal/ModalDialog.js";
 import VersionData from "gametrackerjs/data/VersionData.js";
 import {ClientTypes} from "gametrackerjs/util/rtc/multiplayer/config/MultiplayerConfig.js";
+
 import MultiplayerControllerInst from "../../../../../util/rtc/MultiplayerControllerInst.js";
-import TPL from "./MultiplayerHostModal.js.html" assert {type: "html"};
+
 import STYLE from "./MultiplayerHostModal.js.css" assert {type: "css"};
+import TPL from "./MultiplayerHostModal.js.html" assert {type: "html"};
 
 export default class MultiplayerHostModal extends Modal {
 
@@ -97,10 +99,6 @@ export default class MultiplayerHostModal extends Modal {
 
     cancel() {
         this.remove();
-    }
-
-    focusLast() {
-        this.#hostEl.focus();
     }
 
     #onRegistering() {

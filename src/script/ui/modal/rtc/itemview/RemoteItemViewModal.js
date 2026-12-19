@@ -1,17 +1,18 @@
 import {uniqueKey} from "@emcjs/core/util/helper/UniqueGenerator.js";
 import SessionStorage from "@emcjs/fe/data/storage/global/SessionStorage.js";
-import Modal from "@emcjs/fe/ui/modal/Modal.js";
-import ModalDialog from "@emcjs/fe/ui/modal/ModalDialog.js";
-import "@emcjs/fe/ui/i18n/I18nLabel.js";
 import "@emcjs/fe/ui/form/button/Button.js";
 import "@emcjs/fe/ui/form/element/input/password/PasswordInput.js";
 import "@emcjs/fe/ui/form/element/input/string/StringInput.js";
 import "@emcjs/fe/ui/form/element/input/switch/SwitchInput.js";
-import ItemViewHost from "gametrackerjs/util/rtc/itemview/ItemViewHost.js";
-import ParameterStorage from "gametrackerjs/storage/ParameterStorage.js";
+import "@emcjs/fe/ui/i18n/I18nLabel.js";
+import Modal from "@emcjs/fe/ui/modal/Modal.js";
+import ModalDialog from "@emcjs/fe/ui/modal/ModalDialog.js";
 import VersionData from "gametrackerjs/data/VersionData.js";
-import TPL from "./RemoteItemViewModal.js.html" assert {type: "html"};
+import ParameterStorage from "gametrackerjs/storage/ParameterStorage.js";
+import ItemViewHost from "gametrackerjs/util/rtc/itemview/ItemViewHost.js";
+
 import STYLE from "./RemoteItemViewModal.js.css" assert {type: "css"};
+import TPL from "./RemoteItemViewModal.js.html" assert {type: "html"};
 
 const AUTOCONNECT_TOKEN = "GTJS::RemoteItemView::AutoConnect";
 const PARAMETER_TOKEN_KEY = "item_view_modal.token";
@@ -100,14 +101,6 @@ export default class RemoteItemViewModal extends Modal {
             this.#onDisonnected();
         }
         super.show();
-    }
-
-    focusLast() {
-        if (this.#itemViewHost.isHosting()) {
-            this.#connectEl.focus();
-        } else {
-            this.#disconnectEl.focus();
-        }
     }
 
     async #connect(connectionToken) {
