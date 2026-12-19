@@ -83,6 +83,8 @@
     --input-text-color: #000000;
     --input-back-color: #ffffff;
     --input-border-color: #000000;
+    --progress-border-color: #000000;
+    --progress-track-color: #ffffff;
 
     --select-overlay-border-color: #cb9c3d;
     --select-option-marked-text-color: #000000;
