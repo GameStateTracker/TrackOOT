@@ -1,17 +1,17 @@
 // frameworks
-import Dialog from "/emcJS/ui/overlay/window/Dialog.js";
-import FileSystem from "/emcJS/util/file/FileSystem.js";
-import "/JSEditors/modules/logic/Editor.js";
+import ModalDialog from "@emcjs/fe/ui/modal/ModalDialog.js";
+import FileSystem from "@emcjs/core/util/file/FileSystem.js";
+import "jseditors/modules/logic/Editor.js";
 
-import LogicResource from "/script/resource/LogicResource.js";
+import LogicResource from "../../resource/LogicResource.js";
 import LogicListsCreator from "../logic/LogicListsCreator.js";
-import "../logic/LiteralCustom.js";
-import "../logic/LiteralMixin.js";
-import "../logic/LiteralFunction.js";
 import LogicStorage from "../logic/storages/LogicStorage.js";
 
 function getLogicData() {
-    return LogicResource.get() ?? {edges:{}, logic:{}};
+    return LogicResource.get() ?? {
+        edges:{},
+        logic:{}
+    };
 }
 
 export default async function() {
@@ -88,7 +88,10 @@ export default async function() {
         }, {
             "content": "SAVE PATCH",
             "handler": async () => {
-                const logic = {edges:{}, logic:{}};
+                const logic = {
+                    edges:{},
+                    logic:{}
+                };
                 const patch = LogicStorage.getAll();
                 for (const i in patch) {
                     if (i.indexOf(" -> ") >= 0) {
@@ -119,7 +122,7 @@ export default async function() {
     }, {
         "content": "CREATE MIXIN",
         "handler": async () => {
-            const name = await Dialog.prompt("Create Mixin", "please enter a name");
+            const name = await ModalDialog.prompt("Create Mixin", "please enter a name");
             if (typeof name == "string") {
                 const logic = LogicStorage.getAll();
                 logic.logic[name] = {};

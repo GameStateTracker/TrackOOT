@@ -1,17 +1,17 @@
 // frameworks
-import HTMLTemplate from "/emcJS/util/html/template/HTMLTemplate.js";
-import CSSTemplate from "/emcJS/util/html/template/CSSTemplate.js";
-import CustomElement from "/emcJS/ui/element/CustomElement.js";
-import "/emcJS/ui/input/Option.js";
+import HTMLTemplate from "@emcjs/fe/util/template/HTMLTemplate.js";
+import CSSTemplate from "@emcjs/fe/util/template/CSSTemplate.js";
+import CustomElement from "@emcjs/fe/ui/element/CustomElement.js";
+import "@emcjs/fe/ui/form/element/components/IconOption.js";
 
 // GameTrackerJS
-import StateDataEventManagerMixin from "/GameTrackerJS/ui/mixin/StateDataEventManagerMixin.js";
-import AreaStateManager from "/GameTrackerJS/statemanager/world/area/AreaStateManager.js";
+import StateDataEventManagerMixin from "gametrackerjs/ui/mixin/StateDataEventManagerMixin.js";
+import AreaStateManager from "gametrackerjs/statemanager/world/area/AreaStateManager.js";
 
 const TPL = new HTMLTemplate(`
-<emc-option value="" style="background-image: url('images/icons/area_nohint.svg')"></emc-option>
-<emc-option value="woth" style="background-image: url('images/icons/area_woth.svg')"></emc-option>
-<emc-option value="barren" style="background-image: url('images/icons/area_barren.svg')"></emc-option>
+<emc-icon-option value="" icon="/images/icons/area_nohint.png"></emc-icon-option>
+<emc-icon-option value="woth" icon="/images/icons/area_woth.png"></emc-icon-option>
+<emc-icon-option value="barren" icon="/images/icons/area_barren.png"></emc-icon-option>
 `);
 
 const STYLE = new CSSTemplate(`
@@ -40,11 +40,6 @@ slot {
     color: white;
     font-size: 1em;
     text-shadow: -1px 0 1px black, 0 1px 1px black, 1px 0 1px black, 0 -1px 1px black;
-    background-image: var(--default-unknown-back-image);
-    background-size: contain;
-    background-repeat: no-repeat;
-    background-position: center;
-    background-origin: content-box;
     flex-grow: 0;
     flex-shrink: 0;
     min-height: 0;
@@ -69,7 +64,7 @@ class HTMLTrackerDungeonHint extends StateDataEventManagerMixin(CustomElement) {
     }
 
     connectedCallback() {
-        super.connectedCallback();
+        super.connectedCallback?.();
         // state
         const state = this.getState();
         if (state != null) {
@@ -103,12 +98,12 @@ class HTMLTrackerDungeonHint extends StateDataEventManagerMixin(CustomElement) {
         this.setAttribute("value", val);
     }
 
-    get readonly() {
+    get readOnly() {
         const val = this.getAttribute("readonly");
         return !!val && val != "false";
     }
 
-    set readonly(val) {
+    set readOnly(val) {
         this.setAttribute("readonly", val);
     }
 
@@ -143,7 +138,7 @@ class HTMLTrackerDungeonHint extends StateDataEventManagerMixin(CustomElement) {
     }
 
     next(event) {
-        if (!this.readonly) {
+        if (!this.readOnly) {
             const state = this.getState();
             if (state != null) {
                 if (state.hint == "woth") {
@@ -158,7 +153,7 @@ class HTMLTrackerDungeonHint extends StateDataEventManagerMixin(CustomElement) {
     }
 
     revert(event) {
-        if (!this.readonly) {
+        if (!this.readOnly) {
             const state = this.getState();
             if (state != null) {
                 state.hint = "";

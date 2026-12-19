@@ -1,180 +1,246 @@
 {
     "era": {
+        "_editor": true,
         "choice": true,
         "persist": false,
+        "description": "Filter the locations to only show the choosen era.",
         "default": "both",
-        "values": [
-            "both",
-            "child",
-            "adult"
-        ],
-        "images": [
-            "/images/icons/era_both.svg",
-            "/images/icons/era_child.svg",
-            "/images/icons/era_adult.svg"
-        ],
+        "values": {
+            "both": {
+                "image": "/images/icons/era_both.png",
+                "description": "Both child and adult"
+            },
+            "child": {
+                "image": "/images/icons/era_child.png",
+                "description": "Child only"
+            },
+            "adult": {
+                "image": "/images/icons/era_adult.png",
+                "description": "Adult only"
+            }
+        },
         "badge": [
             {
+                "name": "Both child and adult",
                 "values": {
                     "child": true,
                     "adult": true
                 },
-                "image": "/images/icons/era_both.svg"
+                "image": "/images/icons/era_both.png"
             },
             {
+                "name": "Child only",
                 "values": {
                     "child": true,
                     "adult": false
                 },
-                "image": "/images/icons/era_child.svg"
+                "image": "/images/icons/era_child.png"
             },
             {
+                "name": "Adult only",
                 "values": {
                     "child": false,
                     "adult": true
                 },
-                "image": "/images/icons/era_adult.svg"
+                "image": "/images/icons/era_adult.png"
             },
             {
+                "name": "No era",
                 "values": {
                     "child": false,
                     "adult": false
                 },
-                "image": "/images/icons/era_none.svg"
+                "image": "/images/icons/era_none.png"
             }
         ]
     },
     "era_apply": {
+        "_editor": false,
         "choice": true,
         "persist": true,
+        "description": "Controls how the era filter is applied to locations and logic.",
         "default": "loose",
-        "values": [
-            "loose",
-            "force"
-        ],
-        "images": [
-            "/images/icons/era_apply_loose.svg",
-            "/images/icons/era_apply_force.svg"
-        ],
+        "values": {
+            "loose": {
+                "image": "/images/icons/era_apply_loose.png",
+                "description": "Allow time travel"
+            },
+            "force": {
+                "image": "/images/icons/era_apply_force.png",
+                "description": "No time travel"
+            }
+        },
         "badge": false
     },
     "time": {
+        "_editor": true,
         "choice": true,
         "persist": false,
+        "description": "Filter the locations to only show the choosen time.",
         "default": "both",
-        "values": [
-            "both",
-            "day",
-            "night"
-        ],
-        "images": [
-            "/images/icons/time_always.svg",
-            "/images/icons/time_day.svg",
-            "/images/icons/time_night.svg"
-        ],
+        "values": {
+            "both": {
+                "image": "/images/icons/time_always.png",
+                "description": "Both night and day"
+            },
+            "day": {
+                "image": "/images/icons/time_day.png",
+                "description": "Day only"
+            },
+            "night": {
+                "image": "/images/icons/time_night.png",
+                "description": "Night only"
+            }
+        },
         "badge": [
             {
+                "name": "Both night and day",
                 "values": {
                     "day": true,
                     "night": true
                 },
-                "image": "/images/icons/time_always.svg"
+                "image": "/images/icons/time_always.png"
             },
             {
+                "name": "Day only",
                 "values": {
                     "day": true,
                     "night": false
                 },
-                "image": "/images/icons/time_day.svg"
+                "image": "/images/icons/time_day.png"
             },
             {
+                "name": "Night only",
                 "values": {
                     "day": false,
                     "night": true
                 },
-                "image": "/images/icons/time_night.svg"
+                "image": "/images/icons/time_night.png"
             },
             {
+                "name": "No time",
                 "values": {
                     "day": false,
                     "night": false
                 },
-                "image": "/images/icons/time_never.svg"
+                "image": "/images/icons/time_never.png"
             }
         ]
     },
     "chests": {
+        "_editor": true,
         "choice": true,
         "persist": true,
+        "description": "Filter chests.",
         "default": "true",
-        "values": [
-            "true",
-            "false"
-        ],
-        "images": [
-            "/images/icons/chest.svg",
-            "/images/icons/chest_no.svg"
-        ],
+        "values": {
+            "true": {
+                "image": "/images/icons/chest.png",
+                "description": "Show chests"
+            },
+            "false": {
+                "image": "/images/icons/chest_no.png",
+                "description": "Hide chests"
+            }
+        },
         "badge": false
     },
     "skulltulas": {
+        "_editor": true,
         "choice": true,
         "persist": true,
+        "description": "Filter skulltulas.",
         "default": "true",
-        "values": [
-            "true",
-            "dungeons",
-            "overworld",
-            "false"
-        ],
-        "images": [
-            "/images/icons/skulltula.svg",
-            "/images/icons/skulltula_dungeons.svg",
-            "/images/icons/skulltula_overworld.svg",
-            "/images/icons/skulltula_no.svg"
-        ],
+        "values": {
+            "true": {
+                "image": "/images/icons/skulltula.png",
+                "description": "Show all skulltulas"
+            },
+            "dungeons": {
+                "image": "/images/icons/skulltula_dungeons.png",
+                "description": "Show only dungeon skulltulas"
+            },
+            "overworld": {
+                "image": "/images/icons/skulltula_overworld.png",
+                "description": "Show only overworld skulltulas"
+            },
+            "false": {
+                "image": "/images/icons/skulltula_no.png",
+                "description": "Hide all skulltulas"
+            }
+        },
         "badge": false
     },
     "gossipstones": {
+        "_editor": true,
         "choice": true,
         "persist": true,
+        "description": "Filter gossipstones.",
         "default": "false",
-        "values": [
-            "true",
-            "false"
-        ],
-        "images": [
-            "/images/icons/gossipstone.svg",
-            "/images/icons/gossipstone_no.svg"
-        ],
+        "values": {
+            "true": {
+                "image": "/images/icons/gossipstone.png",
+                "description": "Show gossipstones"
+            },
+            "false": {
+                "image": "/images/icons/gossipstone_no.png",
+                "description": "Hide gossipstones"
+            }
+        },
         "badge": false
     },
     "show_done": {
+        "_editor": false,
         "choice": true,
         "persist": true,
+        "description": "Filter done locations.",
         "default": "true",
-        "values": [
-            "true",
-            "false"
-        ],
-        "images": [
-            "/images/icons/access_opened_visible.svg",
-            "/images/icons/access_opened_invisible.svg"
-        ],
+        "values": {
+            "true": {
+                "image": "/images/icons/access_opened_visible.png",
+                "description": "Show done locations"
+            },
+            "false": {
+                "image": "/images/icons/access_opened_invisible.png",
+                "description": "Hide done locations"
+            }
+        },
         "badge": false
     },
     "show_unavailable": {
+        "_editor": false,
         "choice": true,
         "persist": true,
+        "description": "Filter unavailable locations.",
         "default": "true",
-        "values": [
-            "true",
-            "false"
-        ],
-        "images": [
-            "/images/icons/access_unavailable_visible.svg",
-            "/images/icons/access_unavailable_invisible.svg"
-        ],
+        "values": {
+            "true": {
+                "image": "/images/icons/access_unavailable_visible.png",
+                "description": "Show unavailable locations"
+            },
+            "false": {
+                "image": "/images/icons/access_unavailable_invisible.png",
+                "description": "Hide unavailable locations"
+            }
+        },
+        "badge": false
+    },
+    "show_excluded_locations": {
+        "_editor": false,
+        "choice": true,
+        "persist": true,
+        "description": "Filter excluded locations.",
+        "default": "true",
+        "values": {
+            "true": {
+                "image": "/images/icons/excluded_location_visible.png",
+                "description": "Show excluded locations"
+            },
+            "false": {
+                "image": "/images/icons/excluded_location_invisible.png",
+                "description": "Hide excluded locations"
+            }
+        },
         "badge": false
     }
 }

@@ -28,8 +28,8 @@ if (document.head.createShadowRoot || document.head.attachShadow) {
 
     const startApp = async () => {
         try {
-            const {default: Inject} = await import("/emcJS/util/import/Inject.js");
-            const {default: Import} = await import("/emcJS/util/import/Import.js");
+            const {default: Inject} = await import("@emcjs/core/util/import/Inject.js");
+            const {default: Import} = await import("@emcjs/core/util/import/Import.js");
 
             updateLoadingMessage("load framework...");
             if ("serviceWorker" in navigator) {
@@ -40,8 +40,6 @@ if (document.head.createShadowRoot || document.head.attachShadow) {
             while (r.length > 0) {
                 document.body.append(r[0]);
             }
-            updateLoadingMessage("add style...");
-            await Inject.css("/style/index.css");
             updateLoadingMessage("load app...");
             await Inject.module("/script/app.js");
         } catch (e) {
@@ -90,16 +88,16 @@ if (document.head.createShadowRoot || document.head.attachShadow) {
                 window.location.reload();
             });
         };
-        navigator.serviceWorker.register("/sw.js").then(function(registration) {
+        navigator.serviceWorker.register("/sw.js").then(function(cacheControl) {
             updateLoadingMessage("call servant...");
 
             function callSW() {
-                if (!registration.active) {
+                if (!cacheControl.active) {
                     setTimeout(callSW, 10);
                     return;
                 }
                 navigator.serviceWorker.addEventListener("message", swMsgRecieve);
-                registration.active.postMessage("start");
+                cacheControl.active.postMessage("start");
             }
 
             callSW();

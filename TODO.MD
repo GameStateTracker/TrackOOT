@@ -1,36 +1,12 @@
-Gerudo Mask - r-bl - market.m_mask_shop_item_3
-"Market Mask Shop Item 1"
+### QOL
 
-Zora Mask - r-tl - market.m_mask_shop_item_4
-"Market Mask Shop Item 2"
-
-Mask of Truth - r-br - market.m_mask_shop_item_1
-"Market Mask Shop Item 3"
-
-Goron Mask - r-tr - market.m_mask_shop_item_2
-"Market Mask Shop Item 4"
-
-Skull Mask - l-br - market.m_mask_shop_item_5
-"Market Mask Shop Item 5"
-
-Keaton Mask - l-tr - market.m_mask_shop_item_6
-"Market Mask Shop Item 6"
-
-Bunny Hood - l-bl - market.m_mask_shop_item_7
-"Market Mask Shop Item 7"
-
-Spooky Mask - l-tl - market.m_mask_shop_item_8
-"Market Mask Shop Item 8"
-
+- forest temple mq - add switch marker
+  - left side hallway switch [blue -> chest | red -> poe]
 
 ### gateway errors (not accessible)
 
-- HF Fairy Grotto -> Hyrule Field becomes red once it’s bound to an entrance
-- Shuffle Boss Entrances puts some beatable bosses as red (idk what the issue really is)
-- Child and Adult Castle Grounds have some “misleading” checks (e.g. : If Adult has access to Castle Grounds from Child Great Fairy Fountain, Malon Weird Egg is considered available "as adult")
-
-- Kakariko Redead Grotto Chest is red if Kakariko -> Redead Grotto is not accessible
-- Both left and right Near Meadow Grotto Deku Salesman are red if Lost Woods -> Near Meadow Grotto is not accessible
+- all boss room entrances
+  - really needs entrance test for logic
 
 ### BUGS
 
@@ -51,18 +27,11 @@ Spooky Mask - l-tl - market.m_mask_shop_item_8
 - [shuffle_dungeon_entrances: off] is a invalid value
 - [spawn_positions: child,adult] is a invalid value (split adult and child spawn location setting)
 
-### TRACKER TODO
-
-- boss shortcuts
-- remove done filter for areas / exits
-    - list option to ignore empty list?
-- shuffle bosses
-
 ### SPOILER LOG ERRORS
 
 ### WIP (nightly)
 
-- boss region (boss rando)
+- 
 
 ---
 

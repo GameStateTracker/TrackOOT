@@ -3,13 +3,19 @@ import gulp from "gulp";
 import htmlmin from "gulp-htmlmin";
 import jsonminify from "gulp-jsonminify";
 import svgo from "gulp-svgo";
-import newer from "gulp-newer";
+import changed, {compareContents} from "gulp-changed";
 import autoprefixer from "gulp-autoprefixer";
-import FileIndex from "emcjs/_build_tools/FileIndex.js";
-import ImageIndex from "emcJS/_build_tools/ImageIndex.js";
-import LanguageManager from "emcjs/_build_tools/LanguageManager.js";
-import sourceImport from "emcjs/_build_tools/sourceImport.js";
-import ImportAnalyzer from "emcjs/_build_tools/ImportAnalyzer.js";
+import FileIndex from "@zidargs/buildtools/FileIndex.js";
+import ImageIndex from "@zidargs/buildtools/ImageIndex.js";
+import LanguageManager from "@zidargs/buildtools/LanguageManager.js";
+import ImportAnalyzer from "@zidargs/buildtools/ImportAnalyzer.js";
+import {readJSONFile} from "@zidargs/buildtools/util/ReadJSONFile.js";
+import {mergeStream} from "@zidargs/buildtools/util/MergeStream.js";
+import {packScript} from "@zidargs/buildtools/PackScript.js";
+import SourceImport from "@zidargs/buildtools/SourceImport.js";
+import InjectImportMap from "@zidargs/buildtools/InjectImportMap.js";
+import "@emcjs/fe/_build_tools/RegisterImportHandlers.js";
+import DEPENDENCIES from "./build_dependencies.json" with {type: "json"}
 
 const __dirname = path.resolve("..");
 
@@ -17,87 +23,146 @@ const NODE_FOLDER = path.resolve(__dirname, "node_modules");
 
 const SRC_PATH = path.resolve(__dirname, "editor/src");
 const BUILD_PATH = path.resolve(__dirname, "editor/build");
-
 const TRACKER_SRC_PATH = path.resolve(__dirname, "src");
 
-const MODULE_PATHS = {
-    emcJS: path.resolve(NODE_FOLDER, "emcjs/src"),
-    GameTrackerJS: path.resolve(NODE_FOLDER, "gametrackerjs/src"),
-    JSEditors: path.resolve(NODE_FOLDER, "jseditors/src")
-};
-
 /* configuration */
-const DELETE_UNUSED_FILES = true;
+const DELETE_UNUSED_FILES = process.argv.indexOf("-nodelete") < 0;
 const NOCOMPRESS = process.argv.indexOf("-nocompress") >= 0;
 const REBUILD = process.argv.indexOf("-rebuild") >= 0;
 const REBUILDJS = process.argv.indexOf("-rebuildjs") >= 0;
 
-console.log({NOCOMPRESS, REBUILDJS, REBUILD});
+console.log({
+    DELETE_UNUSED_FILES,
+    NOCOMPRESS,
+    REBUILDJS,
+    REBUILD
+});
 
-/* JS START */
-function copyJS(files, src, dest, target) {
+function copyJS(files, src, dest) {
     let res = gulp.src(files);
     res = res.pipe(FileIndex.register(src, dest));
-    res = res.pipe(ImportAnalyzer.register(src, dest, target));
+    res = res.pipe(ImportAnalyzer.register(src, dest, __dirname));
+    res = res.pipe(SourceImport.compiler());
     if (!REBUILDJS && !REBUILD) {
-        res = res.pipe(newer(dest));
+        res = res.pipe(changed(dest, {hasChanged: compareContents}));
     }
-    res = res.pipe(sourceImport());
     res = res.pipe(gulp.dest(dest));
     return res;
 }
 
-function copyEmcJS() {
-    const FILES = [
-        `${MODULE_PATHS.emcJS}/**/*.js`,
-        `!${MODULE_PATHS.emcJS}/*.js`
-    ];
-    const SRC = MODULE_PATHS.emcJS;
-    const DST = `${BUILD_PATH}/emcJS`;
-    return copyJS(FILES, SRC, DST, BUILD_PATH);
+function buildWorker(files, src, dest) {
+    let res = gulp.src(files);
+    res = res.pipe(ImportAnalyzer.register(src, dest, __dirname));
+    res = res.pipe(FileIndex.addThrough(src, dest, true));
+    res = res.pipe(packScript());
+    res = res.pipe(FileIndex.addThrough(src, dest, true));
+    if (!REBUILD) {
+        res = res.pipe(changed(dest, {hasChanged: compareContents}));
+    }
+    res = res.pipe(gulp.dest(dest));
+    return res;
 }
 
-function copyGameTrackerJS() {
-    const FILES = [
-        `${MODULE_PATHS.GameTrackerJS}/**/*.js`,
-        `!${MODULE_PATHS.GameTrackerJS}/*.js`
-    ];
-    const SRC = MODULE_PATHS.GameTrackerJS;
-    const DST = `${BUILD_PATH}/GameTrackerJS`;
-    return copyJS(FILES, SRC, DST, BUILD_PATH);
+/* PREPARE */
+function prepareDependencyPathRewrites(done = () => {}) {
+    for (const dependency of DEPENDENCIES) {
+        if ("js" in dependency) {
+            const SRC = path.resolve(NODE_FOLDER, dependency.js.src);
+            const DST = `${BUILD_PATH}/${dependency.js.dest}`;
+            ImportAnalyzer.setPathRewriteRule(SRC, DST);
+            if ("name" in dependency)  {
+                InjectImportMap.setImport(`${dependency.name}/`, `/${dependency.js.dest}/`);
+            }
+        }
+    }
+    done();
 }
 
-function copyJSEditors() {
-    const FILES = [
-        `${MODULE_PATHS.JSEditors}/**/*.js`,
-        `!${MODULE_PATHS.JSEditors}/node_modules/**/*.js`
-    ];
-    const SRC = MODULE_PATHS.JSEditors;
-    const DST = `${BUILD_PATH}/JSEditors`;
-    return copyJS(FILES, SRC, DST, BUILD_PATH);
+/* DEPENDENCIES START */
+function copyDependencyScripts() {
+    const result = [];
+    for (const dependency of DEPENDENCIES) {
+        if ("js" in dependency) {
+            const SRC = path.resolve(NODE_FOLDER, dependency.js.src);
+            const DST = `${BUILD_PATH}/${dependency.js.dest}`;
+            const FILES = [
+                `${SRC}/**/*.js`
+            ];
+            result.push(copyJS(FILES, SRC, DST));
+        }
+    }
+    return mergeStream(...result);
 }
+
+function buildDependencyWorker() {
+    const result = [];
+    for (const dependency of DEPENDENCIES) {
+        if ("js" in dependency) {
+            const SRC = path.resolve(NODE_FOLDER, dependency.js.src);
+            const DST = `${BUILD_PATH}/${dependency.js.dest}`;
+            const FILES = [
+                `${SRC}/**/*.w.js`
+            ];
+            result.push(buildWorker(FILES, SRC, DST));
+        }
+    }
+    return mergeStream(...result);
+}
+
+function copyDependencyCSS() {
+    const result = [];
+    for (const dependency of DEPENDENCIES) {
+        if ("css" in dependency) {
+            const SRC = path.resolve(NODE_FOLDER, dependency.css.src);
+            const DST = `${BUILD_PATH}/${dependency.css.dest}`;
+            const FILES = [
+                `${SRC}/**/*.css`
+            ];
+            let res = gulp.src(FILES);
+            res = res.pipe(FileIndex.register(SRC, DST));
+            if (!REBUILD) {
+                res = res.pipe(changed(DST));
+            }
+            res = res.pipe(autoprefixer());
+            res = res.pipe(gulp.dest(DST));
+            result.push(res);
+        }
+    }
+    return mergeStream(...result);
+}
+
+function copyDependencyFonts() {
+    const result = [];
+    for (const dependency of DEPENDENCIES) {
+        if ("css" in dependency) {
+            const SRC = path.resolve(NODE_FOLDER, dependency.font.src);
+            const DST = `${BUILD_PATH}/${dependency.font.dest}`;
+            const FILES = [
+                `${SRC}/**/*.ttf`,
+                `${SRC}/**/*.eot`,
+                `${SRC}/**/*.otf`,
+                `${SRC}/**/*.woff`,
+                `${SRC}/**/*.woff2`,
+                `${SRC}/**/*.svg`
+            ];
+            let res = gulp.src(FILES);
+            res = res.pipe(FileIndex.register(SRC, DST));
+            if (!REBUILD) {
+                res = res.pipe(changed(DST));
+            }
+            res = res.pipe(gulp.dest(DST));
+            result.push(res);
+        }
+    }
+    return mergeStream(...result);
+}
+/* DEPENDENCIES END */
 
 function copyScript() {
     const FILES = [
         `${SRC_PATH}/**/*.js`
     ];
-    return copyJS(FILES, SRC_PATH, BUILD_PATH, BUILD_PATH);
-}
-/* JS END */
-
-function copyEmcJSCSS() {
-    const FILES = [
-        `${MODULE_PATHS.emcJS}/**/*.css`
-    ];
-    const DST = `${BUILD_PATH}/emcJS`;
-    let res = gulp.src(FILES);
-    res = res.pipe(FileIndex.register(MODULE_PATHS.emcJS, DST));
-    if (!REBUILD) {
-        res = res.pipe(newer(DST));
-    }
-    res = res.pipe(autoprefixer());
-    res = res.pipe(gulp.dest(DST));
-    return res;
+    return copyJS(FILES, SRC_PATH, BUILD_PATH);
 }
 
 function copyHTML() {
@@ -106,6 +171,7 @@ function copyHTML() {
     ];
     let res = gulp.src(FILES);
     res = res.pipe(FileIndex.register(SRC_PATH, BUILD_PATH));
+    res = res.pipe(InjectImportMap.inject());
     if (!REBUILD) {
         res = res.pipe(newer(BUILD_PATH));
     }
@@ -215,37 +281,41 @@ function copyTrackerImg() {
 
 function finish(done) {
     FileIndex.add(LanguageManager.finish(`${BUILD_PATH}/i18n`));
+    FileIndex.add(path.resolve(BUILD_PATH, "_libs/emcjs/fe/polyfills/**/*.js"), true);
+    FileIndex.add(path.resolve(BUILD_PATH, "./**/i18n/fragments/**/*.js"), true);
     const config = {
         usedImports: ImportAnalyzer.getUsedImports(
-            BUILD_PATH,
             path.resolve(BUILD_PATH, "index.js"),
-            path.resolve(BUILD_PATH, "emcJS/util/html/template/HTMLTemplate.js"),
-            path.resolve(BUILD_PATH, "emcJS/util/html/template/CSSTemplate.js")
+            path.resolve(BUILD_PATH, "_libs/emcjs/fe/util/template/HTMLTemplate.js"),
+            path.resolve(BUILD_PATH, "_libs/emcjs/fe/util/template/CSSTemplate.js")
         ),
-        ignoreImportPaths: /.*\/(i18n\/fragments\/.*|emcJS\/polyfills\/.*)\.js/,
         deleteUnused: DELETE_UNUSED_FILES
     };
     FileIndex.finish(BUILD_PATH, undefined, config);
     ImageIndex.finish(BUILD_PATH, "images/_index.icons.json", /^\/images\/icons\/.*/);
     ImageIndex.finish(BUILD_PATH, "images/_index.maps.json", /^\/images\/maps\/.*/, /^\/images\/maps\/(.*)\.[^.]+$/);
+    ImportAnalyzer.printUnresolvedImports();
+    ImportAnalyzer.writeImportFile();
     done();
 }
 
 export const build = gulp.series(
+    prepareDependencyPathRewrites,
     gulp.parallel(
+        // dependencies
+        copyDependencyCSS,
+        copyDependencyFonts,
+        copyDependencyScripts,
+        buildDependencyWorker,
+        // tracker
+        copyTrackerI18N,
+        copyTrackerI18NFragments,
+        copyTrackerImg,
+        // application
         copyHTML,
         copyJSON,
         copyCSS,
         copyFonts,
-        // ---
-        copyTrackerI18N,
-        copyTrackerI18NFragments,
-        copyTrackerImg,
-        // ---
-        copyEmcJS,
-        copyEmcJSCSS,
-        copyGameTrackerJS,
-        copyJSEditors,
         copyScript
     ),
     finish
@@ -253,10 +323,5 @@ export const build = gulp.series(
 
 export const watch = function() {
     build();
-    return gulp.watch([
-        MODULE_PATHS.emcJS,
-        MODULE_PATHS.GameTrackerJS,
-        MODULE_PATHS.JSEditors,
-        SRC_PATH
-    ], build);
+    return gulp.watch(SRC_PATH, build);
 };

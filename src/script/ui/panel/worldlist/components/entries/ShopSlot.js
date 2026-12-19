@@ -1,17 +1,15 @@
-import {
-    mix
-} from "/emcJS/util/Mixin.js";
-import "/emcJS/ui/icon/LabeledIcon.js";
-import OptionsObserver from "/GameTrackerJS/util/observer/OptionsObserver.js";
-import UIRegistry from "/GameTrackerJS/registry/UIRegistry.js";
-import WorldListElement from "/GameTrackerJS/ui/panel/worldlist/components/abstract/Element.js";
-import AccessTextMarkerMixin from "/GameTrackerJS/ui/panel/worldlist/components/mixin/AccessTextMarkerMixin.js";
-import Language from "/GameTrackerJS/util/Language.js";
-import MetaObserver from "/GameTrackerJS/util/observer/MetaObserver.js";
-import "/GameTrackerJS/ui/panel/worldlist/components/entries/Location.js";
-import ShopItemChoiceDialog from "../../../../dialog/ShopItemChoiceDialog/ShopItemChoiceDialog.js";
+import {mix} from "@emcjs/core/mixin/Mixin.js";
+import "@emcjs/fe/ui/icon/LabeledIcon.js";
+import OptionsObserver from "gametrackerjs/util/observer/OptionsObserver.js";
+import UIRegistry from "gametrackerjs/registry/UIRegistry.js";
+import WorldListElement from "gametrackerjs/ui/panel/worldlist/components/abstract/Element.js";
+import AccessTextMarkerMixin from "gametrackerjs/ui/panel/worldlist/components/mixin/AccessTextMarkerMixin.js";
+import Language from "gametrackerjs/util/Language.js";
+import MetaObserver from "gametrackerjs/util/observer/MetaObserver.js";
+import "gametrackerjs/ui/panel/worldlist/components/entries/Location.js";
+import {shopItemChoiceModal} from "../../../../modal/shopitem/ShopItemChoiceModal.js";
 import ShopSlotContextMenu from "../../../../ctxmenu/ShopSlotContextMenu.js";
-import LogicViewer from "../../../../window/LogicViewer.js";
+import LogicViewerModal from "../../../../modal/LogicViewerModal.js";
 import APHintLocations from "../../../../../resource/APHintLocations.js";
 import TPL from "./ShopSlot.js.html" assert {type: "html"};
 import STYLE from "./ShopSlot.js.css" assert {type: "css"};
@@ -28,11 +26,7 @@ function applyElements(target) {
     textEl.insertAdjacentElement("afterend", itemEl);
 }
 
-const BaseClass = mix(
-    WorldListElement
-).with(
-    AccessTextMarkerMixin
-);
+const BaseClass = mix(WorldListElement).with(AccessTextMarkerMixin);
 
 export default class WorldListShopSlot extends BaseClass {
 
@@ -100,7 +94,7 @@ export default class WorldListShopSlot extends BaseClass {
             const state = this.getState();
             if (state != null) {
                 const title = Language.generateLabel(`location[${this.ref}]`);
-                LogicViewer.show(state.props.logicAccess ?? "", title);
+                LogicViewerModal.show(state.props.logicAccess ?? "", title);
             }
         });
         this.addDefaultContextMenuHandler("hint_ap_location", () => {
@@ -142,12 +136,12 @@ export default class WorldListShopSlot extends BaseClass {
     }
 
     applyDefaultValues() {
-        super.applyDefaultValues("/images/icons/shops.svg");
+        super.applyDefaultValues("/images/icons/shops.png");
         this.#applyItem();
     }
 
     applyStateValues(state) {
-        super.applyStateValues(state, "/images/icons/shops.svg");
+        super.applyStateValues(state, "/images/icons/shops.png");
         this.#applyItem(state.itemData);
     }
 
@@ -163,22 +157,15 @@ export default class WorldListShopSlot extends BaseClass {
         }
     }
 
-    #editItem() {
+    async #editItem() {
         const state = this.getState();
         if (state != null) {
-            const d = new ShopItemChoiceDialog(`location[${this.ref}]`);
-            d.item = state.item;
-            d.price = state.price;
-            d.addEventListener("submit", (result) => {
-                if (result) {
-                    const state = this.getState();
-                    if (state != null) {
-                        state.item = result.item;
-                        state.price = result.price;
-                    }
-                }
-            });
-            d.show();
+            shopItemChoiceModal.caption = `location[${this.ref}]`;
+            const result = await shopItemChoiceModal.show(state.item, state.price);
+            if (result) {
+                state.item = result.item;
+                state.price = result.price;
+            }
         }
     }
 

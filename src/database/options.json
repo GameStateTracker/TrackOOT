@@ -5,7 +5,9 @@
         "default": "logic_rules_glitchless",
         "values": [
             "logic_rules_glitchless",
-            "logic_rules_glitched"
+            "logic_rules_glitched",
+            "logic_rules_ap_glitchless",
+            "logic_rules_ap_glitched"
         ]
     },
     "starting_age": {
@@ -65,6 +67,16 @@
         "type": "check",
         "default": false
     },
+    "scarecrow_behavior": {
+        "category": "options",
+        "type": "choice",
+        "default": "scarecrow_vanilla",
+        "values": [
+            "scarecrow_vanilla",
+            "scarecrow_fast",
+            "scarecrow_free"
+        ]
+    },
     "doors_open_forest": {
         "category": "options",
         "type": "choice",
@@ -85,10 +97,18 @@
             "doors_open_kakariko_open"
         ]
     },
-    "doors_open_temple": {
+    "open_door_of_time": {
         "category": "options",
-        "type": "check",
-        "default": false
+        "type": "choice",
+        "default": "dot_sot",
+        "values": [
+            "dot_open",
+            "dot_sot",
+            "dot_oot_sot",
+            "dot_stones",
+            "dot_stones_sot",
+            "dot_stones_oot_sot"
+        ]
     },
     "doors_open_zora": {
         "category": "options",
@@ -226,6 +246,19 @@
             "dungeons"
         ]
     },
+    "shuffle_empty_pots": {
+        "category": "item_sanity",
+        "type": "check",
+        "default": false,
+        "visible": {
+            "type": "not",
+            "content": {
+                "type": "state",
+                "ref": "shuffle_pots",
+                "value": "off"
+            }
+        }
+    },
     "shuffle_crates": {
         "category": "item_sanity",
         "type": "choice",
@@ -237,10 +270,43 @@
             "dungeons"
         ]
     },
+    "shuffle_empty_crates": {
+        "category": "item_sanity",
+        "type": "check",
+        "default": false,
+        "visible": {
+            "type": "not",
+            "content": {
+                "type": "state",
+                "ref": "shuffle_crates",
+                "value": "off"
+            }
+        }
+    },
     "shuffle_beehives": {
         "category": "item_sanity",
         "type": "check",
         "default": false
+    },
+    "shuffle_wonderitems": {
+        "category": "item_sanity",
+        "type": "check",
+        "default": false
+    },
+    "shuffle_100_skulltula_rupee": {
+        "category": "item_sanity",
+        "type": "check",
+        "default": false
+    },
+    "shuffle_gerudo_fortress_heart_piece": {
+        "category": "item_sanity",
+        "type": "choice",
+        "default": "gf_hp_remove",
+        "values": [
+            "gf_hp_remove",
+            "gf_hp_vanilla",
+            "gf_hp_shuffle"
+        ]
     },
     "shuffle_child_trade": {
         "category": "item_sanity",
@@ -523,6 +589,11 @@
             "shuffle_bosses_all"
         ]
     },
+    "shuffle_ganon_tower": {
+        "category": "entrance_randomizer",
+        "type": "check",
+        "default": false
+    },
     "entrance_shuffle_interior": {
         "category": "entrance_randomizer",
         "type": "choice",
@@ -532,6 +603,11 @@
             "entrance_shuffle_simple",
             "entrance_shuffle_all"
         ]
+    },
+    "shuffle_hideout_entrances": {
+        "category": "entrance_randomizer",
+        "type": "check",
+        "default": false
     },
     "shuffle_grottos": {
         "category": "entrance_randomizer",
@@ -801,6 +877,9 @@
             "skip.dmt_soil_gs",
             "skip.dmt_bombable",
             "skip.trail_gs_lower",
+            "skip.trail_gs_lower_hookshot",
+            "skip.trail_gs_lower_hovers",
+            "skip.trail_gs_lower_bean",
             "skip.dmt_climb_hovers",
             "skip.trail_gs_upper",
             "skip.biggoron_bolero",
@@ -886,6 +965,7 @@
             "skip.gtg_fake_wall",
             "skip.lens_gtg_mq",
             "skip.gtg_mq_with_hookshot",
+            "skip.gtg_mq_without_hookshot",
             "skip.gtg_mq_eye_statue_jumpslash",
             "skip.gtg_mq_maze_right",
             "skip.lens_castle",
@@ -949,6 +1029,7 @@
             "skip.water_north_basement",
             "skip.water_north_basement_ledge_jump",
             "skip.water_bk_jump_dive",
+            "skip.water_boss_key_region",
             "skip.water_central_gs_fw",
             "skip.water_central_gs_irons",
             "skip.water_central_bow",
@@ -1023,5 +1104,10 @@
             "skip.invisible_ocarina_midair"
         ],
         "default": []
+    },
+    "dungeonstate_active_types": {
+        "category": "dungeonstate",
+        "type": "DungeonStateActiveTypes",
+        "value": ""
     }
 }

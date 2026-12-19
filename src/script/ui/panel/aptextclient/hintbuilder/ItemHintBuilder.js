@@ -1,4 +1,4 @@
-import CustomElement from "/emcJS/ui/element/CustomElement.js";
+import CustomElement from "@emcjs/fe/ui/element/CustomElement.js";
 import TPL from "./ItemHintBuilder.js.html" assert {type: "html"};
 import STYLE from "./ItemHintBuilder.js.css" assert {type: "css"};
 
@@ -36,14 +36,6 @@ export default class ItemHintBuilder extends CustomElement {
         super();
         TPL.apply(this.shadowRoot);
         STYLE.apply(this.shadowRoot);
-        /* --- */
-        const hintGroupPickerEl = this.shadowRoot.getElementById("hint-group-picker");
-        hintGroupPickerEl.addEventListener("iconclick", (event) => {
-            const {value} = event;
-            const ev = new Event("hint");
-            ev.value = value;
-            this.dispatchEvent(ev);
-        });
         /* --- */
         const hintItemPickerEl = this.shadowRoot.getElementById("hint-item-picker");
         hintItemPickerEl.addEventListener("iconclick", (event) => {

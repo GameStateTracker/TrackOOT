@@ -2,7 +2,7 @@
  * move to serverside earliest past 2022‑??‑??
  */
 
-import SavestateConverter from "/GameTrackerJS/savestate/SavestateConverter.js";
+import SavestateConverter from "gametrackerjs/savestate/SavestateConverter.js";
 
 const URL = import.meta.url;
 const VER_REGEX = /([0-9]+)\.js$/;
@@ -15,10 +15,15 @@ await import(FORMER_CONVERTER_URL);
 SavestateConverter.register(function(state) {
     state = state ?? {};
 
-    const {exits = {}, ...data} = state.data ?? {};
+    const {
+        exits = {}, ...data
+    } = state.data ?? {};
 
     const res = {
-        data: {...data, exits: {}},
+        data: {
+            ...data,
+            exits: {}
+        },
         options: state.options ?? {},
         filter: state.filter ?? {},
         notes: state.notes ?? "",

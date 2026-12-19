@@ -1,20 +1,15 @@
-// frameworks
-import {
-    deepClone
-} from "/emcJS/util/helper/DeepClone.js";
+import {deepClone} from "@emcjs/core/util/helper/DeepClone.js";
+import {getRegion} from "gametrackerjs/data/resource/WorldResource.js";
+import Logic from "gametrackerjs/util/logic/Logic.js";
+import OptionsObserver from "gametrackerjs/util/observer/OptionsObserver.js";
+import SettingsObserver from "gametrackerjs/util/observer/SettingsObserver.js";
 
-// GameTrackerJS
-import {
-    getRegion
-} from "/GameTrackerJS/data/resource/WorldResource.js";
-import Logic from "/GameTrackerJS/util/logic/Logic.js";
-import OptionsObserver from "/GameTrackerJS/util/observer/OptionsObserver.js";
-import SettingsObserver from "/GameTrackerJS/util/observer/SettingsObserver.js";
-// Track-OOT
-import LogicResource from "/script/resource/LogicResource.js";
-import LogicGlitchedResource from "/script/resource/LogicGlitchedResource.js";
-import LogicStorage from "../../content/logic/storages/LogicStorage.js";
 import LogicGlitchedStorage from "../../content/logic/storages/LogicGlitchedStorage.js";
+import LogicStorage from "../../content/logic/storages/LogicStorage.js";
+import LogicAPGlitchedResource from "../../resource/LogicAPGlitchedResource.js";
+import LogicAPResource from "../../resource/LogicAPResource.js";
+import LogicGlitchedResource from "../../resource/LogicGlitchedResource.js";
+import LogicResource from "../../resource/LogicResource.js";
 
 const logicRuleTypeObserver = new OptionsObserver("logic_rules");
 const useCustomLogicObserver = new SettingsObserver("use_custom_logic");
@@ -53,25 +48,55 @@ export default class CustomLogicUpdater {
     #getLogicData() {
         switch (logicRuleTypeObserver.value) {
             case "logic_rules_glitched": {
-                return LogicGlitchedResource.get() ?? {edges:{}, logic:{}};
+                return LogicGlitchedResource.get() ?? {
+                    edges:{},
+                    logic:{}
+                };
             }
-            case "logic_rules_glitchless":
-            default: {
-                return LogicResource.get() ?? {edges:{}, logic:{}};
+            case "logic_rules_glitchless": {
+                return LogicResource.get() ?? {
+                    edges:{},
+                    logic:{}
+                };
+            }
+            case "logic_rules_ap_glitched": {
+                return LogicAPGlitchedResource.get() ?? {
+                    edges:{},
+                    logic:{}
+                };
+            }
+            case "logic_rules_ap_glitchless": {
+                return LogicAPResource.get() ?? {
+                    edges:{},
+                    logic:{}
+                };
             }
         }
+        return {
+            edges:{},
+            logic:{}
+        };
     }
 
     #getCustomLogicData() {
         switch (logicRuleTypeObserver.value) {
             case "logic_rules_glitched": {
-                return LogicGlitchedStorage.getAll() ?? {edges:{}, logic:{}};
+                return LogicGlitchedStorage.getAll() ?? {
+                    edges:{},
+                    logic:{}
+                };
             }
-            case "logic_rules_glitchless":
-            default: {
-                return LogicStorage.getAll() ?? {edges:{}, logic:{}};
+            case "logic_rules_glitchless": {
+                return LogicStorage.getAll() ?? {
+                    edges:{},
+                    logic:{}
+                };
             }
         }
+        return {
+            edges:{},
+            logic:{}
+        };
     }
 
     #augmentLogic(logic) {
@@ -98,7 +123,25 @@ export default class CustomLogicUpdater {
         } else {
             Logic.setLogic(logic, getRegion());
         }
+        // load collectibles
         Logic.setCollectible("reach_location[master_sword]", "flag[time_travel]");
+        // inject functions
+        Logic.injectFunction("function[has_soul]{child}", () => {
+            console.info("called custom logic \"function[has_soul]{child}\"");
+            return true;
+        });
+        Logic.injectFunction("function[has_soul]{adult}", () => {
+            console.info("called custom logic \"function[has_soul]{adult}\"");
+            return true;
+        });
+        Logic.injectFunction("function[can_live_dmg]{child}", () => {
+            console.info("called custom logic \"function[can_live_dmg]{child}\"");
+            return true;
+        });
+        Logic.injectFunction("function[can_live_dmg]{adult}", () => {
+            console.info("called custom logic \"function[can_live_dmg]{adult}\"");
+            return true;
+        });
     }
 
 }

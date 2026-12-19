@@ -1,24 +1,20 @@
-// frameworks
-import ObservableStorageObserver from "/emcJS/util/observer/data/storage/ObservableStorageObserver.js";
-
-// GameTrackerJS
-import Savestate from "/GameTrackerJS/savestate/Savestate.js";
-import DataState from "/GameTrackerJS/state/DataState.js";
-// Track-OOT
+import BufferedStorageObserver from "@emcjs/core/util/observer/data/storage/BufferedStorageObserver.js";
+import EntityState from "@emcjs/core/data/state/entity/EntityState.js";
+import Savestate from "gametrackerjs/savestate/Savestate.js";
 import "../../util/registerStorages.js";
 
 const STORAGES = {songNotes: Savestate.getStorage("songNotes")};
 
 const NOTES = new WeakMap();
 
-export default class DefaultSongState extends DataState {
+export default class DefaultSongState extends EntityState {
 
     constructor(ref, props) {
         super(ref, props);
 
         /* VALUES */
         if (props.editable) {
-            const songNotesObserver = new ObservableStorageObserver(STORAGES.songNotes, ref);
+            const songNotesObserver = new BufferedStorageObserver(STORAGES.songNotes, ref);
             NOTES.set(this, songNotesObserver.value);
             songNotesObserver.onChange((event) => {
                 this.notes = event.value;

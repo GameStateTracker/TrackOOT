@@ -1,5 +1,5 @@
-import LogicCaller from "/GameTrackerJS/util/logic/LogicCaller.js";
-import MetaObserver from "/GameTrackerJS/util/observer/MetaObserver.js";
+import LogicCaller from "gametrackerjs/util/logic/LogicCaller.js";
+import MetaObserver from "gametrackerjs/util/observer/MetaObserver.js";
 
 const archipelagoActiveObserver = new MetaObserver("archipelago");
 
@@ -37,6 +37,20 @@ function augment(cache) {
                 cache.setAugmented("option[doors_open_forest]", "doors_open_forest_deku");
             } else {
                 cache.deleteAugmented("option[doors_open_forest]");
+            }
+        } else {
+            cache.deleteAugmented("option[doors_open_forest]");
+        }
+    }
+    // selected adult trade item
+    const adultTradeShuffle = cache.get("option[adult_trade_shuffle]");
+    const adultTradeStart = cache.get("option[trade_sequence_start_item]");
+    if (!adultTradeShuffle && adultTradeStart?.length) {
+        for (const tradeItem of adultTradeStart) {
+            const collectedTradeItem = cache.get(tradeItem);
+            if (collectedTradeItem) {
+                cache.setAugmented("randomized[selected_adult_trade_item]", tradeItem);
+                break;
             }
         }
     }

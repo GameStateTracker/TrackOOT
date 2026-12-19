@@ -25,7 +25,14 @@ const browserGlobals = {
 delete browserGlobals["AudioWorkletGlobalScope "];
 
 export default defineConfig([
-    globalIgnores(["**/node_modules", "**/.idea", "**/.vscode", "dev", "prod"]),
+    globalIgnores([
+        "**/node_modules",
+        "**/.idea",
+        "**/.vscode",
+        "dev",
+        "prod",
+        "**/gulpfile.js"
+    ]),
     {
         extends: compat.extends("eslint:recommended"),
 
@@ -51,6 +58,7 @@ export default defineConfig([
         },
         plugins: {"@stylistic": stylistic},
         rules: {
+            "max-statements-per-line": ["error", {"max": 1}],
             "no-unused-expressions": "error",
             "no-unused-private-class-members": "error",
             "no-var": "error",
@@ -91,7 +99,7 @@ export default defineConfig([
                 asyncArrow: "always"
             }],
 
-            "@stylistic/function-paren-newline": ["error", {minItems: 6}],
+            "@stylistic/function-paren-newline": ["error", "multiline"],
 
             "@stylistic/function-call-spacing": ["error", "never"],
 
@@ -145,6 +153,7 @@ export default defineConfig([
 
             "lines-between-class-members": ["error", "always"],
             semi: ["error", "always"],
+            "no-extra-semi": ["error"],
 
             "padded-blocks": ["error", {
                 blocks: "never",

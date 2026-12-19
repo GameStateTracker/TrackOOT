@@ -1,11 +1,7 @@
-// frameworks
-import ObservableStorageObserver from "/emcJS/util/observer/data/storage/ObservableStorageObserver.js";
-
-// GameTrackerJS
-import Savestate from "/GameTrackerJS/savestate/Savestate.js";
-import AreaStateManager from "/GameTrackerJS/statemanager/world/area/AreaStateManager.js";
-import DataState from "/GameTrackerJS/state/DataState.js";
-// Track-OOT
+import BufferedStorageObserver from "@emcjs/core/util/observer/data/storage/BufferedStorageObserver.js";
+import EntityState from "@emcjs/core/data/state/entity/EntityState.js";
+import Savestate from "gametrackerjs/savestate/Savestate.js";
+import AreaStateManager from "gametrackerjs/statemanager/world/area/AreaStateManager.js";
 import "../StateTypesLoader.js";
 import "../../util/registerStorages.js";
 
@@ -14,7 +10,7 @@ const STORAGES = {dungeonRewards: Savestate.getStorage("dungeonRewards")};
 const AREA = new WeakMap();
 const REWARD = new WeakMap();
 
-export default class DefaultDungeonState extends DataState {
+export default class DefaultDungeonState extends EntityState {
 
     constructor(ref, props) {
         super(ref, props);
@@ -30,7 +26,7 @@ export default class DefaultDungeonState extends DataState {
             });
         }
 
-        const dungeonRewardsObserver = new ObservableStorageObserver(STORAGES.dungeonRewards, ref);
+        const dungeonRewardsObserver = new BufferedStorageObserver(STORAGES.dungeonRewards, ref);
         REWARD.set(this, dungeonRewardsObserver.value);
         dungeonRewardsObserver.onChange((event) => {
             this.reward = event.value;

@@ -1,30 +1,19 @@
-// frameworks
-import ObservableStorageObserver from "/emcJS/util/observer/data/storage/ObservableStorageObserver.js";
-import {
-    mix
-} from "/emcJS/util/Mixin.js";
-import Savestate from "/GameTrackerJS/savestate/Savestate.js";
-import ItemStateManager from "/GameTrackerJS/statemanager/item/ItemStateManager.js";
-import DataState from "/GameTrackerJS/state/DataState.js";
-import StateVisibilityMixin from "/GameTrackerJS/state/mixins/StateVisibilityMixin.js";
-import {
-    parseSafeRange
-} from "/GameTrackerJS/util/helper/ItemHelper.js";
-import OptionsObserver from "/GameTrackerJS/util/observer/OptionsObserver.js";
-import {
-    AP_STORAGES
-} from "../../util/archipelago/storage/RegisterAPStorage.js";
+import BufferedStorageObserver from "@emcjs/core/util/observer/data/storage/BufferedStorageObserver.js";
+import EntityState from "@emcjs/core/data/state/entity/EntityState.js";
+import {mix} from "@emcjs/core/mixin/Mixin.js";
+import Savestate from "gametrackerjs/savestate/Savestate.js";
+import ItemStateManager from "gametrackerjs/statemanager/item/ItemStateManager.js";
+import StateVisibilityMixin from "gametrackerjs/state/mixins/StateVisibilityMixin.js";
+import {parseSafeRange} from "gametrackerjs/util/helper/ItemHelper.js";
+import OptionsObserver from "gametrackerjs/util/observer/OptionsObserver.js";
+import {AP_STORAGES} from "../../util/archipelago/storage/RegisterAPStorage.js";
 
 const STORAGES = {
     items: Savestate.getStorage("items"),
     startItems: Savestate.getStorage("startItems")
 };
 
-const BaseClass = mix(
-    DataState
-).with(
-    StateVisibilityMixin
-);
+const BaseClass = mix(EntityState).with(StateVisibilityMixin);
 
 export default class DefaultAPItemState extends BaseClass {
 
@@ -98,19 +87,19 @@ export default class DefaultAPItemState extends BaseClass {
         }
 
         /* VALUES */
-        const startItemsObserver = new ObservableStorageObserver(STORAGES.startItems, ref);
+        const startItemsObserver = new BufferedStorageObserver(STORAGES.startItems, ref);
         this.#start = parseSafeRange(startItemsObserver.value, 0);
         startItemsObserver.onChange((event) => {
             this.#setStart(event.value ?? 0);
         });
 
-        const apItemsObserver = new ObservableStorageObserver(AP_STORAGES.items, ref);
+        const apItemsObserver = new BufferedStorageObserver(AP_STORAGES.items, ref);
         this.#apValue = this.#restrictAPValue(apItemsObserver.value);
         apItemsObserver.onChange((event) => {
             this.setAPValue(event.value ?? 0);
         });
 
-        const itemsObserver = new ObservableStorageObserver(STORAGES.items, ref);
+        const itemsObserver = new BufferedStorageObserver(STORAGES.items, ref);
         this.#value = this.#restrictValue(itemsObserver.value);
         itemsObserver.onChange((event) => {
             this.setValue(event.value ?? 0);
@@ -281,4 +270,4 @@ export default class DefaultAPItemState extends BaseClass {
 
 }
 
-ItemStateManager.setDefaultState(DefaultAPItemState);
+ItemStateManager.setDefaultStateClass(DefaultAPItemState);

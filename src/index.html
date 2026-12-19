@@ -8,6 +8,8 @@
     <meta name="robots" content="nofollow">
     <meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=no">
     <meta name="theme-color" content="#cb9c3d">
+    <meta name="color-scheme" content="dark">
+    <script type="importmap"></script>
     <link rel="icon" type="image/png" sizes="192x192" href="/images/favicons/default_192.png">
     <link rel="icon" type="image/png" sizes="96x96" href="/images/favicons/default_96.png">
     <link rel="icon" type="image/png" sizes="32x32" href="/images/favicons/default_32.png">
@@ -15,7 +17,8 @@
     <link rel="icon" type="image/svg+xml" href="/images/logo.svg" sizes="any">
     <link rel="apple-touch-icon" href="/images/favicons/default_192.png">
     <link rel="manifest" href="/manifest.json">
-    <script src="/emcJS/polyfills/contextmenuEvent.polyfill.js"></script>
+    <link rel="stylesheet" type="text/css" href="/style/index.css">
+    <script src="/_libs/emcjs/fe/polyfills/contextmenuEvent.polyfill.js"></script>
     <script type="module" src="/script/StateRecovery.js"></script>
     <script>
         window.addEventListener('contextmenu', function () {
@@ -29,14 +32,28 @@
                 alert("StateRecovery is currently not registered.\nPlease try again in a few seconds.\n\nIf this does still not work after some time, please report it as a bug.");
             }
         }
+        if ("serviceWorker" in navigator) {
+            const NOSW = (new URL(location.href)).searchParams.get("nosw") !== null;
+            if (NOSW) {
+                navigator.serviceWorker.getRegistration("/sw.js").then((cacheControl) => {
+                    if (cacheControl != null) {
+                        cacheControl.unregister();
+                    }
+                });
+            }
+        }
     </script>
-    <script nomodule defer>
-        const spl = document.getElementById("splash").querySelector('.loading');
-        spl.innerHTML = `
-                This website uses ECMAScript modules.<br>
-                Your Browser does not support them.<br>
-                Please use a compatible Browser like Chrome, Edge (Blink), Firefox or Safari.
-            `;
+    <script nomodule>
+        document.addEventListener("readystatechange", (event) => {
+            if (document.readyState === "interactive") {
+                const infoEl = document.getElementById("loading-info");
+                infoEl.innerHTML = `
+                        This website uses ECMAScript modules.<br>
+                        Your Browser does not support them.<br>
+                        Please use a compatible Browser like Chrome, Edge, Firefox or Safari.
+                    `;
+            }
+        });
     </script>
     <script type="module" src="/index.js"></script>
     <style>
@@ -92,7 +109,7 @@
             text-align: center;
         }
 
-        .button {
+        #splash .button {
             display: inline-block;
             padding: 5px;
             margin: 5px;
@@ -105,11 +122,11 @@
             text-transform: uppercase;
         }
 
-        .button:hover {
+        #splash .button:hover {
             background-color: #e7be6b;
         }
 
-        .out-links {
+        #splash .out-links {
             position: absolute;
             display: flex;
             justify-content: flex-end;
@@ -119,28 +136,44 @@
             background: #cb9c3d;
         }
 
-        .out-links .out-link {
+        #splash .out-links .out-link {
             margin: 5px;
+            padding: 4px;
             border: solid 2px black;
         }
 
-        .out-links .out-link:hover {
+        #splash .out-links .out-link:hover {
             background: #00000055;
         }
 
-        .out-links .out-link .out-link-image {
-            width: 17.5vmin;
-            height: 5.6vmin;
+        #splash .out-links .out-link .out-link-image {
+            height: 4vmin;
+        }
+
+        #splash .noai-image {
+            position: absolute;
+            top: 20px;
+            left: 20px;
+            max-width: 30dvw;
         }
 
         @media (max-width: 500px) {
-            .out-links .out-link .out-link-image {
+            #splash .out-links .out-link .out-link-image {
                 width: 35vmin;
                 height: 11.2vmin;
             }
 
-            #git-link {
+            #splash #git-link {
                 display: none;
+            }
+
+            #splash .noai-image {
+                position: relative;
+                top: auto;
+                left: auto;
+                right: auto;
+                max-width: 50dvw;
+                margin-top: 50px;
             }
         }
     </style>
@@ -150,13 +183,13 @@
     <div id="splash">
         <div class="out-links">
             <a id="patreon-link" class="out-link" href="https://www.patreon.com/zidargs" target="_BLANK">
-                <img class="out-link-image" src="/images/patreon.svg">
+                <img class="out-link-image" src="/images/third_party/icon_text/patreon.svg">
             </a>
             <a id="discord-link" class="out-link" href="https://discord.gg/wgFVtuv" target="_BLANK">
-                <img class="out-link-image" src="/images/discord.svg">
+                <img class="out-link-image" src="/images/third_party/icon_text/discord.svg">
             </a>
-            <a id="git-link" class="out-link" href="https://bitbucket.org/zidargs/track-oot" target="_BLANK">
-                <img class="out-link-image" src="/images/git.svg">
+            <a id="git-link" class="out-link" href="https://github.com/GameStateTracker/Track-OOT" target="_BLANK">
+                <img class="out-link-image" src="/images/third_party/icon_text/git.svg">
             </a>
         </div>
         <img class="splash-image" src="/images/logo.svg">
@@ -192,6 +225,7 @@
                 <button id="emergency-download" class="button" onclick="emergencyDLStates()">DOWNLOAD STATES</button>
             </div>
         </div>
+        <img class="noai-image" src="/images/noai.png">
     </div>
 </body>
 

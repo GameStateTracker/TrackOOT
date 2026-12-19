@@ -2,7 +2,7 @@
  * move to serverside earliest past 2022‑06‑27
  */
 
-import SavestateConverter from "/GameTrackerJS/savestate/SavestateConverter.js";
+import SavestateConverter from "gametrackerjs/savestate/SavestateConverter.js";
 
 const URL = import.meta.url;
 const VER_REGEX = /([0-9]+)\.js$/;
@@ -33,7 +33,11 @@ SavestateConverter.register(function(state) {
         dungeontype[translation[i] ?? i] = translation[state.extra.dungeontype[i]] ?? state.extra.dungeontype[i];
     }
     // collect data
-    res.extra = {...state.extra, dungeonreward, dungeontype};
+    res.extra = {
+        ...state.extra,
+        dungeonreward,
+        dungeontype
+    };
     return res;
 });
 

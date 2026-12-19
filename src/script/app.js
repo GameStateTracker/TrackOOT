@@ -3,50 +3,45 @@
  */
 
 // frameworks
-import GlobalContext from "/emcJS/data/storage/global/GlobalContext.js";
-import Logger from "/emcJS/util/log/Logger.js";
-import BusyIndicatorManager from "/emcJS/util/BusyIndicatorManager.js";
-import "/emcJS/ui/Page.js";
-import "/emcJS/ui/Paging.js";
-import "/emcJS/ui/LogScreen.js";
-import "/emcJS/ui/icon/Icon.js";
-import "/emcJS/ui/layout/Layout.js";
+import Logger from "@emcjs/core/util/log/Logger.js";
+import BusyIndicatorManager from "@emcjs/fe/util/busy/BusyIndicatorManager.js";
+import modalRegistry from "@emcjs/fe/registry/ModalRegistry.js";
+import "@emcjs/fe/ui/Page.js";
+import "@emcjs/fe/ui/Paging.js";
+import "@emcjs/fe/ui/LogScreen.js";
+import "@emcjs/fe/ui/icon/Icon.js";
+import "@emcjs/fe/ui/layout/Layout.js";
 
 // GameTrackerJS
-import VersionData from "/GameTrackerJS/data/VersionData.js";
-import LoadingMessageHandler from "/GameTrackerJS/util/LoadingMessageHandler.js";
-import Language from "/GameTrackerJS/util/Language.js";
-import Savestate from "/GameTrackerJS/savestate/Savestate.js";
-import SavestateHandler from "/GameTrackerJS/savestate/SavestateHandler.js";
-import SettingsStorage from "/GameTrackerJS/storage/SettingsStorage.js";
-import EntranceBindingHandler from "/GameTrackerJS/util/handler/EntranceBindingHandler.js";
-import MetaObserver from "/GameTrackerJS/util/observer/MetaObserver.js";
-import "/GameTrackerJS/savestate/AutosaveHandler.js";
-import "/GameTrackerJS/util/sync/StorageSyncMaster.js";
-import "/GameTrackerJS/util/handler/ExitBindingHandler.js";
-import "/GameTrackerJS/util/logic/LogicCaller.js";
-import "/GameTrackerJS/ui/TextEditor.js";
-import "/GameTrackerJS/ui/layout/ViewChoice.js";
-import "/GameTrackerJS/ui/LocationState.js";
+import VersionData from "gametrackerjs/data/VersionData.js";
+import LoadingMessageHandler from "gametrackerjs/util/LoadingMessageHandler.js";
+import Language from "gametrackerjs/util/Language.js";
+import Savestate from "gametrackerjs/savestate/Savestate.js";
+import SavestateHandler from "gametrackerjs/savestate/SavestateHandler.js";
+import SettingsStorage from "gametrackerjs/storage/SettingsStorage.js";
+import EntranceBindingHandler from "gametrackerjs/util/handler/EntranceBindingHandler.js";
+import MetaObserver from "gametrackerjs/util/observer/MetaObserver.js";
+import "gametrackerjs/savestate/AutosaveHandler.js";
+import "gametrackerjs/util/sync/DataSyncController.js";
+import "gametrackerjs/util/handler/ExitBindingHandler.js";
+import "gametrackerjs/util/logic/LogicCaller.js";
+import "gametrackerjs/ui/TextEditor.js";
+import "gametrackerjs/ui/layout/ViewChoice.js";
+import "gametrackerjs/ui/LocationState.js";
 // Track-OOT
-import "/script/content/index.js";
-import "/script/content/Tracker.js";
-import "/script/content/EditorContainer.js";
-import "/script/savestateConverter/StateConverter.js";
-import ArchipelagoController from "/script/util/archipelago/ArchipelagoController.js";
+import "./content/index.js";
+import "./content/Tracker.js";
+import "./content/EditorContainer.js";
+import "./savestateConverter/StateConverter.js";
+import ArchipelagoController from "./util/archipelago/ArchipelagoController.js";
 import CustomLogicUpdater from "./util/logic/CustomLogicUpdater.js";
-import "/script/util/logic/AugmentationLoader.js";
-import "/script/util/A11y.js";
-import TrackerSettingsWindow from "/script/ui/window/TrackerSettingsWindow.js";
-import RomOptionsWindow from "/script/ui/window/RomOptionsWindow.js";
-import NewGameWindow from "/script/ui/window/NewGameWindow.js";
-import SpoilerLogWindow from "/script/ui/window/SpoilerLogWindow.js";
-import ClearDataWindow from "/script/ui/window/ClearDataWindow.js";
-import "/script/ui/LayoutContainer.js";
-import "/script/ui/multiplayer/Multiplayer.js";
-import APWindow from "./ui/window/APWindow.js";
-import Logic from "/GameTrackerJS/util/logic/Logic.js";
-import OptionsObserver from "/GameTrackerJS/util/observer/OptionsObserver.js";
+import "./util/logic/AugmentationLoader.js";
+import "./util/A11y.js";
+import "./ui/LayoutContainer.js";
+import "./ui/panel/multiplayer/Multiplayer.js";
+import Logic from "gametrackerjs/util/logic/Logic.js";
+import OptionsObserver from "gametrackerjs/util/observer/OptionsObserver.js";
+import {initModals} from "./registry/ModalRegistry.js";
 
 Logic.suspended = true;
 
@@ -57,10 +52,6 @@ function updateLoadingMessage(msg = "loading...") {
 }
 
 LoadingMessageHandler.registerCallback(updateLoadingMessage);
-
-window.onbeforeunload = function() {
-    return "Are you sure you want to close the tracker?\nUnsafed progress will be lost.";
-};
 
 // mixed entrances
 {
@@ -89,7 +80,7 @@ try {
         const logPanel = document.createElement("gt-viewchoice-panel");
         logPanel.slot = "log";
         logPanel.label = "Logger";
-        logPanel.icon = "/images/icons/log.svg";
+        logPanel.icon = "/images/icons/log.png";
         logPanel.style.overflow = "hidden";
         const logScreen = document.createElement("emc-logscreen");
         logScreen.title = "Logger";
@@ -116,16 +107,16 @@ try {
     });
     // main-content viewchoice
     const viewchoiceEl = document.getElementById("main-content");
-    viewchoiceEl.setTab("tracker", "Item & Map Tracker", "/images/icons/tracker.svg");
-    viewchoiceEl.setTab("locationlist", "Locationlist", "/images/icons/locationlist.svg");
-    viewchoiceEl.setTab("maps", "Maps", "/images/icons/area.svg");
-    viewchoiceEl.setTab("shops", "Shops", "/images/icons/shops.svg");
-    viewchoiceEl.setTab("dungeonstate", "Dungeonstate", "/images/icons/dungeonstate.svg");
-    viewchoiceEl.setTab("exits", "Exits", "/images/icons/entrance.svg");
-    viewchoiceEl.setTab("songs", "Songs", "/images/icons/songs.svg");
-    viewchoiceEl.setTab("multi", "Multiplayer", "/images/icons/multi.svg");
-    viewchoiceEl.setTab("notes", "Notes", "/images/icons/notes.svg");
-    viewchoiceEl.setTab("ap", "Archipelago", "/images/icons/ap.svg");
+    viewchoiceEl.setTab("tracker", "Item & Map Tracker", "/images/icons/tracker.png");
+    viewchoiceEl.setTab("locationlist", "Locationlist", "/images/icons/locationlist.png");
+    viewchoiceEl.setTab("maps", "Maps", "/images/icons/area.png");
+    viewchoiceEl.setTab("shops", "Shops", "/images/icons/shops.png");
+    viewchoiceEl.setTab("dungeonstate", "Dungeonstate", "/images/icons/dungeonstate.png");
+    viewchoiceEl.setTab("exits", "Exits", "/images/icons/entrance.png");
+    viewchoiceEl.setTab("songs", "Songs", "/images/icons/songs.png");
+    viewchoiceEl.setTab("multi", "Multiplayer", "/images/icons/multi.png");
+    viewchoiceEl.setTab("notes", "Notes", "/images/icons/notes.png");
+    viewchoiceEl.setTab("ap", "Archipelago", "/images/third_party/icon/ap.svg");
 
     // AP state tab handling
     const archipelagoActiveObserver = new MetaObserver("archipelago");
@@ -142,16 +133,7 @@ try {
     window.ArchipelagoController = ArchipelagoController;
 
     updateLoadingMessage("initialize settings...");
-    // windows
-    {
-        GlobalContext.set("TrackerSettingsWindow", new TrackerSettingsWindow());
-        GlobalContext.set("RomOptionsWindow", new RomOptionsWindow());
-        GlobalContext.set("SpoilerLogWindow", new SpoilerLogWindow());
-        GlobalContext.set("ArchipelagoWindow", new APWindow());
-        GlobalContext.set("ClearDataWindow", new ClearDataWindow());
-        const newGameWindow = new NewGameWindow();
-        GlobalContext.set("NewGameWindow", newGameWindow);
-    }
+    initModals();
 
     updateLoadingMessage("update logic...");
     new CustomLogicUpdater();
@@ -169,13 +151,14 @@ try {
             Savestate.setMeta("init_window_shown", true);
             const showInitWindow = SettingsStorage.get("show_state_init_window");
             if (showInitWindow) {
-                const newGameWindow = GlobalContext.get("NewGameWindow");
-                if (newGameWindow) {
-                    newGameWindow.show();
-                }
+                modalRegistry.show("NewGame");
             }
         }
     });
+
+    window.loadTestState = () => {
+        modalRegistry.show("LoadTestState");
+    };
 } catch (err) {
     console.error(err);
     updateLoadingMessage(err.message.replace(/\n/g, "<br>"));

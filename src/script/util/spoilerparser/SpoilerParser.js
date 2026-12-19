@@ -1,13 +1,13 @@
 // frameworks
-import Dialog from "/emcJS/ui/overlay/window/Dialog.js";
-import BusyIndicatorManager from "/emcJS/util/BusyIndicatorManager.js";
+import ModalDialog from "@emcjs/fe/ui/modal/ModalDialog.js";
+import BusyIndicatorManager from "@emcjs/fe/util/busy/BusyIndicatorManager.js";
 
 // GameTrackerJS
-import VersionData from "/GameTrackerJS/data/VersionData.js";
-import SettingsStorage from "/GameTrackerJS/storage/SettingsStorage.js";
+import VersionData from "gametrackerjs/data/VersionData.js";
+import SettingsStorage from "gametrackerjs/storage/SettingsStorage.js";
 
 // Track-OOT
-import OptionsTransResource from "/script/resource/OptionsTransResource.js";
+import OptionsTransResource from "../../resource/OptionsTransResource.js";
 import parseSettings from "./parseSettings.js";
 import parseStartingInventory from "./parseStartingInventory.js";
 import parseItemLocations from "./parseItemLocations.js";
@@ -85,7 +85,7 @@ class SpoilerParser {
         }
         if (versionType == "unknown") {
             await BusyIndicatorManager.unbusy();
-            const cont = await Dialog.confirm("Unknown Spoiler log version", "The file you loaded might not be a valid OOTR Spoiler log.<br>This could break the Tracker.<br>Do you want to continue loading the file?");
+            const cont = await ModalDialog.confirm("Unknown Spoiler log version", "The file you loaded might not be a valid OOTR Spoiler log.<br>This could break the Tracker.<br>Do you want to continue loading the file?");
             await BusyIndicatorManager.busy();
             if (!cont) {
                 return;

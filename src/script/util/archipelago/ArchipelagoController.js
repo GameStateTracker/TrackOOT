@@ -1,35 +1,31 @@
-import Dialog from "/emcJS/ui/overlay/window/Dialog.js";
-import Toast from "/emcJS/ui/overlay/message/Toast.js";
-import SavestateHandler from "/GameTrackerJS/savestate/SavestateHandler.js";
-import Savestate from "/GameTrackerJS/savestate/Savestate.js";
-import WorldResource from "/GameTrackerJS/data/resource/WorldResource.js";
-import Client from "/ArchipelagoJS/Client.js";
-import {
-    COMMON_TAGS
-} from "/ArchipelagoJS/consts/CommonTags.js";
-import {
-    ITEMS_HANDLING_FLAGS
-} from "/ArchipelagoJS/consts/ItemsHandlingFlags.js";
-import {
-    CONNECTION_STATUS
-} from "/ArchipelagoJS/consts/ConnectionStatus.js";
+import ToastPosition from "@emcjs/fe/enum/toast/ToastPosition.js";
+import ModalDialog from "@emcjs/fe/ui/modal/ModalDialog.js";
+import Toast from "@emcjs/fe/util/toast/Toast.js";
+import Client from "archipelagojs/Client.js";
 import {
     CLIENT_PACKET_TYPE,
     SERVER_PACKET_TYPE
-} from "/ArchipelagoJS/consts/CommandPacketType.js";
-import {
-    AP_STORAGES
-} from "./storage/RegisterAPStorage.js";
+} from "archipelagojs/consts/CommandPacketType.js";
+import {COMMON_TAGS} from "archipelagojs/consts/CommonTags.js";
+import {CONNECTION_STATUS} from "archipelagojs/consts/ConnectionStatus.js";
+import {ITEMS_HANDLING_FLAGS} from "archipelagojs/consts/ItemsHandlingFlags.js";
+import WorldResource from "gametrackerjs/data/resource/WorldResource.js";
+import Savestate from "gametrackerjs/savestate/Savestate.js";
+import SavestateHandler from "gametrackerjs/savestate/SavestateHandler.js";
+
+import APHintLocations from "../../resource/APHintLocations.js";
 import {
     translateItem,
     translateLocation
 } from "./APNameTranslator.js";
-import {
-    translateAPSettings
-} from "./APSettingsTranslator.js";
-import APHintLocations from "../../resource/APHintLocations.js";
+import {translateAPSettings} from "./APSettingsTranslator.js";
+import {AP_STORAGES} from "./storage/RegisterAPStorage.js";
 
-const LOCALHOST_ALIASES = ["localhost", "127.0.0.1"];
+const AP_VERSION = {
+    major: 0,
+    minor: 6,
+    build: 8
+};
 const GAME_NAME = "Ocarina of Time";
 const BOUNCE_PERIOD_TIME = 120; // seconds
 const BOUNCE_TIMEOUT_TIME = 1; // seconds
@@ -121,19 +117,28 @@ class ArchipelagoController extends EventTarget {
         return this.#neededHintPoints;
     }
 
-    connect(apHostname, apPort, apSlotName, apPassword, syncSettings = false) {
+    connect(options) {
+        const {
+            hostname,
+            port,
+            slotName,
+            password,
+            syncSettings = false,
+            protocol
+        } = options;
+
         if (this.#client.status === CONNECTION_STATUS.DISCONNECTED) {
-            const isLocalhost = LOCALHOST_ALIASES.includes(apHostname);
             const connectionInfo = {
-                protocol: isLocalhost ? "ws" : "wss",
-                hostname: apHostname,
-                port: apPort,
+                protocol,
+                hostname,
+                port,
                 game: GAME_NAME,
-                name: apSlotName,
-                password: apPassword,
+                name: slotName,
+                password,
                 items_handling: ITEMS_HANDLING_FLAGS.REMOTE_ALL,
                 slot_data: true,
-                tags: [COMMON_TAGS.TRACKER]
+                tags: [COMMON_TAGS.TRACKER],
+                version: AP_VERSION
             };
 
             this.#syncSettings = syncSettings;
@@ -172,7 +177,7 @@ class ArchipelagoController extends EventTarget {
 
             return this.#client.connect(connectionInfo);
         }
-        return Promise.reject("Already connected or in conencting state");
+        return Promise.reject("Already connected or in connencting state");
     }
 
     disconnect() {
@@ -201,11 +206,16 @@ class ArchipelagoController extends EventTarget {
     #onConnectedEvent(event) {
         const {data} = event;
         const [packet] = data;
-        const {slot, team, checked_locations, slot_data, hint_points, missing_locations} = packet;
+        const {
+            slot, team, checked_locations, slot_data, hint_points, missing_locations
+        } = packet;
 
         this.#slotId = slot;
         this.#teamId = team;
-        Toast.success("You are now connected to Archipelago");
+        Toast.success({
+            text: "You are now connected to Archipelago",
+            position: ToastPosition.BOTTOM_CENTER
+        });
         this.#resetTimeout();
 
         const translatedCheckedLocations = this.#translateLocations(checked_locations);
@@ -223,7 +233,7 @@ class ArchipelagoController extends EventTarget {
                     console.warn("errors converting data:", errors);
                 }
             } else {
-                Dialog.alert("No slot data found!", "Your game has not send any slot data.");
+                ModalDialog.alert("No slot data found!", "Your game has not send any slot data.");
             }
         }
 
@@ -245,7 +255,7 @@ class ArchipelagoController extends EventTarget {
     #onDisonnectedEvent() {
         clearTimeout(this.#connectionTimeout);
         clearTimeout(this.#periodTimer);
-        Dialog.alert("AP Connection Lost", "The connection to Archipelago has been lost");
+        ModalDialog.alert("AP Connection Lost", "The connection to Archipelago has been lost");
 
         const ev = new Event("disconnected");
         this.dispatchEvent(ev);
@@ -254,7 +264,10 @@ class ArchipelagoController extends EventTarget {
     #onClosedEvent() {
         clearTimeout(this.#connectionTimeout);
         clearTimeout(this.#periodTimer);
-        Toast.warn("You are no longer connected to Archipelago");
+        Toast.warn({
+            text: "You are no longer connected to Archipelago",
+            position: ToastPosition.BOTTOM_CENTER
+        });
 
         const ev = new Event("disconnected");
         this.dispatchEvent(ev);
@@ -263,7 +276,9 @@ class ArchipelagoController extends EventTarget {
     #onRecievedItemsEvent(dataPacket) {
         const {data} = dataPacket;
         const [packet] = data;
-        const {index, items} = packet;
+        const {
+            index, items
+        } = packet;
 
         if (index === 0) {
             const translatedItems = this.#translateItems(items);
@@ -282,7 +297,9 @@ class ArchipelagoController extends EventTarget {
     #onRoomUpdate(dataPacket) {
         const {data} = dataPacket;
         const [packet] = data;
-        const {checked_locations, hint_points, hint_cost} = packet;
+        const {
+            checked_locations, hint_points, hint_cost
+        } = packet;
 
         if (checked_locations != null) {
             const translatedCheckedLocations = this.#translateLocations(checked_locations);
@@ -335,7 +352,10 @@ class ArchipelagoController extends EventTarget {
         clearTimeout(this.#connectionTimeout);
         clearTimeout(this.#periodTimer);
         this.#periodTimer = setTimeout(() => {
-            this.#client.send({cmd: CLIENT_PACKET_TYPE.BOUNCE, slots: [this.#slotId]});
+            this.#client.send({
+                cmd: CLIENT_PACKET_TYPE.BOUNCE,
+                slots: [this.#slotId]
+            });
             this.#connectionTimeout = setTimeout(() => {
                 this.#client.purgeConnection();
                 this.#itemIndex = -1;
@@ -368,7 +388,7 @@ class ArchipelagoController extends EventTarget {
             }
         }
         if (unknownLocations.length) {
-            Dialog.error("Unknown AP Locations", "Some locations could not be translated", unknownLocations);
+            ModalDialog.error("Unknown AP Locations", "Some locations could not be translated", unknownLocations);
         }
         return resLocations;
     }
@@ -387,7 +407,9 @@ class ArchipelagoController extends EventTarget {
                         const value = initialItems[itemTranslation] ?? resultItems[itemTranslation] ?? 0;
                         resultItems[itemTranslation] = value + 1;
                     } else {
-                        const {ref, amount} = itemTranslation;
+                        const {
+                            ref, amount
+                        } = itemTranslation;
                         if (typeof ref === "string") {
                             const value = initialItems[ref] ?? resultItems[ref] ?? 0;
                             resultItems[ref] = value + amount;
@@ -399,7 +421,7 @@ class ArchipelagoController extends EventTarget {
             }
         }
         if (unknownItems.length) {
-            Dialog.error("Unknown AP Items", "Some items could not be translated", unknownItems);
+            ModalDialog.error("Unknown AP Items", "Some items could not be translated", unknownItems);
         }
         return resultItems;
     }
@@ -409,9 +431,7 @@ class ArchipelagoController extends EventTarget {
         const [packet, message] = data;
         const ev = new Event("message");
         ev.message = message;
-        ev.data = {
-            ...packet
-        };
+        ev.data = {...packet};
         this.dispatchEvent(ev);
     }
 
@@ -433,6 +453,18 @@ class ArchipelagoController extends EventTarget {
 
     getItemName(playerId, itemId) {
         return this.#client.items.name(playerId, itemId);
+    }
+
+    updateHintStatus(findingPlayerId, locationId, statusId) {
+        const msg = {
+            cmd: CLIENT_PACKET_TYPE.UPDATE_HINT,
+            player: findingPlayerId,
+            location: locationId
+        };
+        if (statusId != null) {
+            msg.status = statusId;
+        }
+        this.#client.send(msg);
     }
 
 }

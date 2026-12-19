@@ -1,14 +1,16 @@
-import CSSTemplate from "/emcJS/util/html/template/CSSTemplate.js";
-import Panel from "/emcJS/ui/layout/Panel.js";
+import CSSTemplate from "@emcjs/fe/util/template/CSSTemplate.js";
+import Panel from "@emcjs/fe/ui/layout/Panel.js";
 import ShopsResource from "../../../resource/ShopsResource.js";
 import "./components/ShopField.js";
 
 const STYLE = new CSSTemplate(`
 :host {
-    display: inline-block;
     width: 300px;
     height: 300px;
+    min-width: 300px;
+    min-height: 300px;
     padding: 20px;
+    overflow: auto;
 }
 `);
 

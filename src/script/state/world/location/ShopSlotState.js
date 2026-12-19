@@ -1,13 +1,14 @@
 
-import ObservableStorageObserver from "/emcJS/util/observer/data/storage/ObservableStorageObserver.js";
-import LocationStateManager from "/GameTrackerJS/statemanager/world/location/LocationStateManager.js";
-import ItemStateManager from "/GameTrackerJS/statemanager/item/ItemStateManager.js";
-import OptionsObserver from "/GameTrackerJS/util/observer/OptionsObserver.js";
-import Savestate from "/GameTrackerJS/savestate/Savestate.js";
+import BufferedStorageObserver from "@emcjs/core/util/observer/data/storage/BufferedStorageObserver.js";
+import LocationStateManager from "gametrackerjs/statemanager/world/location/LocationStateManager.js";
+import ItemStateManager from "gametrackerjs/statemanager/item/ItemStateManager.js";
+import OptionsObserver from "gametrackerjs/util/observer/OptionsObserver.js";
+import Savestate from "gametrackerjs/savestate/Savestate.js";
 import DefaultAPLocationState from "./DefaultAPLocationState.js";
 import ShopItemsResource from "../../../resource/ShopItemsResource.js";
 import ShopsResource from "../../../resource/ShopsResource.js";
 import {AP_STORAGES} from "../../../util/archipelago/storage/RegisterAPStorage.js";
+import ShopItemsStorage from "../../../storage/ShopItemsStorage.js";
 
 const shopsanityObserver = new OptionsObserver("shopsanity");
 
@@ -55,19 +56,20 @@ export default class ShopSlotState extends DefaultAPLocationState {
         /* --- */
         this.#shopProps = SHOP_PROPS.get(ref);
 
-        const locationItemsObserver = new ObservableStorageObserver(STORAGES.locationItems, ref);
+        const locationItemsObserver = new BufferedStorageObserver(STORAGES.locationItems, ref);
         this.#item = locationItemsObserver.value;
+        ShopItemsStorage.set(ref, this.#item);
         locationItemsObserver.onChange((event) => {
             this.item = event.value;
         });
 
-        const shopItemsPriceObserver = new ObservableStorageObserver(STORAGES.shopItemsPrice, ref);
+        const shopItemsPriceObserver = new BufferedStorageObserver(STORAGES.shopItemsPrice, ref);
         this.#price = shopItemsPriceObserver.value;
         shopItemsPriceObserver.onChange((event) => {
             this.price = event.value;
         });
 
-        const shopItemsNameObserver = new ObservableStorageObserver(STORAGES.shopItemsName, ref);
+        const shopItemsNameObserver = new BufferedStorageObserver(STORAGES.shopItemsName, ref);
         this.#name = shopItemsNameObserver.value;
         shopItemsNameObserver.onChange((event) => {
             this.name = event.value;
@@ -145,6 +147,7 @@ export default class ShopSlotState extends DefaultAPLocationState {
         if (value != old) {
             this.#item = value;
             STORAGES.locationItems.set(ref, value);
+            ShopItemsStorage.set(ref, value);
             // data
             if (value) {
                 this.#itemData = ShopItemsResource.get(value);
@@ -289,4 +292,4 @@ export default class ShopSlotState extends DefaultAPLocationState {
 
 }
 
-LocationStateManager.register("shopslot", ShopSlotState);
+LocationStateManager.registerStateClass("shopslot", ShopSlotState);

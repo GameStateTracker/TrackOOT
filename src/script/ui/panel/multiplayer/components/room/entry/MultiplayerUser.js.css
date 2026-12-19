@@ -1,0 +1,40 @@
+:host {
+    display: flex;
+    width: calc(100% - 20px);
+    height: 60px;
+    margin: 10px;
+    padding: 5px;
+    background-color: #111111;
+    overflow: hidden;
+}
+
+#icon {
+    flex-shrink: 0;
+    height: 50px;
+    width: 50px;
+    margin-right: 10px;
+    background-size: 80%;
+    background-position: center;
+    background-repeat: no-repeat;
+    color: #ff6600;
+}
+
+#icon[title="host"] {
+    color: #f6d341;
+}
+
+#icon[title="player"] {
+    color: #80e4e0;
+}
+
+#icon[title="spectator"] {
+    color: #c5d6d8;
+}
+
+#name {
+    display: flex;
+    align-items: center;
+    flex: 1;
+    min-width: 200px;
+    color: #ffffff;
+}

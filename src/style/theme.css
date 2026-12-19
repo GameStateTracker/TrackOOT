@@ -1,10 +1,45 @@
-@import "/emcJS/_style/theme.css";
-
 :root {
-    --page-text-color: #ffffff;
-    --page-back-color: #000000;
-    --page-hover-text-color: #ffffff;
-    --page-hover-back-color: #cb9c3d5c;
+    color-scheme: dark;
+
+    --default-unknown-back-image: url('data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAEAAAABACAYAAACqaXHeAAAACXBIWXMAAADxAAAA8QE5DAzkAAAAGXRFWHRTb2Z0d2FyZQB3d3cuaW5rc2NhcGUub3Jnm+48GgAAAshJREFUeJzt2c+rVVUYxvHPldsPQy0kDRwkl6SBihHYIPyBiZBgEwsRJRyENW3goCgQZw4KHPgHqANBJJpkBTmwaYMIJwapAyVFFJUGEZX5NtgbzrlHr/deuWu9W+7+wuKssznrvM/78O513r3OWESYzyzIFpBNb0C2gGx6A7IFZNMbkC0gm96AbAHZ9AZkC8imNyBbQDZdMWAsK3BNA17CXhzDz7iFaMffuIofsB9LqqmKiNJjcUSciIh7MXNuRMTuCtqqGPDFSHJ3IuJwRGyOiOUR8VRErI2IYw8x4tMn3YAFEXF1KKGLEfHKIz7/UUTcHzFh55NswMahRC5ExIoZrDk6tOZuRPweTZUU0Vh6E9zTvp7HFlyfwZqD+LOd78My7JhzZS1jEcUORcdxDVfwNu7OYu1prMVqHMcf+HiO9aHsz+BW/IZtZpc8XMC5dn4K6+dQ1yTGS32xpnS3G5TzbFiiMQ7eUbBRKlkBJz1e8rAKr2Iz3sevcyVqlK60wsM8iw3t/Diex7elgnXRgANY2s4nNC3ymVLBumbAdhwaufYZ/ikVsEsG7MTXJm/MJ9tRjK4Y8Am+wsKha9/jg+KRC7fC042n48GHoPsRcSQixmtoKNkHTMeLmpLfNHTtEj7Ej7VEZN0CE/jJIPl/cRjrVEyesp3gVExo2tyV7fvL2IVfErRUr4BF+MYg+e/whqTkqV8BX2JNOz+DdzXln0bJx+FRXtaU+zgu4jX8VSv4VNS8BbYYVNxZHUieugYMx3q9YtxHUtOAc7jXzt/EWxVjT0lNA67gCG7iPYMTn1RqboI0e8Bisz8iK0ZtAzpHRid4EM8Nvf8c/yXoQE4F3DY48YFnFDzwmI6unAek0RuQLSCbeW9Axib4gsn/9KT2BPO+D5j3t0BvQLaAbHoDsgVk0xuQLSCb3oBsAdn0BmQLyKY3IFtANv8DO6hIYC4Q67UAAAAASUVORK5CYII=');
+
+    /* theme */
+
+    --emc-back-color: #070707;
+    --emc-text-color: #ffffff;
+    --emc-back-color-subtle: #f5e0b7;
+    --emc-text-color-subtle: #585858;
+    --emc-hover-back-color: #74571d;
+    --emc-hover-text-color: #f5e8ce;
+    --emc-marked-back-color: #cb9c3d;
+    --emc-marked-text-color: #222222;
+    --emc-border-color: #a57d2c #d0a44e #dbb976 #b1862f;
+    --emc-header-back-color: #cb9c3d;
+    --emc-header-text-color: #222222;
+
+    --emc-invalid-back-color: #ffcccc;
+    --emc-invalid-text-color: #db0000;
+    --emc-invalid-accent-color: #ae3d3d;
+    --emc-invalid-border-color: #ed4d31;
+    --emc-invalid-hover-back-color: #e6624b;
+
+    --emc-disabled-back-color: #737373;
+    --emc-disabled-text-color: #bababa;
+    --emc-disabled-accent-color: #424242;
+    --emc-disabled-border-color: #8f8f8f;
+    --emc-disabled-header-back-color: #8f8f8f;
+    --emc-disabled-header-text-color: #cccccc;
+
+    --emc-link-text-color: #b3e0ff;
+    --emc-link-hover-text-color: #86b0fe;
+
+    --emc-shadow-color: #000000aa;
+
+    --emc-scrollbar-color: #d0a44e;
+
+    --gt-badge-back-color: #795d0044;
+
+    /* === custom === */
 
     /* all; top_bottom right_left; top right bottom left*/
     --page-border-color: #a57d2c #d0a44e #dbb976 #b1862f;
@@ -19,6 +54,7 @@
     --modal-header-back-color: #cb9c3d;
     --modal-footer-text-color: #000000;
     --modal-footer-back-color: #cb9c3d;
+    --modal-icon-shadow-color: #000000aa;
 
     --tabpanel-categories-border-color: #cb9c3d;
 
@@ -46,15 +82,13 @@
 
     --input-text-color: #000000;
     --input-back-color: #ffffff;
-    --input-invalid-text-color: #db0000;
-    --input-invalid-back-color: #ffcccc;
-    --input-disabled-text-color: #424242;
-    --input-disabled-back-color: #999999;
-    /* all; top_bottom right_left; top right bottom left*/
     --input-border-color: #000000;
-    --input-button-color: #cccccc;
-    --input-color-hover: #eeeeee;
-    --input-focus-color: #06b5ff;
+    --progress-border-color: #000000;
+    --progress-track-color: #ffffff;
+
+    --select-overlay-border-color: #cb9c3d;
+    --select-option-marked-text-color: #000000;
+    --select-option-marked-back-color: #e3cfa6;
 
     --button-text-color: #000000;
     --button-back-color: #e3cfa6;
@@ -62,6 +96,8 @@
     --button-hover-back-color: #c9b07d;
     --button-active-text-color: #000000;
     --button-active-back-color: #cb9c3d;
+    --button-emphasis-back-color: #f5e0b7;
+    --button-border-color: #000000;
 
     --button-disabled-text-color: #535353;
     --button-disabled-back-color: #a19782;
@@ -69,24 +105,25 @@
 
     --switch-checked-back-color: #a4a4ff;
     --switch-unchecked-back-color: #ffa4a4;
-    --switch-button-back-color: #ffffff;
+    --switch-button-back-color: #000000;
+    --switch-button-border-color: #000000;
+
+    --checkbox-unchecked-back-color: #ffffff;
+    --checkbox-checked-text-color: #070707;
 
     --progress-back-color: #ffffff;
     --progress-fill-color: #cb9c3d;
 
-    --slider-track-size: 5px;
-    --slider-track-color: #755922;
-    --slider-track-border-width: 0px;
-    --slider-track-border-style: none;
-    --slider-track-border-color: transparent;
-    --slider-track-border-radius: 0px;
+    --slider-track-color: #f3d49c;
+    --slider-fill-color: #cb9c3d;
+    --slider-button-back-color: #f5e0b7;
+    --slider-button-hover-back-color: #f7c665;
+    --slider-button-border-color: #000000;
+    --slider-button-border-radius: 0px;
 
-    --slider-thumb-size: 15px;
-    --slider-thumb-color: var(--navigation-back-color);
-    --slider-thumb-border-width: 4px;
-    --slider-thumb-border-style: solid;
-    --slider-thumb-border-color: var(--page-border-color-inverted);
-    --slider-thumb-border-radius: 0px;
+
+    --datagrid-text-color: #ffffff;
+    --datagrid-back-color: #333333;
 
     --datagrid-empty-text-color: #666666;
     --datagrid-empty-back-color: #dadada;
@@ -96,6 +133,10 @@
     --datagrid-empty-border-radius: 6px;
 
     --datagrid-column-seperator-width: 2px;
+    --datagrid-column-seperator-color: #000000;
+
+    --datagrid-row-hover-text-color: #ffffff;
+    --datagrid-row-hover-back-color: #222222;
 
     --datagrid-header-text-color: #000000;
     --datagrid-header-back-color: #cb9c3d;
@@ -103,6 +144,8 @@
 
     --datagrid-row-seperator-width: 1px;
     --datagrid-row-seperator-color: #cb9c3d91;
+
+    --datalist-back-color: #333333;
 
     --scrollbar-size: 12px;
     --scrollbar-corner-color: #000000;
@@ -123,9 +166,16 @@
     --scrollbar-thumb-border-color: var(--page-border-color-inverted);
     --scrollbar-thumb-border-radius: 0px;
 
-    --gt-badge-back-color: #795d0044;
+    --emc-focus-ring-color: #8f5bd3;
+    --emc-color-primary-focus: var(--emc-focus-ring-color);
+    --emc-color-secondary-focus: var(--emc-focus-ring-color);
+    --emc-color-success-focus: var(--emc-focus-ring-color);
+    --emc-color-danger-focus: var(--emc-focus-ring-color);
+    --emc-color-warn-focus: var(--emc-focus-ring-color);
+    --emc-color-info-focus: var(--emc-focus-ring-color);
+    --emc-color-inverse-focus: var(--emc-focus-ring-color);
 
-    /* ally color variables for world entities */
+    /* === ally color variables for world entities === */
     --world-entry-status-opened-color: #777777;
     --world-entry-status-available-color: #00ff00;
     --world-entry-status-unavailable-color: #ff0000;
@@ -133,7 +183,7 @@
     --world-connection-background-color: #ffffff;
     --world-connection-text-color: #000000;
 
-    /* ally color variables for archipelago */
+    /* === ally color variables for archipelago === */
     --ap-color-player-current: #ee00ee;
     --ap-color-player-other: #fafad2;
     --ap-color-item-progressive: #af99ef;
@@ -142,4 +192,13 @@
     --ap-color-item-trap: #fa8072;
     --ap-color-location: #00ff7f;
     --ap-color-entrance: #6495ed;
+
+    /* === icons === */
+    --gt-icon--area-hint-unknown: url("/images/icons/area_nohint.png");
+    --gt-icon--area-hint-woth: url("/images/icons/area_woth.png");
+    --gt-icon--area-hint-barren: url("/images/icons/area_barren.png");
+    --gt-icon--entry-type-area: url("/images/icons/area.png");
+    --gt-icon--entry-type-entrance: url("/images/icons/entrance.png");
+    --gt-icon--entry-type-location: url("/images/icons/location.png");
+    --gt-icon--world-map-settings: url("/images/icons/map_settings.png");
 }

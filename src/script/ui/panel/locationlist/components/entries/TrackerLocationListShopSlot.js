@@ -1,15 +1,13 @@
-import {
-    mix
-} from "/emcJS/util/Mixin.js";
-import "/emcJS/ui/icon/LabeledIcon.js";
-import OptionsObserver from "/GameTrackerJS/util/observer/OptionsObserver.js";
-import UIRegistry from "/GameTrackerJS/registry/UIRegistry.js";
-import LocationListEntry from "/GameTrackerJS/ui/panel/locationlist/components/abstract/LocationListEntry.js";
-import AccessTextMarkerMixin from "/GameTrackerJS/ui/panel/worldlist/components/mixin/AccessTextMarkerMixin.js";
-import MetaObserver from "/GameTrackerJS/util/observer/MetaObserver.js";
-import "/GameTrackerJS/ui/panel/locationlist/components/entries/LocationListLocation.js";
-import ShopItemChoiceDialog from "../../../../dialog/ShopItemChoiceDialog/ShopItemChoiceDialog.js";
-import ShopSlotContextMenu from "../../../../ctxmenu/ShopSlotContextMenu";
+import {mix} from "@emcjs/core/mixin/Mixin.js";
+import "@emcjs/fe/ui/icon/LabeledIcon.js";
+import OptionsObserver from "gametrackerjs/util/observer/OptionsObserver.js";
+import UIRegistry from "gametrackerjs/registry/UIRegistry.js";
+import LocationListEntry from "gametrackerjs/ui/panel/locationlist/components/abstract/LocationListEntry.js";
+import AccessTextMarkerMixin from "gametrackerjs/ui/panel/worldlist/components/mixin/AccessTextMarkerMixin.js";
+import MetaObserver from "gametrackerjs/util/observer/MetaObserver.js";
+import "gametrackerjs/ui/panel/locationlist/components/entries/LocationListLocation.js";
+import {shopItemChoiceModal} from "../../../../modal/shopitem/ShopItemChoiceModal.js";
+import ShopSlotContextMenu from "../../../../ctxmenu/ShopSlotContextMenu.js";
 import APHintLocations from "../../../../../resource/APHintLocations.js";
 import TPL from "./TrackerLocationListShopSlot.js.html" assert {type: "html"};
 import STYLE from "./TrackerLocationListShopSlot.js.css" assert {type: "css"};
@@ -26,11 +24,7 @@ function applyElements(target) {
 
 const shopsanityObserver = new OptionsObserver("shopsanity");
 
-const BaseClass = mix(
-    LocationListEntry
-).with(
-    AccessTextMarkerMixin
-);
+const BaseClass = mix(LocationListEntry).with(AccessTextMarkerMixin);
 
 export default class TrackerLocationListShopSlot extends BaseClass {
 
@@ -133,12 +127,12 @@ export default class TrackerLocationListShopSlot extends BaseClass {
     }
 
     applyDefaultValues() {
-        super.applyDefaultValues("/images/icons/shops.svg");
+        super.applyDefaultValues("/images/icons/shops.png");
         this.#applyItem();
     }
 
     applyStateValues(state) {
-        super.applyStateValues(state, "/images/icons/shops.svg");
+        super.applyStateValues(state, "/images/icons/shops.png");
         this.#applyItem(state.itemData);
     }
 
@@ -155,22 +149,15 @@ export default class TrackerLocationListShopSlot extends BaseClass {
         }
     }
 
-    #editItem() {
+    async #editItem() {
         const state = this.getState();
         if (state != null) {
-            const d = new ShopItemChoiceDialog(this.ref);
-            d.item = state.item;
-            d.price = state.price;
-            d.addEventListener("submit", (result) => {
-                if (result) {
-                    const state = this.getState();
-                    if (state != null) {
-                        state.item = result.item;
-                        state.price = result.price;
-                    }
-                }
-            });
-            d.show();
+            shopItemChoiceModal.caption = `location[${this.ref}]`;
+            const result = await shopItemChoiceModal.show(state.item, state.price);
+            if (result) {
+                state.item = result.item;
+                state.price = result.price;
+            }
         }
     }
 

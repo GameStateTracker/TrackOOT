@@ -1,7 +1,5 @@
 import OptionsTransAPResource from "../../resource/OptionsTransAPResource.js";
-import {
-    translateLocation
-} from "./APNameTranslator.js";
+import {translateLocation} from "./APNameTranslator.js";
 
 const trans = OptionsTransAPResource.get();
 
@@ -25,6 +23,7 @@ export function translateAPSettings(data = {}) {
         mq_dungeons_list = [],
         mq_dungeons_count = 0,
         exclude_locations = [],
+        adult_trade_start = 0,
         ...rest_data
     } = data;
 
@@ -80,6 +79,16 @@ export function translateAPSettings(data = {}) {
         target.options[`excluded_location[${internalName}]`] = true;
     }
 
+    // adult trade start
+    {
+        target.options["item[medicine]"] = false;
+        const transData = settingsTrans["adult_trade_start"];
+        const {values} = transData;
+        for (let i = 0; i < values.length; ++i) {
+            target.options[values[i]] = i >= adult_trade_start;
+        }
+    }
+
     // other settings
     for (const [key, value] of Object.entries(rest_data)) {
         try {
@@ -95,7 +104,9 @@ export function translateAPSettings(data = {}) {
                 if (typeof transData === "string") {
                     target.options[transData] = parsedValue;
                 } else {
-                    const {name, values, overwrite = false} = transData;
+                    const {
+                        name, values, overwrite = false
+                    } = transData;
                     const transValue = values[parsedValue];
                     if (transValue == null) {
                         // ignore value

@@ -1,11 +1,9 @@
-// GameTrackerJS
-import SimpleStateManager from "../../../GameTrackerJS/statemanager/SimpleStateManager.js";
-// Track-OOT
-import DungeonstateResource from "/script/resource/DungeonstateResource.js";
+import EntityStateManager from "@emcjs/core/data/state/entity/EntityStateManager.js";
+import DungeonstateResource from "../../resource/DungeonstateResource.js";
 import DefaultDungeonState from "./DefaultDungeonState.js";
 
 const resourceData = DungeonstateResource.get();
 
-const DungeonStateManager = new SimpleStateManager(DefaultDungeonState, resourceData);
+const DungeonStateManager = new EntityStateManager(DefaultDungeonState, resourceData);
 
 export default DungeonStateManager;

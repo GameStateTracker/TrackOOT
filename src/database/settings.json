@@ -166,7 +166,7 @@
     "ap_color_hint_no_priority": {
         "category": "a11y",
         "type": "color",
-        "default": "#00eeee",
+        "default": "#6d8be8",
         "resettable": true
     },
     "ap_color_hint_priority": {
@@ -202,15 +202,27 @@
         "type": "check",
         "default": false
     },
+    "map_pan_snap_magnet_force": {
+        "category": "world",
+        "type": "range",
+        "min": 0,
+        "max": 50,
+        "default": 0
+    },
     "show_map_connections": {
         "category": "world",
         "type": "check",
         "default": true
     },
-    "always_show_shop_slots": {
+    "always_show_shop_slots_shopsanity": {
         "category": "world",
         "type": "check",
         "default": true
+    },
+    "always_show_shop_slots_nosanity": {
+        "category": "world",
+        "type": "check",
+        "default": false
     },
     "show_filter_badges": {
         "category": "world",
@@ -246,43 +258,37 @@
     "hk_state_load": {
         "category": "hotkeys",
         "type": "hotkey",
-        "default": "ctrl+o",
+        "default": "ctrl o",
         "resettable": true
     },
     "hk_state_save": {
         "category": "hotkeys",
         "type": "hotkey",
-        "default": "ctrl+s",
+        "default": "ctrl s",
         "resettable": true
     },
     "hk_state_saveas": {
         "category": "hotkeys",
         "type": "hotkey",
-        "default": "ctrl+shift+s",
+        "default": "ctrl shift s",
         "resettable": true
     },
     "hk_state_manage": {
         "category": "hotkeys",
         "type": "hotkey",
-        "default": "ctrl+m",
-        "resettable": true
-    },
-    "hk_fullscreen": {
-        "category": "hotkeys",
-        "type": "hotkey",
-        "default": "alt+enter",
+        "default": "ctrl m",
         "resettable": true
     },
     "hk_detached_window": {
         "category": "hotkeys",
         "type": "hotkey",
-        "default": "ctrl+shift+d",
+        "default": "ctrl shift d",
         "resettable": true
     },
     "hk_import_spoiler": {
         "category": "hotkeys",
         "type": "hotkey",
-        "default": "ctrl+i",
+        "default": "ctrl i",
         "resettable": true
     },
     "hk_options": {

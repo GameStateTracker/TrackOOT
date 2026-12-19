@@ -2,7 +2,7 @@
  * move to serverside earliest past 2022‑06‑27
  */
 
-import SavestateConverter from "/GameTrackerJS/savestate/SavestateConverter.js";
+import SavestateConverter from "gametrackerjs/savestate/SavestateConverter.js";
 
 const URL = import.meta.url;
 const VER_REGEX = /([0-9]+)\.js$/;
@@ -14,9 +14,15 @@ await import(FORMER_CONVERTER_URL);
 // REGISTER CONVERTER
 SavestateConverter.register(function(state) {
     state = state ?? {};
-    const {dungeontype = {}, dungeonreward = {}, ...data} = state.data ?? {};
+    const {
+        dungeontype = {}, dungeonreward = {}, ...data
+    } = state.data ?? {};
     const res = {
-        data: {...data, dungeontype: {}, dungeonreward: {}},
+        data: {
+            ...data,
+            dungeontype: {},
+            dungeonreward: {}
+        },
         options: state.options ?? {},
         filter: state.filter ?? {},
         notes: state.notes ?? "",

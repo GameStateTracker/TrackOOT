@@ -2,7 +2,7 @@
  * move to serverside earliest past 2020‑12‑31
  */
 
-import SavestateConverter from "/GameTrackerJS/savestate/SavestateConverter.js";
+import SavestateConverter from "gametrackerjs/savestate/SavestateConverter.js";
 
 // LOAD PREVIOUS CONVERTER
 // const FORMER_CONVERTER_URL = URL.replace(VER_REGEX, (_, ver) => `${parseInt(ver) - 1}.js`);
@@ -10,7 +10,7 @@ import SavestateConverter from "/GameTrackerJS/savestate/SavestateConverter.js";
 
 // REGISTER CONVERTER
 SavestateConverter.register(function(state) {
-    if (!state["data"] != null) {
+    if (state["data"] == null) {
         state = {data: state ?? {}};
     }
     const res = {

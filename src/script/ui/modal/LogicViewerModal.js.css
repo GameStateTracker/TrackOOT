@@ -1,0 +1,24 @@
+#logic-container {
+    display: flex;
+}
+
+.edge {
+    padding: 5px;
+}
+
+.edge:not(:last-child) {
+    border-right-style: solid;
+    border-right-width: 2px;
+    border-right-color: #ffffff33;
+}
+
+.parent {
+    width: 100%;
+    margin-bottom: 0.2em;
+    cursor: pointer;
+}
+
+.logic {
+    width: 100%;
+    margin: 0;
+}
