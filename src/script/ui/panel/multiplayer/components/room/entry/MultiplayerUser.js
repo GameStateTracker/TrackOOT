@@ -2,8 +2,9 @@ import CustomElement from "@emcjs/fe/ui/element/CustomElement.js";
 import "@emcjs/fe/ui/i18n/I18nTooltip.js";
 import "@emcjs/fe/ui/icon/FontIcon.js";
 import {ClientTypes} from "gametrackerjs/util/rtc/multiplayer/config/MultiplayerConfig.js";
-import TPL from "./MultiplayerUser.js.html" assert {type: "html"};
+
 import STYLE from "./MultiplayerUser.js.css" assert {type: "css"};
+import TPL from "./MultiplayerUser.js.html" assert {type: "html"};
 
 const ICON_MAP = {
     "host": "crown",
@@ -61,7 +62,7 @@ export default class MultiplayerUser extends CustomElement {
             } break;
             case "name": {
                 if (oldValue != newValue) {
-                    this.#nameEl.innerHTML = newValue;
+                    this.#nameEl.innerText = newValue;
                 }
             } break;
         }
