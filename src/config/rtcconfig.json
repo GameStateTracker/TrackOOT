@@ -25,6 +25,7 @@
             "items",
             "locations",
             "exitBindings",
+            "areaActiveLists",
             "areaHints",
             "locationItems",
             "startItems",
